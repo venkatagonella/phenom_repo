@@ -1,0 +1,279 @@
+{
+ "gap": false,
+ "isNew": true,
+ "chartType": "line-cy-py",
+ "metricLabel": "Live accounts — 4+ pipeline stages with CRM activity (%)",
+ "goalValue": 40,
+ "goalLabel": "Goal: 40%",
+ "currentYear": {
+  "label": "FY26 (Feb 25 – Jan 26)",
+  "data": [
+   31,
+   32,
+   32,
+   33,
+   33,
+   34,
+   34,
+   35,
+   35,
+   36,
+   36,
+   37
+  ]
+ },
+ "previousYear": {
+  "label": "FY25 (Feb 24 – Jan 25)",
+  "data": [
+   24,
+   25,
+   25,
+   26,
+   26,
+   27,
+   27,
+   28,
+   28,
+   29,
+   29,
+   30
+  ]
+ },
+ "tableTitle": "Account lens — % of live accounts with CRM activity in stage",
+ "tableRows": [
+  {
+   "label": "New Applicant",
+   "highlight": false,
+   "data": [
+    87,
+    88,
+    88,
+    89,
+    89,
+    90,
+    90,
+    91,
+    90,
+    91,
+    92,
+    92
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "Screening",
+   "highlight": true,
+   "data": [
+    62,
+    63,
+    64,
+    64,
+    65,
+    65,
+    66,
+    66,
+    67,
+    67,
+    68,
+    68
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "Assessment",
+   "highlight": false,
+   "data": [
+    44,
+    45,
+    45,
+    46,
+    47,
+    47,
+    48,
+    48,
+    49,
+    50,
+    50,
+    51
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "Interview",
+   "highlight": false,
+   "data": [
+    28,
+    29,
+    29,
+    30,
+    30,
+    31,
+    31,
+    32,
+    32,
+    33,
+    33,
+    34
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "Offer",
+   "highlight": false,
+   "data": [
+    19,
+    19,
+    20,
+    20,
+    21,
+    21,
+    22,
+    22,
+    23,
+    23,
+    24,
+    24
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "Hired",
+   "highlight": false,
+   "data": [
+    10,
+    10,
+    11,
+    11,
+    11,
+    12,
+    12,
+    12,
+    13,
+    13,
+    13,
+    14
+   ],
+   "fmt": "%"
+  }
+ ],
+ "secondaryTable": {
+  "title": "Job lens — % of active jobs with CRM activity in stage",
+  "note": "Denominator = active jobs (open reqs with hiring activity in-period). Same six-stage map as account table · Full fiscal year (Feb – Jan)",
+  "tableRows": [
+   {
+    "label": "New Applicant",
+    "highlight": false,
+    "data": [
+     96,
+     96,
+     97,
+     97,
+     97,
+     97,
+     98,
+     98,
+     98,
+     98,
+     99,
+     99
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "Screening",
+    "highlight": true,
+    "data": [
+     78,
+     78,
+     79,
+     79,
+     80,
+     80,
+     81,
+     81,
+     82,
+     82,
+     83,
+     83
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "Assessment",
+    "highlight": false,
+    "data": [
+     58,
+     59,
+     59,
+     60,
+     61,
+     61,
+     62,
+     62,
+     63,
+     64,
+     64,
+     65
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "Interview",
+    "highlight": false,
+    "data": [
+     48,
+     49,
+     49,
+     50,
+     51,
+     51,
+     52,
+     52,
+     53,
+     54,
+     54,
+     55
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "Offer",
+    "highlight": false,
+    "data": [
+     34,
+     35,
+     35,
+     36,
+     36,
+     37,
+     37,
+     38,
+     38,
+     39,
+     40,
+     40
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "Hired",
+    "highlight": false,
+    "data": [
+     17,
+     17,
+     18,
+     18,
+     19,
+     19,
+     20,
+     20,
+     21,
+     21,
+     22,
+     22
+    ],
+    "fmt": "%"
+   }
+  ]
+ }
+}

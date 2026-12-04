@@ -106,6 +106,42 @@ Rules:
 
 ---
 
+## Release Notes (required on every Epic)
+
+Release notes live **only on the Epic**, never on Stories. They go in the `Release Notes Description` field (`customfield_14372`), not in the Epic description.
+
+**When:** write a brief draft **when the Epic is created** (same `editJiraIssue` call as the description), and refresh it before the release once scope is final.
+
+**Format:** the field does not render formatting in the Jira UI, so write **plain text**: no `*`, `**` or `#`. Use `-` for bullets and `1.` for numbered lists. Keep exactly these five sections, in this order:
+
+```
+Feature Prerequisites:
+<Who can use it: e.g. "All customers using CRM Automations.">
+
+Is manual enablement required?:
+<No. Enabled by default. | Yes. Raise a Support ticket; see the enablement guide.>
+
+Description:
+<One sentence on what changed, then up to 4 bullets with the visible changes.>
+
+Users:
+<Only the roles that can access the feature, e.g. "Automation admins.">
+
+Value Delivered:
+1. <Outcome for the user>
+2. <Outcome for the user>
+```
+
+**Rules:**
+- Brief: about 80–120 words, at most 4 Description bullets and 2–3 Value points.
+- Write for customers: no customer names, feature-flag names, internal team names, Jira keys or dates that are not committed.
+- `Users` lists only the roles that actually have access to the feature (for example, CRM Automations are only available to Automation admins).
+- Only describe what ships in this Epic's fix version. Leave out anything that depends on an open question or an unfinished Story.
+- `Is manual enablement required?` must match the `How to Enable` field. If Yes, add the link in `Enablement Doc Link` (`customfield_15551`).
+- Reference examples: PHEM-873290 (II – Playback Revamp), PHEM-2602664 (CRM Automations – Execution Modes).
+
+---
+
 ## Quality Checklist
 
 Before an Epic is approved for development:
@@ -124,14 +160,15 @@ Before an Epic is approved for development:
 - [ ] Fix version is set (or explicitly `Backlog`)
 - [ ] UX Required is set; if YES, design link is attached
 - [ ] Not floating — linked to an Initiative or Theme if applicable
+- [ ] Release notes drafted at creation in `Release Notes Description` (plain text, five sections, brief); refreshed before release; How to Enable set and consistent with it
 
 ---
 
 ## Epic Description Template
 
-→ `policies/templates/epic.md` — blank form, copy-paste ready.
+→ `policies/templates/epic.md` — blank form, copy-paste ready, including the release notes block.
 
-Apply via `editJiraIssue` (Atlassian plugin) with markdown — no ADF needed (see `jira-api` skill).
+Apply via `editJiraIssue` (Atlassian plugin) with markdown — no ADF needed (see `jira-api` skill). Set the description and `customfield_14372` (release notes, plain text) in the same call.
 
 ---
 
@@ -144,3 +181,4 @@ Ask the user to confirm:
 4. Any cross-team dependencies to document upfront
 5. If a kick-off call with UX and Engineering is needed before work starts
 6. Platform awareness check — any capability areas from the routing table involved?
+7. How to Enable and Release Note Candidate — then draft the release notes (see "Release Notes") and show them with the Epic draft for approval

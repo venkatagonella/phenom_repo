@@ -105,3 +105,29 @@ What belongs to a future iteration?
 
 - **Visual QA**: [Link]
 - **Release Documentation**: [Link after release]
+
+---
+
+<!-- Not part of the description. Paste the block below into the separate "Release Notes Description" field (customfield_14372). Plain text only, no markdown. Rules: jira-epic-rules.md → "Release Notes". -->
+
+## Release Notes Description (separate field, plain text)
+
+```
+Feature Prerequisites:
+<Who can use it>
+
+Is manual enablement required?:
+<No. Enabled by default. | Yes. ...>
+
+Description:
+<One sentence on what changed>
+- <Visible change>
+- <Visible change>
+
+Users:
+<Only the roles with access>
+
+Value Delivered:
+1. <Outcome>
+2. <Outcome>
+```

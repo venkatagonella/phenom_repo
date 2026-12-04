@@ -54,7 +54,7 @@ function slashCommand(prompt) {
 
 /** Skill name when an agent opens a SKILL.md (how Cursor loads skills). */
 function skillFromPath(p) {
-  const m = typeof p === "string" ? p.match(/skills\/([^/]+)\/SKILL\.md$/) : null;
+  const m = typeof p === "string" ? p.match(/skills\/(?:.+\/)?([^/]+)\/SKILL\.md$/) : null;
   return m ? m[1] : null;
 }
 

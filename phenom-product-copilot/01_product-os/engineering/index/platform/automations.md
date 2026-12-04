@@ -3,7 +3,7 @@ name: automations
 type: index
 description: "Domain index for Platform → Automations — Automation Engine (workflow) and CRM Automations"
 pillar: Platform
-last_reviewed: 2026-07-10
+last_reviewed: 2026-11-26
 ---
 
 # Platform → Automations
@@ -38,7 +38,7 @@ Cross-pod Automation Engine: triggers, recipes, conditions, actions, scheduled t
 - "Can we auto-advance/auto-reject when X happens?" → `automation-service-2` (`controllers/AutomationEventController.java`, `controllers/AutomationEntityController.java`)
 - "Can we schedule a follow-up N days later?" → scheduled task pattern in workflow definitions (`models/` + `services/` in `automation-service-2`)
 - "Where is the workflow builder UI?" → `automation-ui-2` (`src/pages/VerticalEditor/`, `src/pages/WorkflowDashboard`)
-- "How do pods register triggers/actions?" → `automation-service-2/controllers/AutomationFeaturesController.java`, `AutomationListDefinitionController.java`
+- "How do pods register triggers/actions?" → events: `controllers/AutomationEventController.java` (`/v1/automation-events`, model `AutomationEventDefinition`); triggers: `controllers/TriggerBuilderController.java` (`/v1/triggers`, model `AutomationTrigger`); entities: `AutomationEntityController.java`; routing: `EventRoutingConfigController.java`. Portal UI: `automation-ui-2/src/pages/developer/EntityDetails/Events.tsx`, `TriggerLibrary/`. Full contract → [`cross-cutting/automation-trigger-events.md`](../cross-cutting/automation-trigger-events.md)
 
 ---
 
@@ -52,6 +52,7 @@ CRM-native automation runtime: recipe CRUD, Temporal workflow execution, automat
 | `crm-workflows` | CRM Temporal workflow definitions — LinkedIn project sync, resume sync, Kafka-driven workflow broker | `CrmWorkflowsApplication.java`, `linkedin/`, `helpers/WorkflowUtils.java` |
 | `crm-automations-ui` | CRM Automations Angular UI (recipe builder/config surfaces) | `src/app/`, `angular.json` |
 | `automation-search-service` | Recipe/filter search service — Lucene indexing, filter config cache, Temporal filter activities, Kafka consumer | `AutomationSearchService.java`, `lucene/LuceneSearchService.java`, `controller/AdminController.java` |
+| `crm-automation-commons` | **The "CM SDK"** — `CRMAutomationUtils.raiseAutomationEvent(...)`, used by every CRM service to raise a trigger. Holds the Kafka topic routing and trigger payload. **Branch `release_7.1.5`**; consumers pin different versions, so read `origin/release_<version>` matching the consumer | 6.x: `src/main/java/com/phenompeople/crm/kafka/CRMAutomationUtils.java`; 7.x: `crm-event-producer/` |
 | `crm-automation` | **QA / E2E only** — not the production backend (`crm-automation-service`). Playwright + Robot Framework test suites | `RF_Automation_CRM/`, `PlayWright_TestAutomation/` |
 
 ### Common feasibility patterns (CRM Automations)
@@ -60,6 +61,7 @@ CRM-native automation runtime: recipe CRUD, Temporal workflow execution, automat
 - "Where is the CRM automation UI?" → `crm-automations-ui`
 - "How are automation recipes searched/filtered?" → `automation-search-service` (`lucene/`, `temporal/AutomationFilterActivityImpl.java`)
 - "LinkedIn / resume sync automation workflows" → `crm-workflows`
+- "Which Kafka topic / payload does CRM trigger X raise?" / "How do we rebuild CRM trigger X in AE?" → [`cross-cutting/automation-trigger-events.md`](../cross-cutting/automation-trigger-events.md): legacy SDK topics and gating, the unified domain event envelope, AE registration, an 8-step migration recipe and the "Added to Project" worked example
 - "E2E test coverage for CRM automations" → `crm-automation` (QA repo only — see manifest)
 
 > **Naming trap:** `crm-automation` (QA tests) vs `crm-automation-service` (production backend). For any feasibility question, start with **`crm-automation-service`**. Full manifests: `index/repos/crm-automations/`.

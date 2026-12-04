@@ -1,0 +1,259 @@
+{
+ "gap": true,
+ "isNew": true,
+ "chartType": "line-cy-py",
+ "metricLabel": "Pre-Apply Share of HS Changes (%)",
+ "goalValue": 35,
+ "goalLabel": "Goal: 35%",
+ "currentYear": {
+  "label": "FY26 (Feb 25 – Jan 26)",
+  "data": [
+   20,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   27,
+   28,
+   29,
+   30,
+   31
+  ]
+ },
+ "previousYear": {
+  "label": "FY25 (Feb 24 – Jan 25)",
+  "data": [
+   13,
+   14,
+   15,
+   15,
+   16,
+   16,
+   17,
+   17,
+   18,
+   18,
+   19,
+   19
+  ]
+ },
+ "tableTitle": "Pre-apply vs post-apply HS volumes",
+ "tableRows": [
+  {
+   "label": "Total HS changes",
+   "highlight": false,
+   "data": [
+    24800,
+    25200,
+    25600,
+    25300,
+    25750,
+    26180,
+    26520,
+    26300,
+    26600,
+    26920,
+    27250,
+    27580
+   ]
+  },
+  {
+   "label": "Pre-apply HS changes (lead / sourced)",
+   "highlight": false,
+   "data": [
+    4960,
+    5544,
+    5888,
+    6072,
+    6438,
+    6807,
+    7160,
+    7101,
+    7448,
+    7807,
+    8175,
+    8550
+   ]
+  },
+  {
+   "label": "Post-apply HS changes (applicants)",
+   "highlight": false,
+   "data": [
+    19840,
+    19656,
+    19712,
+    19228,
+    19312,
+    19373,
+    19360,
+    19199,
+    19152,
+    19113,
+    19075,
+    19030
+   ]
+  },
+  {
+   "label": "Pre-apply share (%)",
+   "highlight": true,
+   "data": [
+    20,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    27,
+    28,
+    29,
+    30,
+    31
+   ],
+   "fmt": "%"
+  }
+ ],
+ "secondaryTable": {
+  "title": "Pre-apply share by customer integration type",
+  "note": "Higher pre-apply share expected in 2-way and Phenom Hire customers (better lead → HS flow) · Full fiscal year (Feb – Jan)",
+  "tableRows": [
+   {
+    "label": "2-way hiring status integration",
+    "highlight": false,
+    "data": [
+     28,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     35,
+     36,
+     37,
+     38,
+     39
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "1-way hiring status integration",
+    "highlight": false,
+    "data": [
+     12,
+     13,
+     13,
+     14,
+     14,
+     15,
+     16,
+     16,
+     17,
+     17,
+     18,
+     18
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "Phenom Hire",
+    "highlight": false,
+    "data": [
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     30,
+     31,
+     32,
+     33,
+     34
+    ],
+    "fmt": "%"
+   }
+  ]
+ },
+ "tertiaryTable": {
+  "title": "Pre-apply lead stage movement — HS change volumes",
+  "note": "Sourcing funnel before applicant status: New Lead → Contacted → Screening → Invited to Apply · Full fiscal year (Feb – Jan)",
+  "tableRows": [
+   {
+    "label": "New Lead",
+    "highlight": false,
+    "data": [
+     2230,
+     2495,
+     2650,
+     2730,
+     2900,
+     3060,
+     3220,
+     3195,
+     3350,
+     3510,
+     3680,
+     3850
+    ]
+   },
+   {
+    "label": "Contacted",
+    "highlight": false,
+    "data": [
+     1490,
+     1665,
+     1765,
+     1820,
+     1930,
+     2040,
+     2150,
+     2130,
+     2235,
+     2340,
+     2450,
+     2565
+    ]
+   },
+   {
+    "label": "Screening",
+    "highlight": false,
+    "data": [
+     745,
+     830,
+     885,
+     910,
+     965,
+     1020,
+     1075,
+     1065,
+     1115,
+     1170,
+     1225,
+     1280
+    ]
+   },
+   {
+    "label": "Invited to Apply",
+    "highlight": false,
+    "data": [
+     495,
+     554,
+     588,
+     612,
+     643,
+     687,
+     715,
+     711,
+     748,
+     787,
+     820,
+     855
+    ]
+   }
+  ]
+ }
+}

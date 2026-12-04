@@ -1,0 +1,256 @@
+{
+ "gap": true,
+ "isNew": true,
+ "chartType": "line-cy-py",
+ "metricLabel": "ATS → CRM event processing success rate (%)",
+ "goalValue": 99.5,
+ "goalLabel": "Goal: 99.5%",
+ "currentYear": {
+  "label": "FY26 (Feb 25 – Jan 26)",
+  "data": [
+   98.6,
+   98.8,
+   98.9,
+   98.7,
+   99,
+   99.1,
+   99.2,
+   99.1,
+   99.2,
+   99.3,
+   99.3,
+   99.4
+  ]
+ },
+ "previousYear": {
+  "label": "FY25 (Feb 24 – Jan 25)",
+  "data": [
+   97.4,
+   97.6,
+   97.7,
+   97.6,
+   97.9,
+   98,
+   98.1,
+   98,
+   98.1,
+   98.2,
+   98.2,
+   98.3
+  ]
+ },
+ "tableTitle": "ATS → CRM sync — processing volumes & latency",
+ "tableNote": "Event volumes in thousands · Latency in seconds · Full fiscal year (Feb – Jan)",
+ "tableRows": [
+  {
+   "label": "Total ATS HS update events (K)",
+   "highlight": false,
+   "data": [
+    842,
+    860,
+    878,
+    870,
+    892,
+    910,
+    928,
+    918,
+    940,
+    958,
+    976,
+    995
+   ]
+  },
+  {
+   "label": "Successfully applied (K)",
+   "highlight": false,
+   "data": [
+    830,
+    849,
+    868,
+    858,
+    883,
+    902,
+    920,
+    910,
+    932,
+    951,
+    969,
+    989
+   ]
+  },
+  {
+   "label": "Failed / dropped events (K)",
+   "highlight": false,
+   "data": [
+    12,
+    11,
+    10,
+    12,
+    9,
+    8,
+    8,
+    8,
+    8,
+    7,
+    7,
+    6
+   ]
+  },
+  {
+   "label": "Processing success rate (%)",
+   "highlight": true,
+   "data": [
+    98.6,
+    98.8,
+    98.9,
+    98.7,
+    99,
+    99.1,
+    99.2,
+    99.1,
+    99.2,
+    99.3,
+    99.3,
+    99.4
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "Latency P50 (sec)",
+   "highlight": false,
+   "data": [
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "label": "Latency P95 (sec)",
+   "highlight": false,
+   "data": [
+    18,
+    17,
+    17,
+    16,
+    15,
+    15,
+    14,
+    14,
+    13,
+    13,
+    12,
+    12
+   ]
+  }
+ ],
+ "secondaryTable": {
+  "title": "Processing success rate by ATS vendor",
+  "note": "Top integration partners · Full fiscal year (Feb – Jan)",
+  "tableRows": [
+   {
+    "label": "Workday",
+    "highlight": false,
+    "data": [
+     99.1,
+     99.2,
+     99.3,
+     99.2,
+     99.4,
+     99.4,
+     99.5,
+     99.4,
+     99.5,
+     99.6,
+     99.6,
+     99.7
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "SAP SuccessFactors",
+    "highlight": false,
+    "data": [
+     98.4,
+     98.6,
+     98.7,
+     98.6,
+     98.9,
+     99,
+     99.1,
+     99,
+     99.1,
+     99.2,
+     99.2,
+     99.3
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "Oracle / Taleo",
+    "highlight": false,
+    "data": [
+     97.9,
+     98.1,
+     98.2,
+     98.1,
+     98.4,
+     98.5,
+     98.6,
+     98.5,
+     98.6,
+     98.7,
+     98.7,
+     98.8
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "iCIMS",
+    "highlight": false,
+    "data": [
+     98.2,
+     98.4,
+     98.5,
+     98.4,
+     98.7,
+     98.8,
+     98.9,
+     98.8,
+     98.9,
+     99,
+     99,
+     99.1
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "Other / Native API",
+    "highlight": false,
+    "data": [
+     98.8,
+     98.9,
+     99,
+     98.9,
+     99.1,
+     99.2,
+     99.3,
+     99.2,
+     99.3,
+     99.4,
+     99.4,
+     99.5
+    ],
+    "fmt": "%"
+   }
+  ]
+ }
+}

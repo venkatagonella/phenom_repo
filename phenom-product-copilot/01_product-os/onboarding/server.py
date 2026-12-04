@@ -148,7 +148,7 @@ def catalog() -> list[dict]:
         except (OSError, ValueError, KeyError):
             pass
     candidates = list((REPO_ROOT / "skills").glob("*.md"))
-    candidates.extend((REPO_ROOT / "skills").glob("*/SKILL.md"))
+    candidates.extend((REPO_ROOT / "skills").rglob("SKILL.md"))  # also grouped: skills/product/<area>/<name>/
     items: list[dict] = []
     for path in sorted(candidates):
         metadata = skill_frontmatter(path)

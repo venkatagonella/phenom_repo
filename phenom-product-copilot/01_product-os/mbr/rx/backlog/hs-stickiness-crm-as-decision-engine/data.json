@@ -1,0 +1,182 @@
+{
+ "gap": true,
+ "isNew": true,
+ "chartType": "line-cy-py",
+ "metricLabel": "CRM-initiated HS change rate (%)",
+ "goalValue": 55,
+ "goalLabel": "Goal: 55%",
+ "currentYear": {
+  "label": "FY26 (Feb 25 – Jan 26)",
+  "data": [
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   46,
+   48,
+   49,
+   50,
+   52
+  ]
+ },
+ "previousYear": {
+  "label": "FY25 (Feb 24 – Jan 25)",
+  "data": [
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   36,
+   38,
+   39,
+   40,
+   42
+  ]
+ },
+ "tableTitle": "Decision origin — CRM-initiated vs ATS-pushed HS changes",
+ "tableNote": "CRM-initiated = recruiter acted in Phenom first · ATS-pushed = ATS sent the event and CRM mirrored it · Full fiscal year (Feb – Jan)",
+ "tableRows": [
+  {
+   "label": "Total HS changes",
+   "highlight": false,
+   "data": [
+    24800,
+    25200,
+    25600,
+    25300,
+    25750,
+    26180,
+    26520,
+    26300,
+    26600,
+    26920,
+    27250,
+    27580
+   ]
+  },
+  {
+   "label": "CRM-initiated (acted in Phenom)",
+   "highlight": false,
+   "data": [
+    9920,
+    10332,
+    10752,
+    10879,
+    11330,
+    11781,
+    12199,
+    12098,
+    12768,
+    13191,
+    13625,
+    14342
+   ]
+  },
+  {
+   "label": "ATS-pushed (mirrored)",
+   "highlight": false,
+   "data": [
+    14880,
+    14868,
+    14848,
+    14421,
+    14420,
+    14399,
+    14321,
+    14202,
+    13832,
+    13729,
+    13625,
+    13238
+   ]
+  },
+  {
+   "label": "CRM-initiated rate (%)",
+   "highlight": true,
+   "data": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    46,
+    48,
+    49,
+    50,
+    52
+   ],
+   "fmt": "%"
+  }
+ ],
+ "secondaryTable": {
+  "title": "CRM-initiated rate by customer integration type",
+  "note": "Higher = the platform is the decision layer, not just a display layer · Full fiscal year (Feb – Jan)",
+  "tableRows": [
+   {
+    "label": "2-way hiring status integration",
+    "highlight": false,
+    "data": [
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     58,
+     60,
+     61,
+     62,
+     64
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "1-way hiring status integration",
+    "highlight": false,
+    "data": [
+     22,
+     23,
+     24,
+     24,
+     25,
+     26,
+     27,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "Phenom Hire",
+    "highlight": true,
+    "data": [
+     88,
+     89,
+     90,
+     90,
+     91,
+     92,
+     93,
+     93,
+     94,
+     95,
+     96,
+     97
+    ],
+    "fmt": "%"
+   }
+  ]
+ }
+}

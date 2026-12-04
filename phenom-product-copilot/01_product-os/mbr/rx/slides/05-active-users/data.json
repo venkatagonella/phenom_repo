@@ -1,0 +1,1767 @@
+{
+ "gap": true,
+ "isNew": true,
+ "chartType": "weeks-months",
+ "chartUnit": "K",
+ "metricLabel": "Active recruiters (K)",
+ "weekLabels": [
+  "W43",
+  "W44",
+  "W45",
+  "W46",
+  "W47",
+  "W48"
+ ],
+ "monthLabels": [
+  "Dec",
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov"
+ ],
+ "cyLabel": "This year",
+ "pyLabel": "Last year",
+ "pods": {
+  "All": {
+   "cy": {
+    "weeks": [
+     9.2,
+     9.4,
+     9.2,
+     9.5,
+     9.6,
+     9.5
+    ],
+    "months": [
+     12.7,
+     13,
+     13.3,
+     13.5,
+     13.7,
+     13.9,
+     14.2,
+     14.4,
+     14.7,
+     14.8,
+     15.1,
+     15.3
+    ]
+   },
+   "py": {
+    "weeks": [
+     8.3,
+     8.5,
+     8.3,
+     8.6,
+     8.6,
+     8.6
+    ],
+    "months": [
+     11.4,
+     11.7,
+     12,
+     12.2,
+     12.3,
+     12.5,
+     12.8,
+     13,
+     13.2,
+     13.3,
+     13.6,
+     13.8
+    ]
+   },
+   "wmTables": [
+    {
+     "title": "Active recruiters by persona",
+     "note": "",
+     "rows": [
+      {
+       "label": "Recruiter",
+       "highlight": false,
+       "weeks": [
+        5704,
+        5828,
+        5704,
+        5890,
+        5952,
+        5890
+       ],
+       "months": [
+        7874,
+        8060,
+        8246,
+        8370,
+        8494,
+        8618,
+        8804,
+        8928,
+        9114,
+        9176,
+        9362,
+        9486
+       ]
+      },
+      {
+       "label": "Sourcer",
+       "highlight": false,
+       "weeks": [
+        1288,
+        1316,
+        1288,
+        1330,
+        1344,
+        1330
+       ],
+       "months": [
+        1778,
+        1820,
+        1862,
+        1890,
+        1918,
+        1946,
+        1988,
+        2016,
+        2058,
+        2072,
+        2114,
+        2142
+       ]
+      },
+      {
+       "label": "Coordinator",
+       "highlight": false,
+       "weeks": [
+        1196,
+        1222,
+        1196,
+        1235,
+        1248,
+        1235
+       ],
+       "months": [
+        1651,
+        1690,
+        1729,
+        1755,
+        1781,
+        1807,
+        1846,
+        1872,
+        1911,
+        1924,
+        1963,
+        1989
+       ]
+      },
+      {
+       "label": "TA leader",
+       "highlight": false,
+       "weeks": [
+        644,
+        658,
+        644,
+        665,
+        672,
+        665
+       ],
+       "months": [
+        889,
+        910,
+        931,
+        945,
+        959,
+        973,
+        994,
+        1008,
+        1029,
+        1036,
+        1057,
+        1071
+       ]
+      },
+      {
+       "label": "Other recruiting roles",
+       "highlight": false,
+       "weeks": [
+        368,
+        376,
+        368,
+        380,
+        384,
+        380
+       ],
+       "months": [
+        508,
+        520,
+        532,
+        540,
+        548,
+        556,
+        568,
+        576,
+        588,
+        592,
+        604,
+        612
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Active recruiters by tier",
+     "note": "",
+     "rows": [
+      {
+       "label": "Elite",
+       "highlight": false,
+       "weeks": [
+        2484,
+        2538,
+        2484,
+        2565,
+        2592,
+        2565
+       ],
+       "months": [
+        3429,
+        3510,
+        3591,
+        3645,
+        3699,
+        3753,
+        3834,
+        3888,
+        3969,
+        3996,
+        4077,
+        4131
+       ]
+      },
+      {
+       "label": "Enterprise",
+       "highlight": false,
+       "weeks": [
+        3312,
+        3384,
+        3312,
+        3420,
+        3456,
+        3420
+       ],
+       "months": [
+        4572,
+        4680,
+        4788,
+        4860,
+        4932,
+        5004,
+        5112,
+        5184,
+        5292,
+        5328,
+        5436,
+        5508
+       ]
+      },
+      {
+       "label": "Strategic Majors",
+       "highlight": false,
+       "weeks": [
+        1104,
+        1128,
+        1104,
+        1140,
+        1152,
+        1140
+       ],
+       "months": [
+        1524,
+        1560,
+        1596,
+        1620,
+        1644,
+        1668,
+        1704,
+        1728,
+        1764,
+        1776,
+        1812,
+        1836
+       ]
+      },
+      {
+       "label": "Majors",
+       "highlight": false,
+       "weeks": [
+        2300,
+        2350,
+        2300,
+        2375,
+        2400,
+        2375
+       ],
+       "months": [
+        3175,
+        3250,
+        3325,
+        3375,
+        3425,
+        3475,
+        3550,
+        3600,
+        3675,
+        3700,
+        3775,
+        3825
+       ]
+      }
+     ]
+    }
+   ],
+   "rankTables": [
+    {
+     "title": "Top 5 customers — growth in active recruiters",
+     "columns": [
+      {
+       "label": "Customer"
+      },
+      {
+       "label": "Industry"
+      },
+      {
+       "label": "Active recruiters · Oct"
+      },
+      {
+       "label": "Active recruiters · Nov"
+      },
+      {
+       "label": "Change",
+       "fmt": "+"
+      },
+      {
+       "label": "Change (%)",
+       "fmt": "%"
+      }
+     ],
+     "rows": [
+      [
+       "Customer A",
+       "Tech / IT Services",
+       2140,
+       2386,
+       246,
+       11.5
+      ],
+      [
+       "Customer B",
+       "Manufacturing",
+       612,
+       744,
+       132,
+       21.6
+      ],
+      [
+       "Customer C",
+       "Utilities",
+       188,
+       251,
+       63,
+       33.5
+      ],
+      [
+       "Customer D",
+       "Finserv",
+       402,
+       458,
+       56,
+       13.9
+      ],
+      [
+       "Customer E",
+       "Retail",
+       1310,
+       1362,
+       52,
+       4
+      ]
+     ]
+    },
+    {
+     "title": "Bottom 5 customers — decline in active recruiters",
+     "columns": [
+      {
+       "label": "Customer"
+      },
+      {
+       "label": "Industry"
+      },
+      {
+       "label": "Active recruiters · Oct"
+      },
+      {
+       "label": "Active recruiters · Nov"
+      },
+      {
+       "label": "Change",
+       "fmt": "+"
+      },
+      {
+       "label": "Change (%)",
+       "fmt": "%"
+      }
+     ],
+     "rows": [
+      [
+       "Customer F",
+       "Finserv",
+       890,
+       612,
+       -278,
+       -31.2
+      ],
+      [
+       "Customer G",
+       "Education",
+       486,
+       301,
+       -185,
+       -38.1
+      ],
+      [
+       "Customer H",
+       "Logistics / Supply Chain",
+       475,
+       401,
+       -74,
+       -15.6
+      ],
+      [
+       "Customer I",
+       "Retail",
+       236,
+       198,
+       -38,
+       -16.1
+      ],
+      [
+       "Customer J",
+       "Food, Beverage & Tobacco",
+       154,
+       131,
+       -23,
+       -14.9
+      ]
+     ]
+    }
+   ]
+  },
+  "Phenom x ATS": {
+   "cy": {
+    "weeks": [
+     8.1,
+     8.27,
+     8.1,
+     8.36,
+     8.45,
+     8.36
+    ],
+    "months": [
+     11.18,
+     11.44,
+     11.7,
+     11.88,
+     12.06,
+     12.23,
+     12.5,
+     12.67,
+     12.94,
+     13.02,
+     13.29,
+     13.46
+    ]
+   },
+   "py": {
+    "weeks": [
+     7.3,
+     7.48,
+     7.3,
+     7.57,
+     7.57,
+     7.57
+    ],
+    "months": [
+     10.03,
+     10.3,
+     10.56,
+     10.74,
+     10.82,
+     11,
+     11.26,
+     11.44,
+     11.62,
+     11.7,
+     11.97,
+     12.14
+    ]
+   },
+   "wmTables": [
+    {
+     "title": "Active recruiters by persona",
+     "note": "",
+     "rows": [
+      {
+       "label": "Recruiter",
+       "highlight": false,
+       "weeks": [
+        4939,
+        5046,
+        4939,
+        5100,
+        5153,
+        5100
+       ],
+       "months": [
+        6817,
+        6978,
+        7139,
+        7247,
+        7354,
+        7462,
+        7623,
+        7730,
+        7891,
+        7945,
+        8106,
+        8213
+       ]
+      },
+      {
+       "label": "Sourcer",
+       "highlight": false,
+       "weeks": [
+        1214,
+        1241,
+        1214,
+        1254,
+        1267,
+        1254
+       ],
+       "months": [
+        1676,
+        1716,
+        1756,
+        1782,
+        1808,
+        1835,
+        1874,
+        1901,
+        1940,
+        1954,
+        1993,
+        2020
+       ]
+      },
+      {
+       "label": "Coordinator",
+       "highlight": false,
+       "weeks": [
+        1052,
+        1075,
+        1052,
+        1087,
+        1098,
+        1087
+       ],
+       "months": [
+        1453,
+        1487,
+        1522,
+        1544,
+        1567,
+        1590,
+        1624,
+        1647,
+        1682,
+        1693,
+        1727,
+        1750
+       ]
+      },
+      {
+       "label": "TA leader",
+       "highlight": false,
+       "weeks": [
+        567,
+        579,
+        567,
+        585,
+        591,
+        585
+       ],
+       "months": [
+        782,
+        801,
+        819,
+        832,
+        844,
+        856,
+        875,
+        887,
+        906,
+        912,
+        930,
+        942
+       ]
+      },
+      {
+       "label": "Other recruiting roles",
+       "highlight": false,
+       "weeks": [
+        324,
+        331,
+        324,
+        334,
+        339,
+        334
+       ],
+       "months": [
+        448,
+        458,
+        468,
+        475,
+        483,
+        489,
+        500,
+        507,
+        517,
+        520,
+        532,
+        539
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Active recruiters by tier",
+     "note": "",
+     "rows": [
+      {
+       "label": "Elite",
+       "highlight": false,
+       "weeks": [
+        2267,
+        2316,
+        2267,
+        2341,
+        2365,
+        2341
+       ],
+       "months": [
+        3129,
+        3203,
+        3277,
+        3326,
+        3376,
+        3425,
+        3499,
+        3548,
+        3622,
+        3647,
+        3721,
+        3770
+       ]
+      },
+      {
+       "label": "Enterprise",
+       "highlight": false,
+       "weeks": [
+        2915,
+        2978,
+        2915,
+        3010,
+        3041,
+        3010
+       ],
+       "months": [
+        4023,
+        4118,
+        4213,
+        4277,
+        4340,
+        4404,
+        4499,
+        4562,
+        4657,
+        4689,
+        4784,
+        4847
+       ]
+      },
+      {
+       "label": "Strategic Majors",
+       "highlight": false,
+       "weeks": [
+        972,
+        993,
+        972,
+        1003,
+        1014,
+        1003
+       ],
+       "months": [
+        1341,
+        1373,
+        1404,
+        1426,
+        1447,
+        1468,
+        1500,
+        1521,
+        1552,
+        1563,
+        1595,
+        1616
+       ]
+      },
+      {
+       "label": "Majors",
+       "highlight": false,
+       "weeks": [
+        1942,
+        1985,
+        1942,
+        2006,
+        2028,
+        2006
+       ],
+       "months": [
+        2683,
+        2746,
+        2810,
+        2851,
+        2893,
+        2935,
+        2998,
+        3041,
+        3105,
+        3125,
+        3188,
+        3231
+       ]
+      }
+     ]
+    }
+   ],
+   "rankTables": [
+    {
+     "title": "Top 5 customers — growth in active recruiters",
+     "columns": [
+      {
+       "label": "Customer"
+      },
+      {
+       "label": "Industry"
+      },
+      {
+       "label": "Active recruiters · Oct"
+      },
+      {
+       "label": "Active recruiters · Nov"
+      },
+      {
+       "label": "Change",
+       "fmt": "+"
+      },
+      {
+       "label": "Change (%)",
+       "fmt": "%"
+      }
+     ],
+     "rows": [
+      [
+       "Customer A",
+       "Tech / IT Services",
+       2140,
+       2386,
+       246,
+       11.5
+      ],
+      [
+       "Customer B",
+       "Manufacturing",
+       612,
+       744,
+       132,
+       21.6
+      ],
+      [
+       "Customer C",
+       "Utilities",
+       188,
+       251,
+       63,
+       33.5
+      ],
+      [
+       "Customer D",
+       "Finserv",
+       402,
+       458,
+       56,
+       13.9
+      ],
+      [
+       "Customer E",
+       "Retail",
+       1310,
+       1362,
+       52,
+       4
+      ]
+     ]
+    },
+    {
+     "title": "Bottom 5 customers — decline in active recruiters",
+     "columns": [
+      {
+       "label": "Customer"
+      },
+      {
+       "label": "Industry"
+      },
+      {
+       "label": "Active recruiters · Oct"
+      },
+      {
+       "label": "Active recruiters · Nov"
+      },
+      {
+       "label": "Change",
+       "fmt": "+"
+      },
+      {
+       "label": "Change (%)",
+       "fmt": "%"
+      }
+     ],
+     "rows": [
+      [
+       "Customer F",
+       "Finserv",
+       890,
+       612,
+       -278,
+       -31.2
+      ],
+      [
+       "Customer G",
+       "Education",
+       486,
+       301,
+       -185,
+       -38.1
+      ],
+      [
+       "Customer H",
+       "Logistics / Supply Chain",
+       475,
+       401,
+       -74,
+       -15.6
+      ],
+      [
+       "Customer I",
+       "Retail",
+       236,
+       198,
+       -38,
+       -16.1
+      ],
+      [
+       "Customer J",
+       "Food, Beverage & Tobacco",
+       154,
+       131,
+       -23,
+       -14.9
+      ]
+     ]
+    }
+   ]
+  },
+  "Phenom Hire": {
+   "cy": {
+    "weeks": [
+     1.1,
+     1.13,
+     1.1,
+     1.14,
+     1.15,
+     1.14
+    ],
+    "months": [
+     1.52,
+     1.56,
+     1.6,
+     1.62,
+     1.64,
+     1.67,
+     1.7,
+     1.73,
+     1.76,
+     1.78,
+     1.81,
+     1.84
+    ]
+   },
+   "py": {
+    "weeks": [
+     1,
+     1.02,
+     1,
+     1.03,
+     1.03,
+     1.03
+    ],
+    "months": [
+     1.37,
+     1.4,
+     1.44,
+     1.46,
+     1.48,
+     1.5,
+     1.54,
+     1.56,
+     1.58,
+     1.6,
+     1.63,
+     1.66
+    ]
+   },
+   "wmTables": [
+    {
+     "title": "Active recruiters by persona",
+     "note": "",
+     "rows": [
+      {
+       "label": "Recruiter",
+       "highlight": false,
+       "weeks": [
+        751,
+        767,
+        751,
+        775,
+        783,
+        775
+       ],
+       "months": [
+        1036,
+        1061,
+        1085,
+        1102,
+        1118,
+        1134,
+        1159,
+        1175,
+        1200,
+        1208,
+        1232,
+        1248
+       ]
+      },
+      {
+       "label": "Sourcer",
+       "highlight": false,
+       "weeks": [
+        88,
+        90,
+        88,
+        91,
+        92,
+        91
+       ],
+       "months": [
+        122,
+        125,
+        128,
+        130,
+        132,
+        133,
+        136,
+        138,
+        141,
+        142,
+        145,
+        147
+       ]
+      },
+      {
+       "label": "Coordinator",
+       "highlight": false,
+       "weeks": [
+        166,
+        169,
+        166,
+        171,
+        173,
+        171
+       ],
+       "months": [
+        229,
+        234,
+        239,
+        243,
+        247,
+        250,
+        256,
+        259,
+        265,
+        266,
+        272,
+        275
+       ]
+      },
+      {
+       "label": "TA leader",
+       "highlight": false,
+       "weeks": [
+        66,
+        68,
+        66,
+        68,
+        69,
+        68
+       ],
+       "months": [
+        91,
+        94,
+        96,
+        97,
+        99,
+        100,
+        102,
+        104,
+        106,
+        107,
+        109,
+        110
+       ]
+      },
+      {
+       "label": "Other recruiting roles",
+       "highlight": false,
+       "weeks": [
+        33,
+        34,
+        33,
+        35,
+        35,
+        35
+       ],
+       "months": [
+        46,
+        46,
+        48,
+        48,
+        48,
+        51,
+        51,
+        52,
+        52,
+        53,
+        54,
+        56
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Active recruiters by tier",
+     "note": "",
+     "rows": [
+      {
+       "label": "Elite",
+       "highlight": false,
+       "weeks": [
+        199,
+        203,
+        199,
+        205,
+        207,
+        205
+       ],
+       "months": [
+        274,
+        281,
+        287,
+        292,
+        296,
+        300,
+        307,
+        311,
+        318,
+        320,
+        326,
+        330
+       ]
+      },
+      {
+       "label": "Enterprise",
+       "highlight": false,
+       "weeks": [
+        408,
+        417,
+        408,
+        422,
+        426,
+        422
+       ],
+       "months": [
+        564,
+        577,
+        591,
+        599,
+        608,
+        617,
+        630,
+        639,
+        653,
+        657,
+        670,
+        679
+       ]
+      },
+      {
+       "label": "Strategic Majors",
+       "highlight": false,
+       "weeks": [
+        99,
+        102,
+        99,
+        103,
+        104,
+        103
+       ],
+       "months": [
+        137,
+        140,
+        144,
+        146,
+        148,
+        150,
+        153,
+        156,
+        159,
+        160,
+        163,
+        165
+       ]
+      },
+      {
+       "label": "Majors",
+       "highlight": false,
+       "weeks": [
+        398,
+        406,
+        398,
+        410,
+        415,
+        410
+       ],
+       "months": [
+        549,
+        562,
+        574,
+        583,
+        592,
+        601,
+        614,
+        622,
+        634,
+        639,
+        653,
+        662
+       ]
+      }
+     ]
+    }
+   ],
+   "rankTables": [
+    {
+     "title": "Top 5 customers — growth in active recruiters",
+     "columns": [
+      {
+       "label": "Customer"
+      },
+      {
+       "label": "Industry"
+      },
+      {
+       "label": "Active recruiters · Oct"
+      },
+      {
+       "label": "Active recruiters · Nov"
+      },
+      {
+       "label": "Change",
+       "fmt": "+"
+      },
+      {
+       "label": "Change (%)",
+       "fmt": "%"
+      }
+     ],
+     "rows": [
+      [
+       "Phenom Hire customer A",
+       "Healthcare",
+       210,
+       262,
+       52,
+       24.8
+      ],
+      [
+       "Phenom Hire customer B",
+       "Retail",
+       148,
+       181,
+       33,
+       22.3
+      ],
+      [
+       "Phenom Hire customer C",
+       "Hospitality",
+       96,
+       121,
+       25,
+       26
+      ],
+      [
+       "Phenom Hire customer D",
+       "Manufacturing",
+       74,
+       92,
+       18,
+       24.3
+      ],
+      [
+       "Phenom Hire customer E",
+       "Finserv",
+       61,
+       72,
+       11,
+       18
+      ]
+     ]
+    },
+    {
+     "title": "Bottom 5 customers — decline in active recruiters",
+     "columns": [
+      {
+       "label": "Customer"
+      },
+      {
+       "label": "Industry"
+      },
+      {
+       "label": "Active recruiters · Oct"
+      },
+      {
+       "label": "Active recruiters · Nov"
+      },
+      {
+       "label": "Change",
+       "fmt": "+"
+      },
+      {
+       "label": "Change (%)",
+       "fmt": "%"
+      }
+     ],
+     "rows": [
+      [
+       "Phenom Hire customer F",
+       "Retail",
+       188,
+       151,
+       -37,
+       -19.7
+      ],
+      [
+       "Phenom Hire customer G",
+       "Healthcare",
+       122,
+       101,
+       -21,
+       -17.2
+      ],
+      [
+       "Phenom Hire customer H",
+       "Logistics / Supply Chain",
+       66,
+       52,
+       -14,
+       -21.2
+      ],
+      [
+       "Phenom Hire customer I",
+       "Education",
+       41,
+       33,
+       -8,
+       -19.5
+      ],
+      [
+       "Phenom Hire customer J",
+       "Commercial Services",
+       29,
+       24,
+       -5,
+       -17.2
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "cy": {
+  "weeks": [
+   9.2,
+   9.4,
+   9.2,
+   9.5,
+   9.6,
+   9.5
+  ],
+  "months": [
+   12.7,
+   13,
+   13.3,
+   13.5,
+   13.7,
+   13.9,
+   14.2,
+   14.4,
+   14.7,
+   14.8,
+   15.1,
+   15.3
+  ]
+ },
+ "py": {
+  "weeks": [
+   8.3,
+   8.5,
+   8.3,
+   8.6,
+   8.6,
+   8.6
+  ],
+  "months": [
+   11.4,
+   11.7,
+   12,
+   12.2,
+   12.3,
+   12.5,
+   12.8,
+   13,
+   13.2,
+   13.3,
+   13.6,
+   13.8
+  ]
+ },
+ "wmTables": [
+  {
+   "title": "Active recruiters by persona",
+   "note": "",
+   "rows": [
+    {
+     "label": "Recruiter",
+     "highlight": false,
+     "weeks": [
+      5704,
+      5828,
+      5704,
+      5890,
+      5952,
+      5890
+     ],
+     "months": [
+      7874,
+      8060,
+      8246,
+      8370,
+      8494,
+      8618,
+      8804,
+      8928,
+      9114,
+      9176,
+      9362,
+      9486
+     ]
+    },
+    {
+     "label": "Sourcer",
+     "highlight": false,
+     "weeks": [
+      1288,
+      1316,
+      1288,
+      1330,
+      1344,
+      1330
+     ],
+     "months": [
+      1778,
+      1820,
+      1862,
+      1890,
+      1918,
+      1946,
+      1988,
+      2016,
+      2058,
+      2072,
+      2114,
+      2142
+     ]
+    },
+    {
+     "label": "Coordinator",
+     "highlight": false,
+     "weeks": [
+      1196,
+      1222,
+      1196,
+      1235,
+      1248,
+      1235
+     ],
+     "months": [
+      1651,
+      1690,
+      1729,
+      1755,
+      1781,
+      1807,
+      1846,
+      1872,
+      1911,
+      1924,
+      1963,
+      1989
+     ]
+    },
+    {
+     "label": "TA leader",
+     "highlight": false,
+     "weeks": [
+      644,
+      658,
+      644,
+      665,
+      672,
+      665
+     ],
+     "months": [
+      889,
+      910,
+      931,
+      945,
+      959,
+      973,
+      994,
+      1008,
+      1029,
+      1036,
+      1057,
+      1071
+     ]
+    },
+    {
+     "label": "Other recruiting roles",
+     "highlight": false,
+     "weeks": [
+      368,
+      376,
+      368,
+      380,
+      384,
+      380
+     ],
+     "months": [
+      508,
+      520,
+      532,
+      540,
+      548,
+      556,
+      568,
+      576,
+      588,
+      592,
+      604,
+      612
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Active recruiters by tier",
+   "note": "",
+   "rows": [
+    {
+     "label": "Elite",
+     "highlight": false,
+     "weeks": [
+      2484,
+      2538,
+      2484,
+      2565,
+      2592,
+      2565
+     ],
+     "months": [
+      3429,
+      3510,
+      3591,
+      3645,
+      3699,
+      3753,
+      3834,
+      3888,
+      3969,
+      3996,
+      4077,
+      4131
+     ]
+    },
+    {
+     "label": "Enterprise",
+     "highlight": false,
+     "weeks": [
+      3312,
+      3384,
+      3312,
+      3420,
+      3456,
+      3420
+     ],
+     "months": [
+      4572,
+      4680,
+      4788,
+      4860,
+      4932,
+      5004,
+      5112,
+      5184,
+      5292,
+      5328,
+      5436,
+      5508
+     ]
+    },
+    {
+     "label": "Strategic Majors",
+     "highlight": false,
+     "weeks": [
+      1104,
+      1128,
+      1104,
+      1140,
+      1152,
+      1140
+     ],
+     "months": [
+      1524,
+      1560,
+      1596,
+      1620,
+      1644,
+      1668,
+      1704,
+      1728,
+      1764,
+      1776,
+      1812,
+      1836
+     ]
+    },
+    {
+     "label": "Majors",
+     "highlight": false,
+     "weeks": [
+      2300,
+      2350,
+      2300,
+      2375,
+      2400,
+      2375
+     ],
+     "months": [
+      3175,
+      3250,
+      3325,
+      3375,
+      3425,
+      3475,
+      3550,
+      3600,
+      3675,
+      3700,
+      3775,
+      3825
+     ]
+    }
+   ]
+  }
+ ],
+ "rankTables": [
+  {
+   "title": "Top 5 customers — growth in active recruiters",
+   "columns": [
+    {
+     "label": "Customer"
+    },
+    {
+     "label": "Industry"
+    },
+    {
+     "label": "Active recruiters · Oct"
+    },
+    {
+     "label": "Active recruiters · Nov"
+    },
+    {
+     "label": "Change",
+     "fmt": "+"
+    },
+    {
+     "label": "Change (%)",
+     "fmt": "%"
+    }
+   ],
+   "rows": [
+    [
+     "Customer A",
+     "Tech / IT Services",
+     2140,
+     2386,
+     246,
+     11.5
+    ],
+    [
+     "Customer B",
+     "Manufacturing",
+     612,
+     744,
+     132,
+     21.6
+    ],
+    [
+     "Customer C",
+     "Utilities",
+     188,
+     251,
+     63,
+     33.5
+    ],
+    [
+     "Customer D",
+     "Finserv",
+     402,
+     458,
+     56,
+     13.9
+    ],
+    [
+     "Customer E",
+     "Retail",
+     1310,
+     1362,
+     52,
+     4
+    ]
+   ]
+  },
+  {
+   "title": "Bottom 5 customers — decline in active recruiters",
+   "columns": [
+    {
+     "label": "Customer"
+    },
+    {
+     "label": "Industry"
+    },
+    {
+     "label": "Active recruiters · Oct"
+    },
+    {
+     "label": "Active recruiters · Nov"
+    },
+    {
+     "label": "Change",
+     "fmt": "+"
+    },
+    {
+     "label": "Change (%)",
+     "fmt": "%"
+    }
+   ],
+   "rows": [
+    [
+     "Customer F",
+     "Finserv",
+     890,
+     612,
+     -278,
+     -31.2
+    ],
+    [
+     "Customer G",
+     "Education",
+     486,
+     301,
+     -185,
+     -38.1
+    ],
+    [
+     "Customer H",
+     "Logistics / Supply Chain",
+     475,
+     401,
+     -74,
+     -15.6
+    ],
+    [
+     "Customer I",
+     "Retail",
+     236,
+     198,
+     -38,
+     -16.1
+    ],
+    [
+     "Customer J",
+     "Food, Beverage & Tobacco",
+     154,
+     131,
+     -23,
+     -14.9
+    ]
+   ]
+  }
+ ]
+}

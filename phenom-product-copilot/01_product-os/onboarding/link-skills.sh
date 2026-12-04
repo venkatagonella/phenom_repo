@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Links every skill folder in skills/ (one with a SKILL.md) into ~/.claude/skills/,
+# Links every skill folder in skills/ (one with a SKILL.md, also grouped ones such as
+# skills/product/automations/<name>/) into ~/.claude/skills/,
 # so it gets a /command in Claude Code. Cursor reads ~/.claude/skills/ too.
 #
 # Links, not copies: `git pull` updates every linked skill in place.
@@ -29,11 +30,33 @@ for link in "$TARGET_DIR"/*; do
 done
 [[ "${1:-}" == "--uninstall" ]] && exit 0
 
-for src in "$SKILLS_DIR"/*/; do
-  src="${src%/}"
-  [[ -f "$src/SKILL.md" ]] || continue
+# Skill folders: skills/<name>/ and grouped ones such as skills/product/<area>/<name>/.
+# A folder with a SKILL.md is a skill; nothing inside it is scanned further.
+find_skill_folders() {
+  local dir="$1" sub
+  for sub in "$dir"/*/; do
+    sub="${sub%/}"
+    [[ -d "$sub" ]] || continue
+    if [[ -f "$sub/SKILL.md" ]]; then
+      echo "$sub"
+    else
+      find_skill_folders "$sub"
+    fi
+  done
+}
+
+seen=" "
+while IFS= read -r src; do
+  [[ -n "$src" ]] || continue
   name="$(basename "$src")"
   dst="$TARGET_DIR/$name"
+
+  # Slash commands are flat, so two skills with the same folder name would collide.
+  if [[ "$seen" == *" $name "* ]]; then
+    echo "skipped  $name  (duplicate name at ${src#"$SKILLS_DIR"/}; rename one of the folders)"
+    continue
+  fi
+  seen="$seen$name "
 
   # Retired skills (metadata.status: retired) lose their slash command.
   if grep -qE '^[[:space:]]+status:[[:space:]]*retired' "$src/SKILL.md"; then
@@ -55,7 +78,7 @@ for src in "$SKILLS_DIR"/*/; do
     ln -s "$src" "$dst"
     echo "linked   $name"
   fi
-done
+done < <(find_skill_folders "$SKILLS_DIR")
 
 if [[ -f "$SKILLS_DIR/graphify/SKILL.md" ]] && ! command -v graphify >/dev/null 2>&1; then
   echo

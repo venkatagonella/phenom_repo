@@ -1,0 +1,423 @@
+{
+ "gap": true,
+ "isNew": true,
+ "chartType": "weeks-months",
+ "chartUnit": "%",
+ "metricLabel": "Recruiters working their jobs (%)",
+ "goalValue": 70,
+ "goalLabel": "Goal: 70%",
+ "weekLabels": [
+  "W43",
+  "W44",
+  "W45",
+  "W46",
+  "W47",
+  "W48"
+ ],
+ "monthLabels": [
+  "Dec",
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov"
+ ],
+ "cyLabel": "This year",
+ "pyLabel": "Last year",
+ "cy": {
+  "weeks": [
+   50.2,
+   51,
+   50.6,
+   51.8,
+   52.3,
+   52
+  ],
+  "months": [
+   39.8,
+   40.6,
+   41.5,
+   42.4,
+   44,
+   46.8,
+   48.1,
+   49.5,
+   50.9,
+   52.6,
+   53.8,
+   54.8
+  ]
+ },
+ "py": {
+  "weeks": [
+   41.2,
+   41.6,
+   41.4,
+   42,
+   42.3,
+   42.1
+  ],
+  "months": [
+   33.1,
+   33.6,
+   34.2,
+   34.9,
+   35.8,
+   37.4,
+   38.5,
+   39.6,
+   40.6,
+   41.8,
+   42.9,
+   43.6
+  ]
+ },
+ "wmTables": [
+  {
+   "title": "Recruiters working their jobs",
+   "note": "Working = ≥5 key actions on assigned open jobs in the period · action rows overlap, so they do not sum",
+   "rows": [
+    {
+     "label": "Recruiters on ≥1 open job (K)",
+     "highlight": false,
+     "weeks": [
+      16.8,
+      16.9,
+      17,
+      17.1,
+      17.2,
+      17.2
+     ],
+     "months": [
+      5.9,
+      6.2,
+      6.5,
+      6.7,
+      6.9,
+      7.1,
+      9.2,
+      11.2,
+      13,
+      14.8,
+      16.4,
+      17.2
+     ]
+    },
+    {
+     "label": "Recruiters with ≥5 key actions (K)",
+     "highlight": false,
+     "weeks": [
+      8.4,
+      8.6,
+      8.6,
+      8.9,
+      9,
+      8.9
+     ],
+     "months": [
+      2.3,
+      2.5,
+      2.7,
+      2.8,
+      3,
+      3.3,
+      4.4,
+      5.5,
+      6.6,
+      7.8,
+      8.8,
+      9.4
+     ]
+    },
+    {
+     "label": "Recruiters working their jobs (%)",
+     "highlight": true,
+     "weeks": [
+      50.2,
+      51,
+      50.6,
+      51.8,
+      52.3,
+      52
+     ],
+     "months": [
+      39.8,
+      40.6,
+      41.5,
+      42.4,
+      44,
+      46.8,
+      48.1,
+      49.5,
+      50.9,
+      52.6,
+      53.8,
+      54.8
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "— with ≥1 job action (%)",
+     "highlight": false,
+     "weeks": [
+      71.7,
+      72.5,
+      72.1,
+      73.3,
+      73.8,
+      73.5
+     ],
+     "months": [
+      61.3,
+      62.1,
+      63,
+      63.9,
+      65.5,
+      68.3,
+      69.6,
+      71,
+      72.4,
+      74.1,
+      75.3,
+      76.3
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "— with ≥1 candidate movement (%)",
+     "highlight": false,
+     "weeks": [
+      62.5,
+      63.3,
+      62.9,
+      64.1,
+      64.6,
+      64.3
+     ],
+     "months": [
+      52.1,
+      52.9,
+      53.8,
+      54.7,
+      56.3,
+      59.1,
+      60.4,
+      61.8,
+      63.2,
+      64.9,
+      66.1,
+      67.1
+     ],
+     "fmt": "%"
+    }
+   ]
+  },
+  {
+   "title": "By customer type",
+   "note": "Phenom x ATS = Phenom CRM with an external ATS (1-way or 2-way) · Phenom Hire = Phenom is the ATS",
+   "rows": [
+    {
+     "label": "Phenom x ATS",
+     "highlight": false,
+     "weeks": [
+      49.8,
+      50.6,
+      50.2,
+      51.4,
+      51.9,
+      51.6
+     ],
+     "months": [
+      39.4,
+      40.2,
+      41.1,
+      42,
+      43.6,
+      46.4,
+      47.7,
+      49.1,
+      50.5,
+      52.2,
+      53.4,
+      54.4
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Phenom Hire",
+     "highlight": false,
+     "weeks": [
+      58.2,
+      59,
+      58.6,
+      59.8,
+      60.3,
+      60
+     ],
+     "months": [
+      47.8,
+      48.6,
+      49.5,
+      50.4,
+      52,
+      54.8,
+      56.1,
+      57.5,
+      58.9,
+      60.6,
+      61.8,
+      62.8
+     ],
+     "fmt": "%"
+    }
+   ]
+  },
+  {
+   "title": "By industry — top 5",
+   "note": "Industry from the Salesforce account · top 5 by recruiters on open jobs",
+   "rows": [
+    {
+     "label": "Healthcare",
+     "highlight": false,
+     "weeks": [
+      53.3,
+      54.1,
+      53.7,
+      54.9,
+      55.4,
+      55.1
+     ],
+     "months": [
+      42.9,
+      43.7,
+      44.6,
+      45.5,
+      47.1,
+      49.9,
+      51.2,
+      52.6,
+      54,
+      55.7,
+      56.9,
+      57.9
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Tech / IT Services",
+     "highlight": false,
+     "weeks": [
+      52.4,
+      53.2,
+      52.8,
+      54,
+      54.5,
+      54.2
+     ],
+     "months": [
+      42,
+      42.8,
+      43.7,
+      44.6,
+      46.2,
+      49,
+      50.3,
+      51.7,
+      53.1,
+      54.8,
+      56,
+      57
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Finserv",
+     "highlight": false,
+     "weeks": [
+      51,
+      51.8,
+      51.4,
+      52.6,
+      53.1,
+      52.8
+     ],
+     "months": [
+      40.6,
+      41.4,
+      42.3,
+      43.2,
+      44.8,
+      47.6,
+      48.9,
+      50.3,
+      51.7,
+      53.4,
+      54.6,
+      55.6
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Retail",
+     "highlight": false,
+     "weeks": [
+      45.6,
+      46.4,
+      46,
+      47.2,
+      47.7,
+      47.4
+     ],
+     "months": [
+      35.2,
+      36,
+      36.9,
+      37.8,
+      39.4,
+      42.2,
+      43.5,
+      44.9,
+      46.3,
+      48,
+      49.2,
+      50.2
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Manufacturing",
+     "highlight": false,
+     "weeks": [
+      48.3,
+      49.1,
+      48.7,
+      49.9,
+      50.4,
+      50.1
+     ],
+     "months": [
+      37.9,
+      38.7,
+      39.6,
+      40.5,
+      42.1,
+      44.9,
+      46.2,
+      47.6,
+      49,
+      50.7,
+      51.9,
+      52.9
+     ],
+     "fmt": "%"
+    }
+   ]
+  }
+ ]
+}

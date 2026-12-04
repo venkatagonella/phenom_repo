@@ -34,7 +34,7 @@ This is usually the **first place to check** for "where does the recruiter see/c
 | **`dashboard/`** | `crm-recruiter-dashboard` | Landing MFE |
 | **`search/`** | `crm-profile-search-service`, `crm-domain-search-service`, `crm-filters-ui`, `cp-facet-2.0` | Profile/domain search, filters MFE, legacy `facets2` search monolith |
 | **`pipeline/`** | `crm-hiring-status-service` | Hiring status / pipeline config |
-| **`projects/`** | `crm-projects-ui` | Projects MFE |
+| **`projects/`** | `crm-projects-ui`, `crm-projects-workflows-api` | Projects MFE + projects backend (`/projects-workflows/`, branch `release`) |
 | **`shared/`** | `crm-commons` | Shared Maven libraries (departmentalization, Mongo/ES clients) — not a deployable service |
 | **`storm/`** | `storm-candidates`, `*-conf`, `storm-integrations` | CRM Apache Storm (candidate events, signals/score/automation confs) |
 

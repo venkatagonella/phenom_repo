@@ -1,0 +1,408 @@
+{
+ "isNew": true,
+ "chartType": "weeks-months",
+ "chartUnit": "",
+ "metricLabel": "Feedback tickets created",
+ "weekLabels": [
+  "W43",
+  "W44",
+  "W45",
+  "W46",
+  "W47",
+  "W48"
+ ],
+ "monthLabels": [
+  "Dec",
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov"
+ ],
+ "cyLabel": "This year",
+ "pyLabel": "Last year",
+ "pods": {
+  "Core": {
+   "cy": {
+    "weeks": [
+     9,
+     0,
+     3,
+     8,
+     4,
+     8
+    ],
+    "months": [
+     10,
+     12,
+     21,
+     25,
+     21,
+     15,
+     12,
+     16,
+     14,
+     27,
+     24,
+     23
+    ]
+   },
+   "py": {
+    "weeks": [
+     6,
+     3,
+     4,
+     5,
+     4,
+     6
+    ],
+    "months": [
+     8,
+     10,
+     15,
+     19,
+     17,
+     12,
+     11,
+     13,
+     12,
+     19,
+     18,
+     17
+    ]
+   },
+   "wmTables": [
+    {
+     "title": "Feedback tickets",
+     "note": "",
+     "rows": [
+      {
+       "label": "Tickets created",
+       "highlight": false,
+       "weeks": [
+        9,
+        0,
+        3,
+        8,
+        4,
+        8
+       ],
+       "months": [
+        10,
+        12,
+        21,
+        25,
+        21,
+        15,
+        12,
+        16,
+        14,
+        27,
+        24,
+        23
+       ]
+      },
+      {
+       "label": "Tickets closed",
+       "highlight": false,
+       "weeks": [
+        4,
+        3,
+        5,
+        7,
+        6,
+        9
+       ],
+       "months": [
+        9,
+        10,
+        15,
+        22,
+        24,
+        18,
+        14,
+        12,
+        15,
+        18,
+        22,
+        26
+       ]
+      },
+      {
+       "label": "Open backlog (end of period)",
+       "highlight": true,
+       "weeks": [
+        69,
+        66,
+        64,
+        65,
+        63,
+        62
+       ],
+       "months": [
+        49,
+        51,
+        57,
+        60,
+        57,
+        54,
+        52,
+        56,
+        55,
+        64,
+        66,
+        63
+       ]
+      },
+      {
+       "label": "— awaiting first response",
+       "highlight": false,
+       "weeks": [
+        29,
+        28,
+        27,
+        27,
+        26,
+        26
+       ],
+       "months": [
+        21,
+        21,
+        24,
+        25,
+        24,
+        23,
+        22,
+        24,
+        23,
+        27,
+        28,
+        26
+       ]
+      },
+      {
+       "label": "— awaiting response > 10 days (OLA breach)",
+       "highlight": false,
+       "weeks": [
+        16,
+        15,
+        15,
+        15,
+        14,
+        14
+       ],
+       "months": [
+        12,
+        12,
+        13,
+        14,
+        13,
+        13,
+        12,
+        13,
+        13,
+        15,
+        15,
+        14
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Profile": {
+   "cy": {
+    "weeks": [
+     3,
+     2,
+     4,
+     3,
+     5,
+     3
+    ],
+    "months": [
+     6,
+     8,
+     9,
+     11,
+     10,
+     9,
+     8,
+     10,
+     12,
+     14,
+     13,
+     15
+    ]
+   },
+   "py": {
+    "weeks": [
+     2,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     8,
+     7,
+     7,
+     8,
+     9,
+     10,
+     10,
+     11
+    ]
+   },
+   "wmTables": [
+    {
+     "title": "Feedback tickets",
+     "note": "",
+     "rows": [
+      {
+       "label": "Tickets created",
+       "highlight": false,
+       "weeks": [
+        3,
+        2,
+        4,
+        3,
+        5,
+        3
+       ],
+       "months": [
+        6,
+        8,
+        9,
+        11,
+        10,
+        9,
+        8,
+        10,
+        12,
+        14,
+        13,
+        15
+       ]
+      },
+      {
+       "label": "Tickets closed",
+       "highlight": false,
+       "weeks": [
+        2,
+        3,
+        3,
+        2,
+        4,
+        4
+       ],
+       "months": [
+        5,
+        7,
+        8,
+        9,
+        11,
+        9,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13
+       ]
+      },
+      {
+       "label": "Open backlog (end of period)",
+       "highlight": true,
+       "weeks": [
+        37,
+        36,
+        37,
+        38,
+        39,
+        38
+       ],
+       "months": [
+        23,
+        24,
+        25,
+        27,
+        26,
+        26,
+        27,
+        29,
+        32,
+        36,
+        37,
+        39
+       ]
+      },
+      {
+       "label": "— awaiting first response",
+       "highlight": false,
+       "weeks": [
+        15,
+        14,
+        15,
+        15,
+        16,
+        15
+       ],
+       "months": [
+        9,
+        10,
+        10,
+        11,
+        10,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ]
+      },
+      {
+       "label": "— awaiting response > 10 days (OLA breach)",
+       "highlight": false,
+       "weeks": [
+        8,
+        7,
+        8,
+        8,
+        8,
+        8
+       ],
+       "months": [
+        4,
+        5,
+        5,
+        6,
+        5,
+        5,
+        6,
+        6,
+        6,
+        7,
+        8,
+        8
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

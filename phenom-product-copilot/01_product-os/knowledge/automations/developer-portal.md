@@ -122,6 +122,16 @@ Step types the publisher emits (`models/workflow_actions/ActionConfig.java:23-32
 * Entity & Event Management page: entities with a domain and a static or dynamic schema.
 * No hard-coded "AE only" check: whoever's role maps to these permissions in the DB `AccessMapping` can register (`utils/AuthHandler.java:193-219`).
 
+#### Registering a pod's Kafka event as a trigger (expected process)
+
+1. **The pod publishes** a unified domain event (spec 1.0: `metadata` with `eventKey`, `eventDomain`, `eventAction`, `eventOrigin`, `refnum`, `transactionId`, `publishedTimestamp`, `isReplay`, `dataClassification`; `identifiers` as `entityName` + `keyJsonPath`; `data`; `delta`) through LightSaber `/batch-data` to `cep.ingestion.domain-events`, once per business action, after the write succeeds. New `eventKey`s are registered with the CEP platform team.
+2. **AE registers the entity** (static schema, or dynamic with data / schema / field APIs so AE can hydrate and list values).
+3. **AE registers the event** under that entity: `topicName`, Kafka mode, `eventCriteria` (e.g. `metadata.eventKey eq <KEY>`), `tenantIdPath`, `entityIdPath`, `dependencies` to related entities, `projections`, sample payload.
+4. **AE builds the trigger** in the Trigger Library: entity + event, filters (single / multi, equals), optional filters on shared entities, scope.
+5. **Verify in staging** that the event is received, then publish.
+
+Reference ticket: PHEM-2643514. Migrating existing CRM recipe triggers: [crm-trigger-migration.md](crm-trigger-migration.md). Code-level contract: [`engineering/index/cross-cutting/automation-trigger-events.md`](../../engineering/index/cross-cutting/automation-trigger-events.md).
+
 ## Publish and promote
 
 | Object | What works | Permission |
@@ -149,7 +159,8 @@ A Developer Portal activity is recognised by `meta.groupType` + `meta.iconKey`, 
 | The step must call your backend at runtime | Simplest: HTTP API step in the execution flow via the proxy. Heavier or long-running: a Temporal worker on your task queue, registered in `async_activities` |
 | The step must act on each item of a multi-select | Use a `for_loop` over the context list; the called endpoint can stay single-item |
 | The step must wait | `waitBy` (fixed) or `waitedDecision` (until date / event) |
-| You need a new trigger | Define the Kafka event + trigger with AE (`EVENT:all`, `TRIGGER:all`) |
+| You need a new trigger | Publish a unified domain event to `cep.ingestion.domain-events`, then AE registers entity + event + trigger (`EVENT:all`, `TRIGGER:all`); see "Registering a pod's Kafka event as a trigger" |
+| You want to move a CRM recipe trigger to AE | Follow [crm-trigger-migration.md](crm-trigger-migration.md) |
 | You need a new Automation Type, category or product value | DB change, AE team |
 | You need to show your own UI inside AE | Not possible today; propose an MFE in `automation-engine-mfes` |
 
@@ -171,6 +182,6 @@ A Developer Portal activity is recognised by `meta.groupType` + `meta.iconKey`, 
 1. Automation Types, categories, product experiences and products are DB values; no list in code or in this repo.
 2. Registered endpoint specifications (which services already have a proxy) are DB only.
 3. Which roles hold `meta:write`, `EVENT:all`, `TRIGGER:all`, `activity_builder` is DB only.
-4. The runtime (`automation-engine-core`) is not cloned; retry, idempotency and loop semantics at run time are inferred from the published config only.
+4. The runtime (`automation-engine-core`) is not cloned; retry, idempotency and loop semantics at run time are inferred from the published config only. This includes which Kafka topics the runtime subscribes to (only `cep.ingestion.domain-events`, or any registered `topicName`).
 5. The `orchestration-ai-engine` (policies, action registry) and the Action Center backend are not cloned.
 6. AE team contacts and Slack channel: see `policies/platform-routing.md` (still placeholders).

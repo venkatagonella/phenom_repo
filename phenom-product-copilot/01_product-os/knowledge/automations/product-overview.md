@@ -17,6 +17,8 @@ CUSP product field: `Product Experience : Product` = **CRM - Automation** (`cust
 
 Trigger → Conditions → Actions.
 
+Under the hood a recipe trigger is an event raised by the owning service through the CRM Automations SDK (`crm-automation-commons`), identified by a `fieldId` such as `assignedToProject`, and sent only when the tenant has a recipe on it. Moving a trigger to the Automation Engine means the owning pod publishes a unified domain event instead: see [crm-trigger-migration.md](crm-trigger-migration.md).
+
 **Shipped actions / capabilities (with engineering evidence):**
 
 | Capability | Evidence | Notes |

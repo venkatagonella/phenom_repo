@@ -42,6 +42,7 @@ Some questions span every pillar, so they don't resolve through `taxonomy.md`. T
 | Concern | Index file | Status |
 |---------|-----------|--------|
 | Roles, permissions, scopes/departmentalization, tenant isolation, "who can see this record" | [`index/cross-cutting/access-control.md`](cross-cutting/access-control.md) | Interview Intelligence + Screening audited (2026-07-27), incl. a cross-product comparison; other pillars pending — file lists a repeatable audit recipe |
+| Automation trigger events: which Kafka topic / payload a trigger raises, legacy CRM Automations SDK vs unified domain events, how AE registers events and triggers, migrating a CRM trigger to AE | [`index/cross-cutting/automation-trigger-events.md`](cross-cutting/automation-trigger-events.md) | Contract + recipe documented (2026-11-26); worked example "Added to Project" |
 
 Relevant product context: this backs the **Unified Access Control** platform workstream. The recurring finding is that products delegate identity/permissions to central User Management and store only per-object *membership* locally — so the migration risk is membership semantics and inconsistent departmentalization adoption, not merging many permission stores.
 

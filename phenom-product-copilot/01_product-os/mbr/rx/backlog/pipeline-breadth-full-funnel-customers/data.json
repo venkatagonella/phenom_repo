@@ -1,0 +1,305 @@
+{
+ "gap": false,
+ "isNew": true,
+ "chartType": "line-cy-py",
+ "metricLabel": "Live accounts active across 4+ pipeline stages (%)",
+ "goalValue": 40,
+ "goalLabel": "Goal: 40%",
+ "currentYear": {
+  "label": "FY26 (Feb 25 – Jan 26)",
+  "data": [
+   31,
+   32,
+   32,
+   33,
+   33,
+   34,
+   34,
+   35,
+   35,
+   36,
+   36,
+   37
+  ]
+ },
+ "previousYear": {
+  "label": "FY25 (Feb 24 – Jan 25)",
+  "data": [
+   24,
+   25,
+   25,
+   26,
+   26,
+   27,
+   27,
+   28,
+   28,
+   29,
+   29,
+   30
+  ]
+ },
+ "tableTitle": "Distribution of live accounts by funnel depth",
+ "tableNote": "Funnel depth = number of pipeline stages with CRM activity in-period · Full fiscal year (Feb – Jan)",
+ "tableRows": [
+  {
+   "label": "Active in 1 stage only",
+   "highlight": false,
+   "data": [
+    34,
+    33,
+    33,
+    32,
+    31,
+    31,
+    30,
+    29,
+    29,
+    28,
+    28,
+    27
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "Active in 2–3 stages",
+   "highlight": false,
+   "data": [
+    35,
+    35,
+    35,
+    35,
+    36,
+    35,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "Active in 4–5 stages",
+   "highlight": false,
+   "data": [
+    24,
+    25,
+    25,
+    26,
+    26,
+    27,
+    27,
+    28,
+    28,
+    29,
+    29,
+    30
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "Active in all 6 stages",
+   "highlight": false,
+   "data": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "Active in 4+ stages",
+   "highlight": true,
+   "data": [
+    31,
+    32,
+    32,
+    33,
+    33,
+    34,
+    34,
+    35,
+    35,
+    36,
+    36,
+    37
+   ],
+   "fmt": "%"
+  }
+ ],
+ "secondaryTable": {
+  "title": "Full-funnel depth (4+ stages) by customer integration type",
+  "note": "Same definition as chart · Full fiscal year (Feb – Jan)",
+  "tableRows": [
+   {
+    "label": "2-way hiring status integration",
+    "highlight": false,
+    "data": [
+     42,
+     43,
+     43,
+     44,
+     44,
+     45,
+     45,
+     46,
+     46,
+     47,
+     47,
+     48
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "1-way hiring status integration",
+    "highlight": false,
+    "data": [
+     18,
+     19,
+     19,
+     20,
+     20,
+     21,
+     21,
+     22,
+     22,
+     23,
+     23,
+     24
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "Phenom Hire",
+    "highlight": false,
+    "data": [
+     34,
+     35,
+     35,
+     36,
+     36,
+     37,
+     37,
+     38,
+     38,
+     39,
+     39,
+     40
+    ],
+    "fmt": "%"
+   }
+  ]
+ },
+ "tertiaryTable": {
+  "title": "Stage activeness via product usage — entitled customers (%)",
+  "note": "Complements the HS-based funnel above · A stage also counts as \"active\" when the relevant product is used in-period · Denominator = customers entitled to that product · Only stages where we have product signal",
+  "tableRows": [
+   {
+    "label": "Sourcing — via Sourcing Agent",
+    "highlight": false,
+    "data": [
+     34,
+     35,
+     37,
+     36,
+     39,
+     41,
+     42,
+     41,
+     44,
+     45,
+     47,
+     48
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "Screening — via Screen & Assess",
+    "highlight": false,
+    "data": [
+     46,
+     47,
+     49,
+     48,
+     51,
+     53,
+     54,
+     53,
+     56,
+     57,
+     59,
+     60
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "Assessment — via Assessment",
+    "highlight": false,
+    "data": [
+     28,
+     29,
+     31,
+     30,
+     33,
+     35,
+     36,
+     35,
+     38,
+     39,
+     41,
+     42
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "Interview — via Interview scheduling",
+    "highlight": false,
+    "data": [
+     52,
+     53,
+     55,
+     54,
+     57,
+     59,
+     60,
+     59,
+     62,
+     63,
+     65,
+     66
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "Offer — via Offer Management",
+    "highlight": false,
+    "data": [
+     30,
+     31,
+     33,
+     32,
+     35,
+     37,
+     38,
+     37,
+     40,
+     41,
+     43,
+     44
+    ],
+    "fmt": "%"
+   }
+  ]
+ }
+}

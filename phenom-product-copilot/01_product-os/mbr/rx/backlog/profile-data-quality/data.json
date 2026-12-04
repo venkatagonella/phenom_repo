@@ -1,0 +1,242 @@
+{
+ "gap": false,
+ "isNew": true,
+ "chartType": "line-cy-py",
+ "metricLabel": "Contactability — active profiles with email + phone (%)",
+ "goalValue": 80,
+ "goalLabel": "Goal: 80%",
+ "currentYear": {
+  "label": "FY26 (Feb 25 – Jan 26)",
+  "data": [
+   72,
+   73,
+   74,
+   74,
+   75,
+   76,
+   77,
+   76,
+   78,
+   79,
+   80,
+   81
+  ]
+ },
+ "previousYear": {
+  "label": "FY25 (Feb 24 – Jan 25)",
+  "data": [
+   65,
+   66,
+   67,
+   67,
+   68,
+   69,
+   70,
+   69,
+   71,
+   72,
+   73,
+   74
+  ]
+ },
+ "tableTitle": "Candidate data health",
+ "tableNote": "All % rows ÷ \"Profiles active in last 12 months\" — not the full database · Active = applied, sourced, viewed, or status-changed in last 12 mo · Full fiscal year (Feb – Jan)",
+ "tableRows": [
+  {
+   "label": "All profiles in CRM (M)",
+   "highlight": false,
+   "data": [
+    42,
+    42.5,
+    43,
+    43.4,
+    43.9,
+    44.3,
+    44.8,
+    45.1,
+    45.6,
+    46,
+    46.5,
+    47
+   ],
+   "fmt": "M"
+  },
+  {
+   "label": "Profiles active in last 12 months (M)",
+   "highlight": false,
+   "data": [
+    9.2,
+    9.4,
+    9.6,
+    9.7,
+    9.9,
+    10.1,
+    10.3,
+    10.2,
+    10.5,
+    10.7,
+    10.9,
+    11.1
+   ],
+   "fmt": "M"
+  },
+  {
+   "label": "Valid email (%)",
+   "highlight": false,
+   "data": [
+    91,
+    91,
+    92,
+    92,
+    93,
+    93,
+    94,
+    93,
+    94,
+    95,
+    95,
+    96
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "Valid phone (%)",
+   "highlight": false,
+   "data": [
+    78,
+    79,
+    79,
+    80,
+    80,
+    81,
+    82,
+    81,
+    83,
+    84,
+    84,
+    85
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "Contactability — both (%)",
+   "highlight": true,
+   "data": [
+    72,
+    73,
+    74,
+    74,
+    75,
+    76,
+    77,
+    76,
+    78,
+    79,
+    80,
+    81
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "Resume attached (%)",
+   "highlight": false,
+   "data": [
+    68,
+    69,
+    70,
+    70,
+    71,
+    72,
+    73,
+    72,
+    74,
+    75,
+    76,
+    77
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "Touched in last 90 days — freshness (%)",
+   "highlight": false,
+   "data": [
+    58,
+    59,
+    59,
+    60,
+    61,
+    61,
+    62,
+    62,
+    63,
+    64,
+    64,
+    65
+   ],
+   "fmt": "%"
+  }
+ ],
+ "secondaryTable": {
+  "title": "Contactability — both (%) by customer integration type",
+  "note": "Numerator = active profiles with valid email AND phone · Denominator = Profiles active in last 12 months · Full fiscal year (Feb – Jan)",
+  "tableRows": [
+   {
+    "label": "2-way hiring status integration",
+    "highlight": false,
+    "data": [
+     78,
+     79,
+     80,
+     80,
+     81,
+     82,
+     83,
+     82,
+     84,
+     85,
+     86,
+     87
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "1-way hiring status integration",
+    "highlight": false,
+    "data": [
+     66,
+     67,
+     68,
+     68,
+     69,
+     70,
+     71,
+     70,
+     72,
+     73,
+     74,
+     75
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "Phenom Hire",
+    "highlight": false,
+    "data": [
+     74,
+     75,
+     76,
+     76,
+     77,
+     78,
+     79,
+     78,
+     80,
+     81,
+     82,
+     83
+    ],
+    "fmt": "%"
+   }
+  ]
+ }
+}

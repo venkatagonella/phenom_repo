@@ -1,0 +1,367 @@
+{
+ "gap": true,
+ "isNew": true,
+ "chartType": "weeks-months",
+ "chartUnit": "%",
+ "metricLabel": "Recruiter seats on ≥1 open job (%)",
+ "weekLabels": [
+  "W43",
+  "W44",
+  "W45",
+  "W46",
+  "W47",
+  "W48"
+ ],
+ "monthLabels": [
+  "Dec",
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov"
+ ],
+ "cyLabel": "This year",
+ "pyLabel": "Last year",
+ "cy": {
+  "weeks": [
+   38.6,
+   38.9,
+   39.1,
+   39.3,
+   39.4,
+   39.5
+  ],
+  "months": [
+   14.2,
+   14.8,
+   15.3,
+   15.9,
+   16.1,
+   16.5,
+   21.4,
+   26,
+   30.2,
+   34.1,
+   37.6,
+   39.5
+  ]
+ },
+ "py": {
+  "weeks": [
+   14.4,
+   14.5,
+   14.6,
+   14.7,
+   14.8,
+   14.8
+  ],
+  "months": [
+   11,
+   11.3,
+   11.6,
+   12,
+   12.3,
+   12.6,
+   13,
+   13.4,
+   13.7,
+   14,
+   14.4,
+   14.8
+  ]
+ },
+ "wmTables": [
+  {
+   "title": "Seat coverage",
+   "note": "Point in time at period end · tenant median shows the typical customer, the headline is the platform total",
+   "rows": [
+    {
+     "label": "Recruiter seats (K)",
+     "highlight": false,
+     "weeks": [
+      43.5,
+      43.5,
+      43.6,
+      43.6,
+      43.6,
+      43.6
+     ],
+     "months": [
+      41.8,
+      42,
+      42.2,
+      42.4,
+      42.6,
+      42.8,
+      43,
+      43.1,
+      43.2,
+      43.3,
+      43.5,
+      43.6
+     ]
+    },
+    {
+     "label": "Seats on ≥1 open job (K)",
+     "highlight": false,
+     "weeks": [
+      16.8,
+      16.9,
+      17,
+      17.1,
+      17.2,
+      17.2
+     ],
+     "months": [
+      5.9,
+      6.2,
+      6.5,
+      6.7,
+      6.9,
+      7.1,
+      9.2,
+      11.2,
+      13,
+      14.8,
+      16.4,
+      17.2
+     ]
+    },
+    {
+     "label": "Seats on an open job (%)",
+     "highlight": true,
+     "weeks": [
+      38.6,
+      38.9,
+      39.1,
+      39.3,
+      39.4,
+      39.5
+     ],
+     "months": [
+      14.2,
+      14.8,
+      15.3,
+      15.9,
+      16.1,
+      16.5,
+      21.4,
+      26,
+      30.2,
+      34.1,
+      37.6,
+      39.5
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Tenant median seats on an open job (%)",
+     "highlight": false,
+     "weeks": [
+      29.1,
+      29.4,
+      29.6,
+      29.8,
+      29.9,
+      30
+     ],
+     "months": [
+      4.7,
+      5.3,
+      5.8,
+      6.4,
+      6.6,
+      7,
+      11.9,
+      16.5,
+      20.7,
+      24.6,
+      28.1,
+      30
+     ],
+     "fmt": "%"
+    }
+   ]
+  },
+  {
+   "title": "By customer type",
+   "note": "Phenom x ATS = Phenom CRM with an external ATS (1-way or 2-way) · Phenom Hire = Phenom is the ATS",
+   "rows": [
+    {
+     "label": "Phenom x ATS",
+     "highlight": false,
+     "weeks": [
+      38,
+      38.3,
+      38.5,
+      38.7,
+      38.8,
+      38.9
+     ],
+     "months": [
+      13.6,
+      14.2,
+      14.7,
+      15.3,
+      15.5,
+      15.9,
+      20.8,
+      25.4,
+      29.6,
+      33.5,
+      37,
+      38.9
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Phenom Hire",
+     "highlight": false,
+     "weeks": [
+      46,
+      46.3,
+      46.5,
+      46.7,
+      46.8,
+      46.9
+     ],
+     "months": [
+      21.6,
+      22.2,
+      22.7,
+      23.3,
+      23.5,
+      23.9,
+      28.8,
+      33.4,
+      37.6,
+      41.5,
+      45,
+      46.9
+     ],
+     "fmt": "%"
+    }
+   ]
+  },
+  {
+   "title": "By tier",
+   "note": "Account tier from Salesforce",
+   "rows": [
+    {
+     "label": "Elite",
+     "highlight": false,
+     "weeks": [
+      48.4,
+      48.7,
+      48.9,
+      49.1,
+      49.2,
+      49.3
+     ],
+     "months": [
+      24,
+      24.6,
+      25.1,
+      25.7,
+      25.9,
+      26.3,
+      31.2,
+      35.8,
+      40,
+      43.9,
+      47.4,
+      49.3
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Enterprise",
+     "highlight": false,
+     "weeks": [
+      42,
+      42.3,
+      42.5,
+      42.7,
+      42.8,
+      42.9
+     ],
+     "months": [
+      17.6,
+      18.2,
+      18.7,
+      19.3,
+      19.5,
+      19.9,
+      24.8,
+      29.4,
+      33.6,
+      37.5,
+      41,
+      42.9
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Strategic Majors",
+     "highlight": false,
+     "weeks": [
+      44.7,
+      45,
+      45.2,
+      45.4,
+      45.5,
+      45.6
+     ],
+     "months": [
+      20.3,
+      20.9,
+      21.4,
+      22,
+      22.2,
+      22.6,
+      27.5,
+      32.1,
+      36.3,
+      40.2,
+      43.7,
+      45.6
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Majors",
+     "highlight": false,
+     "weeks": [
+      29.9,
+      30.2,
+      30.4,
+      30.6,
+      30.7,
+      30.8
+     ],
+     "months": [
+      5.5,
+      6.1,
+      6.6,
+      7.2,
+      7.4,
+      7.8,
+      12.7,
+      17.3,
+      21.5,
+      25.4,
+      28.9,
+      30.8
+     ],
+     "fmt": "%"
+    }
+   ]
+  }
+ ]
+}

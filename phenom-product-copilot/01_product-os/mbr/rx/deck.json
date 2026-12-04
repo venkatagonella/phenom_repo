@@ -1,0 +1,52 @@
+{
+  "title": "RX — Recruiter Experience · Weekly Business Review",
+  "sections": [
+    "Go to Market",
+    "North Star",
+    "Adoption (Platform)",
+    "Adoption (Profile)",
+    "Adoption (Key Capabilities)",
+    "System of Record",
+    "Quality & Support"
+  ],
+  "slides": [
+    "01-revenue",
+    "02-north-star-adoption",
+    "03-north-star-impact",
+    "04-active-accounts",
+    "05-active-users",
+    "06-recruiter-retention",
+    "07-license-coverage",
+    "08-profile-action-rate",
+    "09-profile-usage",
+    "10-profile-effort-top-5-actions",
+    "11-profile-corrections",
+    "12-notes",
+    "13-projects",
+    "14-tasks",
+    "15-status-changes-in-phenom",
+    "16-pipeline-coverage",
+    "17-defects",
+    "18-service-requests",
+    "19-product-feedback"
+  ],
+  "backlog": [
+    "ats-to-crm-integration-health",
+    "collaboration-crm-wide-parked",
+    "crm-job-coverage-jobs-perspective",
+    "customer-base-account-lifecycle",
+    "customer-base-first-90-day-adoption",
+    "hiring-status-changes-customer-adoption-by-integration-type",
+    "hiring-status-changes-volume-and-stage-distribution",
+    "hiring-status-pre-apply-vs-post-apply",
+    "hs-stickiness-crm-as-decision-engine",
+    "pipeline-breadth-full-funnel-customers",
+    "pipeline-stages-account-vs-job-coverage",
+    "platform-driven-time-to-hire",
+    "platform-feature-activation",
+    "profile-application-split-metric-outlook",
+    "profile-data-quality",
+    "profile-engagement-depth",
+    "seats-on-an-open-job"
+  ]
+}

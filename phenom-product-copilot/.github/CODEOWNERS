@@ -3,6 +3,9 @@
 # The maintainer co-owns every path so a review never waits on one person.
 
 *  @officiallybasti
+/01_product-os/skills/product/automations/activity-generation/  @officiallybasti
+/01_product-os/skills/product/automations/ae-trigger-migration/  @officiallybasti
+/01_product-os/examples/ae-trigger-migration/  @officiallybasti
 /01_product-os/skills/caveman/  @officiallybasti
 /01_product-os/agents/community-answer-analyzer.yaml  @officiallybasti
 /01_product-os/agents/comptetitor-research.yaml  @tim-moulton @officiallybasti

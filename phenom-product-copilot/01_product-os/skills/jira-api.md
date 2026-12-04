@@ -36,6 +36,7 @@ PHEM applies a default description template on create that **overwrites any desc
 1. `createJiraIssue` — required fields only, **no description**
 2. Wait ~1.5 s
 3. `editJiraIssue` — `fields: {"description": "<markdown>"}`, `contentFormat: "markdown"` (Epics and Stories alike; no ADF needed)
+   - **Epics:** add `"customfield_14372": "<release notes>"` to the same `fields` object. Plain text only (the Jira UI shows markup literally); structure in `policies/jira-epic-rules.md` → "Release Notes". Never set it on Stories.
 
 ---
 

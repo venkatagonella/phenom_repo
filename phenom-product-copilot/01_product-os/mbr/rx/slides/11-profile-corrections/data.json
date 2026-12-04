@@ -1,0 +1,446 @@
+{
+ "lowerIsBetter": true,
+ "gap": true,
+ "isNew": true,
+ "chartType": "weeks-months",
+ "chartUnit": "%",
+ "metricLabel": "Viewed profiles that needed a manual correction (%)",
+ "goalValue": 2,
+ "goalLabel": "Goal: ≤2%",
+ "weekLabels": [
+  "W43",
+  "W44",
+  "W45",
+  "W46",
+  "W47",
+  "W48"
+ ],
+ "monthLabels": [
+  "Dec",
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov"
+ ],
+ "cyLabel": "This year",
+ "pyLabel": "Last year",
+ "cy": {
+  "weeks": [
+   5.9,
+   5.8,
+   5.9,
+   5.7,
+   5.6,
+   5.7
+  ],
+  "months": [
+   7.4,
+   7.3,
+   7.1,
+   7,
+   6.9,
+   6.7,
+   6.6,
+   6.4,
+   6.3,
+   6.1,
+   5.9,
+   5.8
+  ]
+ },
+ "py": {
+  "weeks": [
+   7.5,
+   7.4,
+   7.5,
+   7.3,
+   7.2,
+   7.3
+  ],
+  "months": [
+   9,
+   8.9,
+   8.7,
+   8.6,
+   8.5,
+   8.3,
+   8.2,
+   8,
+   7.9,
+   7.7,
+   7.5,
+   7.4
+  ]
+ },
+ "wmTables": [
+  {
+   "title": "Profile corrections",
+   "note": "",
+   "rows": [
+    {
+     "label": "Profiles viewed (M)",
+     "highlight": false,
+     "weeks": [
+      0.63,
+      0.64,
+      0.63,
+      0.65,
+      0.65,
+      0.65
+     ],
+     "months": [
+      2.21,
+      2.25,
+      2.29,
+      2.33,
+      2.36,
+      2.4,
+      2.44,
+      2.47,
+      2.51,
+      2.55,
+      2.58,
+      2.62
+     ]
+    },
+    {
+     "label": "Profiles corrected by hand (K)",
+     "highlight": false,
+     "weeks": [
+      37,
+      37,
+      37,
+      37,
+      36,
+      37
+     ],
+     "months": [
+      164,
+      164,
+      163,
+      163,
+      163,
+      161,
+      161,
+      158,
+      158,
+      156,
+      152,
+      152
+     ]
+    },
+    {
+     "label": "Corrected (%) of viewed",
+     "highlight": true,
+     "weeks": [
+      5.9,
+      5.8,
+      5.9,
+      5.7,
+      5.6,
+      5.7
+     ],
+     "months": [
+      7.4,
+      7.3,
+      7.1,
+      7,
+      6.9,
+      6.7,
+      6.6,
+      6.4,
+      6.3,
+      6.1,
+      5.9,
+      5.8
+     ],
+     "fmt": "%"
+    }
+   ]
+  },
+  {
+   "title": "Corrections by field (% of corrections)",
+   "note": "",
+   "rows": [
+    {
+     "label": "Education",
+     "highlight": false,
+     "weeks": [
+      31,
+      31,
+      31,
+      31,
+      31,
+      31
+     ],
+     "months": [
+      31,
+      31,
+      31,
+      31,
+      31,
+      31,
+      31,
+      31,
+      31,
+      31,
+      31,
+      31
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Work experience",
+     "highlight": false,
+     "weeks": [
+      24,
+      24,
+      24,
+      24,
+      24,
+      24
+     ],
+     "months": [
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Name",
+     "highlight": false,
+     "weeks": [
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+     ],
+     "months": [
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Contact details",
+     "highlight": false,
+     "weeks": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+     ],
+     "months": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Duplicate / merge fix",
+     "highlight": false,
+     "weeks": [
+      11,
+      11,
+      11,
+      11,
+      11,
+      11
+     ],
+     "months": [
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Other profile fields",
+     "highlight": false,
+     "weeks": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+     ],
+     "months": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+     ],
+     "fmt": "%"
+    }
+   ]
+  }
+ ],
+ "rankTables": [
+  {
+   "title": "Top 10 customers by profile corrections",
+   "columns": [
+    {
+     "label": "Customer"
+    },
+    {
+     "label": "Industry"
+    },
+    {
+     "label": "Profiles viewed · Nov"
+    },
+    {
+     "label": "Profiles corrected · Nov"
+    },
+    {
+     "label": "Correction rate",
+     "fmt": "pct"
+    },
+    {
+     "label": "vs Oct",
+     "fmt": "ppUpBad"
+    }
+   ],
+   "rows": [
+    [
+     "Customer A",
+     "Tech / IT Services",
+     182400,
+     15870,
+     8.7,
+     0.8
+    ],
+    [
+     "Customer E",
+     "Retail",
+     151200,
+     12550,
+     8.3,
+     0.5
+    ],
+    [
+     "Customer K",
+     "Finserv",
+     98600,
+     8380,
+     8.5,
+     1.9
+    ],
+    [
+     "Customer B",
+     "Manufacturing",
+     64300,
+     5340,
+     8.3,
+     -0.4
+    ],
+    [
+     "Customer H",
+     "Logistics / Supply Chain",
+     58900,
+     5000,
+     8.5,
+     -0.9
+    ],
+    [
+     "Customer D",
+     "Finserv",
+     47200,
+     4110,
+     8.7,
+     1.1
+    ],
+    [
+     "Customer I",
+     "Retail",
+     41800,
+     3470,
+     8.3,
+     0.6
+    ],
+    [
+     "Customer L",
+     "Pharmaceuticals",
+     33600,
+     2940,
+     8.8,
+     -0.3
+    ],
+    [
+     "Customer J",
+     "Food, Beverage & Tobacco",
+     29100,
+     2390,
+     8.2,
+     0.4
+    ],
+    [
+     "Customer M",
+     "Tech / IT Services",
+     27400,
+     2110,
+     7.7,
+     -1.2
+    ]
+   ]
+  }
+ ]
+}

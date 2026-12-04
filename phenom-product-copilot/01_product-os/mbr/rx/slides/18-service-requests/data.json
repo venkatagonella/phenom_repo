@@ -1,0 +1,1967 @@
+{
+ "gap": false,
+ "isNew": false,
+ "chartType": "sr",
+ "metricLabel": "Service request volume (count)",
+ "tabs": [
+  "Core",
+  "Profile"
+ ],
+ "activeTab": 0,
+ "tabData": [
+  {
+   "monthLabels": [
+    "Dec",
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+   ],
+   "lines": [
+    {
+     "label": "ServiceNow service requests",
+     "data": [
+      95,
+      109,
+      120,
+      132,
+      159,
+      146,
+      146,
+      204,
+      187,
+      169,
+      200,
+      171
+     ]
+    },
+    {
+     "label": "Jira service requests",
+     "data": [
+      44,
+      36,
+      56,
+      61,
+      89,
+      59,
+      73,
+      65,
+      84,
+      78,
+      62,
+      57
+     ]
+    }
+   ],
+   "total": [
+    44,
+    36,
+    56,
+    61,
+    89,
+    59,
+    73,
+    65,
+    84,
+    78,
+    62,
+    57
+   ],
+   "rowsTitle": "Service request volume",
+   "rows": [
+    {
+     "label": "ServiceNow service requests",
+     "data": [
+      95,
+      109,
+      120,
+      132,
+      159,
+      146,
+      146,
+      204,
+      187,
+      169,
+      200,
+      171
+     ],
+     "hl": true
+    },
+    {
+     "label": "ServiceNow No-Cost MSR",
+     "data": [
+      16,
+      25,
+      24,
+      18,
+      30,
+      28,
+      23,
+      24,
+      27,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "label": "Jira service requests",
+     "data": [
+      44,
+      36,
+      56,
+      61,
+      89,
+      59,
+      73,
+      65,
+      84,
+      78,
+      62,
+      57
+     ],
+     "hl": true
+    },
+    {
+     "label": "% handled by product engineering",
+     "data": [
+      42,
+      38,
+      36,
+      33,
+      43,
+      42,
+      41,
+      33,
+      36,
+      42,
+      34,
+      39
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Raised during implementation",
+     "data": [
+      2,
+      1,
+      5,
+      3,
+      15,
+      18,
+      6,
+      34,
+      10,
+      10,
+      6,
+      3
+     ]
+    },
+    {
+     "label": "% raised during implementation",
+     "data": [
+      2,
+      1,
+      4,
+      2,
+      9,
+      12,
+      4,
+      17,
+      5,
+      6,
+      3,
+      2
+     ],
+     "fmt": "%"
+    }
+   ],
+   "categoryTables": [
+    {
+     "title": "Jira service requests by category",
+     "total": [
+      44,
+      36,
+      56,
+      61,
+      89,
+      59,
+      73,
+      65,
+      84,
+      78,
+      62,
+      57
+     ],
+     "rows": [
+      {
+       "label": "Product & Knowledge Issues",
+       "data": [
+        20,
+        16,
+        27,
+        28,
+        34,
+        26,
+        31,
+        32,
+        37,
+        31,
+        37,
+        35
+       ],
+       "children": [
+        {
+         "label": "Non-intuitive Product Behaviour",
+         "data": [
+          7,
+          1,
+          8,
+          14,
+          19,
+          10,
+          15,
+          11,
+          11,
+          5,
+          15,
+          12
+         ]
+        },
+        {
+         "label": "Documentation",
+         "data": [
+          6,
+          6,
+          6,
+          5,
+          4,
+          4,
+          5,
+          7,
+          9,
+          13,
+          13,
+          10
+         ]
+        },
+        {
+         "label": "Self-Service Missing",
+         "data": [
+          3,
+          3,
+          8,
+          4,
+          3,
+          2,
+          5,
+          7,
+          6,
+          5,
+          3,
+          8
+         ]
+        },
+        {
+         "label": "Usability, Value KPIs missing",
+         "data": [
+          2,
+          5,
+          5,
+          1,
+          7,
+          8,
+          6,
+          4,
+          6,
+          5,
+          4,
+          2
+         ]
+        },
+        {
+         "label": "Product Requirement",
+         "data": [
+          2,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          3,
+          3,
+          2,
+          1,
+          0
+         ]
+        },
+        {
+         "label": "Inter Product Dependency",
+         "data": [
+          0,
+          0,
+          0,
+          3,
+          0,
+          1,
+          0,
+          0,
+          2,
+          1,
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Configuration Issues",
+       "data": [
+        12,
+        6,
+        9,
+        11,
+        12,
+        8,
+        19,
+        11,
+        14,
+        12,
+        14,
+        4
+       ],
+       "children": [
+        {
+         "label": "Configuration Error",
+         "data": [
+          9,
+          3,
+          9,
+          11,
+          10,
+          5,
+          18,
+          10,
+          10,
+          12,
+          11,
+          3
+         ]
+        },
+        {
+         "label": "Config Move Miss",
+         "data": [
+          1,
+          2,
+          0,
+          0,
+          2,
+          2,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+         ]
+        },
+        {
+         "label": "Incorrect Discovery",
+         "data": [
+          2,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          3,
+          0,
+          2,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Code Issues",
+       "data": [
+        5,
+        6,
+        10,
+        7,
+        18,
+        4,
+        9,
+        8,
+        13,
+        9,
+        4,
+        2
+       ],
+       "children": [
+        {
+         "label": "Data Quality",
+         "data": [
+          1,
+          2,
+          0,
+          1,
+          4,
+          1,
+          4,
+          2,
+          6,
+          3,
+          2,
+          1
+         ]
+        },
+        {
+         "label": "Data Synchronization",
+         "data": [
+          0,
+          0,
+          1,
+          2,
+          7,
+          1,
+          2,
+          3,
+          3,
+          3,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Customization",
+         "data": [
+          1,
+          1,
+          3,
+          0,
+          2,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Functionality",
+         "data": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          2,
+          1,
+          1,
+          0,
+          1,
+          0
+         ]
+        },
+        {
+         "label": "Data Pipeline",
+         "data": [
+          0,
+          0,
+          3,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "API",
+         "data": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Data Loss",
+         "data": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+         ]
+        },
+        {
+         "label": "Accesibility",
+         "data": [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Accuracy",
+         "data": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Performance",
+         "data": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Data Dependency",
+         "data": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Localization / i18n",
+         "data": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Ops Issues",
+       "data": [
+        5,
+        6,
+        7,
+        7,
+        14,
+        15,
+        3,
+        4,
+        8,
+        4,
+        0,
+        0
+       ],
+       "children": [
+        {
+         "label": "Infra Scaling - Capacity planning",
+         "data": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "User Experience Issues",
+       "data": [
+        1,
+        2,
+        3,
+        6,
+        10,
+        2,
+        9,
+        8,
+        8,
+        7,
+        2,
+        1
+       ],
+       "children": [
+        {
+         "label": "Layout",
+         "data": [
+          0,
+          0,
+          0,
+          1,
+          6,
+          0,
+          6,
+          4,
+          5,
+          3,
+          0,
+          1
+         ]
+        },
+        {
+         "label": "Accessibility",
+         "data": [
+          0,
+          2,
+          1,
+          5,
+          4,
+          1,
+          1,
+          1,
+          2,
+          3,
+          2,
+          0
+         ]
+        },
+        {
+         "label": "Navigation",
+         "data": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Responsiveness",
+         "data": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Content & Microcopy",
+         "data": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "User Flow & Task Completion",
+         "data": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Localization / i18n",
+         "data": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "External Dependency Issues",
+       "data": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        1,
+        0,
+        1,
+        2,
+        0,
+        1
+       ],
+       "children": [
+        {
+         "label": "API Failure",
+         "data": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1
+         ]
+        },
+        {
+         "label": "Library, Framework Dependency",
+         "data": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Not classified",
+       "data": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        3,
+        1,
+        2,
+        3,
+        13,
+        5,
+        14
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "title": "ServiceNow service requests by type",
+     "total": [
+      95,
+      109,
+      120,
+      132,
+      159,
+      146,
+      146,
+      204,
+      187,
+      169,
+      200,
+      171
+     ],
+     "rows": [
+      {
+       "label": "Functionality clarification",
+       "data": [
+        25,
+        27,
+        37,
+        37,
+        38,
+        30,
+        35,
+        49,
+        40,
+        39,
+        50,
+        34
+       ]
+      },
+      {
+       "label": "Adoption (how-to)",
+       "data": [
+        13,
+        21,
+        20,
+        28,
+        33,
+        34,
+        44,
+        42,
+        63,
+        45,
+        48,
+        34
+       ]
+      },
+      {
+       "label": "Admin / EIS task",
+       "data": [
+        16,
+        7,
+        13,
+        8,
+        9,
+        6,
+        15,
+        17,
+        30,
+        22,
+        38,
+        40
+       ]
+      },
+      {
+       "label": "Feature clarification",
+       "data": [
+        8,
+        8,
+        11,
+        17,
+        12,
+        11,
+        12,
+        9,
+        17,
+        11,
+        21,
+        17
+       ]
+      },
+      {
+       "label": "Issue / question (not specified)",
+       "data": [
+        12,
+        9,
+        10,
+        16,
+        23,
+        25,
+        14,
+        59,
+        5,
+        11,
+        3,
+        6
+       ]
+      },
+      {
+       "label": "Problem management",
+       "data": [
+        5,
+        10,
+        4,
+        8,
+        11,
+        7,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+       ]
+      },
+      {
+       "label": "Other / blank",
+       "data": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        5,
+        2,
+        3,
+        5,
+        6,
+        5,
+        4
+       ]
+      },
+      {
+       "label": "No-Cost MSR",
+       "data": [
+        16,
+        25,
+        24,
+        18,
+        30,
+        28,
+        23,
+        24,
+        27,
+        34,
+        35,
+        36
+       ]
+      }
+     ]
+    }
+   ],
+   "featureSample": true
+  },
+  {
+   "monthLabels": [
+    "Dec",
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+   ],
+   "lines": [
+    {
+     "label": "ServiceNow service requests",
+     "data": [
+      82,
+      101,
+      120,
+      132,
+      139,
+      124,
+      137,
+      146,
+      125,
+      170,
+      191,
+      161
+     ]
+    },
+    {
+     "label": "Jira service requests",
+     "data": [
+      40,
+      63,
+      79,
+      89,
+      86,
+      76,
+      79,
+      86,
+      96,
+      104,
+      143,
+      96
+     ]
+    }
+   ],
+   "total": [
+    40,
+    63,
+    79,
+    89,
+    86,
+    76,
+    79,
+    86,
+    96,
+    104,
+    143,
+    96
+   ],
+   "rowsTitle": "Service request volume",
+   "rows": [
+    {
+     "label": "ServiceNow service requests",
+     "data": [
+      82,
+      101,
+      120,
+      132,
+      139,
+      124,
+      137,
+      146,
+      125,
+      170,
+      191,
+      161
+     ],
+     "hl": true
+    },
+    {
+     "label": "ServiceNow No-Cost MSR",
+     "data": [
+      19,
+      26,
+      31,
+      35,
+      36,
+      24,
+      17,
+      25,
+      20,
+      33,
+      40,
+      30
+     ]
+    },
+    {
+     "label": "Jira service requests",
+     "data": [
+      40,
+      63,
+      79,
+      89,
+      86,
+      76,
+      79,
+      86,
+      96,
+      104,
+      143,
+      96
+     ],
+     "hl": true
+    },
+    {
+     "label": "% handled by product engineering",
+     "data": [
+      49,
+      59,
+      52,
+      52,
+      51,
+      61,
+      51,
+      50,
+      60,
+      51,
+      60,
+      55
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Raised during implementation",
+     "data": [
+      0,
+      0,
+      0,
+      1,
+      4,
+      0,
+      3,
+      11,
+      2,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "label": "% raised during implementation",
+     "data": [
+      0,
+      0,
+      0,
+      1,
+      3,
+      0,
+      2,
+      8,
+      2,
+      1,
+      2,
+      1
+     ],
+     "fmt": "%"
+    }
+   ],
+   "categoryTables": [
+    {
+     "title": "Jira service requests by category",
+     "total": [
+      40,
+      63,
+      79,
+      89,
+      86,
+      76,
+      79,
+      86,
+      96,
+      104,
+      143,
+      96
+     ],
+     "rows": [
+      {
+       "label": "Product & Knowledge Issues",
+       "data": [
+        15,
+        21,
+        22,
+        28,
+        26,
+        42,
+        32,
+        37,
+        43,
+        46,
+        73,
+        51
+       ],
+       "children": [
+        {
+         "label": "Documentation",
+         "data": [
+          3,
+          6,
+          10,
+          13,
+          5,
+          15,
+          10,
+          9,
+          16,
+          14,
+          25,
+          13
+         ]
+        },
+        {
+         "label": "Non-intuitive Product Behaviour",
+         "data": [
+          8,
+          2,
+          4,
+          5,
+          10,
+          7,
+          12,
+          18,
+          11,
+          10,
+          18,
+          14
+         ]
+        },
+        {
+         "label": "Usability, Value KPIs missing",
+         "data": [
+          3,
+          7,
+          4,
+          3,
+          5,
+          10,
+          8,
+          2,
+          4,
+          10,
+          14,
+          6
+         ]
+        },
+        {
+         "label": "Self-Service Missing",
+         "data": [
+          0,
+          5,
+          3,
+          5,
+          2,
+          5,
+          1,
+          3,
+          9,
+          7,
+          12,
+          9
+         ]
+        },
+        {
+         "label": "Inter Product Dependency",
+         "data": [
+          1,
+          0,
+          1,
+          2,
+          0,
+          2,
+          1,
+          2,
+          2,
+          2,
+          3,
+          6
+         ]
+        },
+        {
+         "label": "Product Requirement",
+         "data": [
+          0,
+          1,
+          0,
+          0,
+          4,
+          3,
+          0,
+          3,
+          1,
+          3,
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Code Issues",
+       "data": [
+        9,
+        23,
+        42,
+        21,
+        27,
+        18,
+        14,
+        22,
+        15,
+        19,
+        21,
+        7
+       ],
+       "children": [
+        {
+         "label": "Data Quality",
+         "data": [
+          3,
+          4,
+          16,
+          9,
+          11,
+          6,
+          7,
+          8,
+          5,
+          17,
+          17,
+          5
+         ]
+        },
+        {
+         "label": "Data Synchronization",
+         "data": [
+          3,
+          9,
+          6,
+          3,
+          1,
+          2,
+          4,
+          6,
+          4,
+          0,
+          2,
+          2
+         ]
+        },
+        {
+         "label": "Data Pipeline",
+         "data": [
+          0,
+          1,
+          9,
+          4,
+          7,
+          7,
+          2,
+          4,
+          2,
+          1,
+          2,
+          0
+         ]
+        },
+        {
+         "label": "Functionality",
+         "data": [
+          0,
+          1,
+          4,
+          0,
+          4,
+          1,
+          0,
+          2,
+          3,
+          1,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Customization",
+         "data": [
+          0,
+          3,
+          4,
+          2,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Data Loss",
+         "data": [
+          0,
+          2,
+          2,
+          2,
+          3,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Data Dependency",
+         "data": [
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Performance",
+         "data": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "API",
+         "data": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Configuration Issues",
+       "data": [
+        9,
+        5,
+        7,
+        19,
+        12,
+        4,
+        14,
+        11,
+        21,
+        9,
+        14,
+        6
+       ],
+       "children": [
+        {
+         "label": "Configuration Error",
+         "data": [
+          8,
+          4,
+          6,
+          18,
+          11,
+          3,
+          11,
+          10,
+          18,
+          7,
+          12,
+          5
+         ]
+        },
+        {
+         "label": "Config Move Miss",
+         "data": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          0,
+          1,
+          1
+         ]
+        },
+        {
+         "label": "Incorrect Discovery",
+         "data": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          2,
+          1,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Ops Issues",
+       "data": [
+        6,
+        12,
+        7,
+        17,
+        14,
+        8,
+        6,
+        7,
+        4,
+        0,
+        1,
+        0
+       ],
+       "children": [
+        {
+         "label": "Infra Scaling - Capacity planning",
+         "data": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "User Experience Issues",
+       "data": [
+        1,
+        2,
+        0,
+        3,
+        4,
+        4,
+        7,
+        6,
+        5,
+        11,
+        5,
+        3
+       ],
+       "children": [
+        {
+         "label": "Layout",
+         "data": [
+          0,
+          1,
+          0,
+          2,
+          0,
+          1,
+          5,
+          4,
+          3,
+          5,
+          4,
+          2
+         ]
+        },
+        {
+         "label": "Accessibility",
+         "data": [
+          1,
+          0,
+          0,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          5,
+          1,
+          1
+         ]
+        },
+        {
+         "label": "User Flow & Task Completion",
+         "data": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Content & Microcopy",
+         "data": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Responsiveness",
+         "data": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "External Dependency Issues",
+       "data": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        3,
+        3,
+        1,
+        2,
+        6,
+        3
+       ],
+       "children": [
+        {
+         "label": "Library, Framework Dependency",
+         "data": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          3,
+          2,
+          0,
+          2,
+          6,
+          3
+         ]
+        },
+        {
+         "label": "Invalid API Response",
+         "data": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "API Failure",
+         "data": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Not classified",
+       "data": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        3,
+        0,
+        7,
+        17,
+        23,
+        26
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "title": "ServiceNow service requests by type",
+     "total": [
+      82,
+      101,
+      120,
+      132,
+      139,
+      124,
+      137,
+      146,
+      125,
+      170,
+      191,
+      161
+     ],
+     "rows": [
+      {
+       "label": "Functionality clarification",
+       "data": [
+        19,
+        31,
+        30,
+        33,
+        43,
+        33,
+        31,
+        38,
+        31,
+        53,
+        49,
+        41
+       ]
+      },
+      {
+       "label": "Adoption (how-to)",
+       "data": [
+        14,
+        15,
+        22,
+        24,
+        20,
+        31,
+        35,
+        39,
+        39,
+        30,
+        41,
+        39
+       ]
+      },
+      {
+       "label": "Admin / EIS task",
+       "data": [
+        12,
+        8,
+        12,
+        8,
+        7,
+        12,
+        16,
+        9,
+        21,
+        37,
+        42,
+        32
+       ]
+      },
+      {
+       "label": "Feature clarification",
+       "data": [
+        11,
+        15,
+        17,
+        22,
+        17,
+        15,
+        13,
+        13,
+        11,
+        10,
+        16,
+        17
+       ]
+      },
+      {
+       "label": "Issue / question (not specified)",
+       "data": [
+        2,
+        1,
+        3,
+        3,
+        7,
+        2,
+        18,
+        17,
+        2,
+        5,
+        2,
+        2
+       ]
+      },
+      {
+       "label": "Problem management",
+       "data": [
+        5,
+        5,
+        5,
+        4,
+        6,
+        5,
+        5,
+        4,
+        0,
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "label": "Other / blank",
+       "data": [
+        0,
+        0,
+        0,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        2,
+        1,
+        0
+       ]
+      },
+      {
+       "label": "No-Cost MSR",
+       "data": [
+        19,
+        26,
+        31,
+        35,
+        36,
+        24,
+        17,
+        25,
+        20,
+        33,
+        40,
+        30
+       ]
+      }
+     ]
+    }
+   ],
+   "featureSample": true
+  }
+ ]
+}

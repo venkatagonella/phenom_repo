@@ -1,0 +1,836 @@
+{
+ "gap": false,
+ "isNew": true,
+ "chartType": "weeks-months",
+ "chartPrefix": "$",
+ "chartUnit": "M",
+ "metricLabel": "Total renewal ACV — RX ($M)",
+ "weekLabels": [],
+ "monthLabels": [
+  "Dec",
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov"
+ ],
+ "cyLabel": "This year",
+ "pyLabel": "Last year",
+ "cy": {
+  "weeks": [],
+  "months": [
+   24.89,
+   24.49,
+   24.65,
+   24.93,
+   24.95,
+   24.88,
+   24.84,
+   24.95,
+   24.89,
+   25.09,
+   25.23,
+   25.24
+  ]
+ },
+ "py": {
+  "weeks": [],
+  "months": [
+   24.9,
+   24.81,
+   24.98,
+   25.2,
+   24.86,
+   24.77,
+   24.36,
+   24.64,
+   24.69,
+   24.87,
+   25.15,
+   25.12
+  ]
+ },
+ "wmTables": [
+  {
+   "title": "RX revenue — accounts",
+   "rows": [
+    {
+     "label": "Total ACV",
+     "highlight": true,
+     "weeks": [],
+     "months": [
+      24891731,
+      24494871,
+      24646584,
+      24926870,
+      24952488,
+      24884620,
+      24837380,
+      24946882,
+      24894901,
+      25090294,
+      25229396,
+      25239026
+     ],
+     "fmt": "$"
+    },
+    {
+     "label": "Average ACV",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      47503,
+      47196,
+      47125,
+      47300,
+      46815,
+      46952,
+      46863,
+      47428,
+      47329,
+      47519,
+      47693,
+      47801
+     ],
+     "fmt": "$"
+    },
+    {
+     "label": "Paying accounts",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      524,
+      519,
+      523,
+      527,
+      533,
+      530,
+      530,
+      526,
+      526,
+      528,
+      529,
+      528
+     ]
+    },
+    {
+     "label": "New business accounts",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      10,
+      12,
+      4,
+      8,
+      7,
+      1,
+      2,
+      5,
+      2,
+      5,
+      7,
+      1
+     ]
+    },
+    {
+     "label": "Upsell accounts",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      14,
+      21,
+      6,
+      11,
+      10,
+      3,
+      10,
+      12,
+      7,
+      11,
+      21,
+      8
+     ]
+    },
+    {
+     "label": "Downsell accounts",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      13,
+      18,
+      4,
+      2,
+      13,
+      5,
+      5,
+      11,
+      9,
+      4,
+      4,
+      7
+     ]
+    },
+    {
+     "label": "Churn accounts",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      7,
+      16,
+      0,
+      4,
+      3,
+      4,
+      2,
+      9,
+      2,
+      3,
+      6,
+      2
+     ]
+    },
+    {
+     "label": "Net change in paying accounts",
+     "highlight": true,
+     "weeks": [],
+     "months": [
+      4,
+      -5,
+      4,
+      4,
+      6,
+      -3,
+      0,
+      -4,
+      0,
+      2,
+      1,
+      -1
+     ]
+    }
+   ]
+  },
+  {
+   "title": "RX revenue — ACV movement",
+   "rows": [
+    {
+     "label": "New business ACV",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      304129,
+      339444,
+      51710,
+      221139,
+      135839,
+      34055,
+      68079,
+      102987,
+      58186,
+      167563,
+      204407,
+      49994
+     ],
+     "fmt": "$"
+    },
+    {
+     "label": "Upsell ACV",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      271378,
+      390322,
+      145342,
+      159379,
+      175719,
+      107161,
+      73822,
+      342643,
+      96818,
+      193737,
+      246628,
+      135352
+     ],
+     "fmt": "$"
+    },
+    {
+     "label": "Downsell ACV",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      -279263,
+      -853213,
+      -45338,
+      -15857,
+      -188986,
+      -153785,
+      -120142,
+      -77293,
+      -132236,
+      -30161,
+      -66110,
+      -106214
+     ],
+     "fmt": "$"
+    },
+    {
+     "label": "Churn ACV",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      -529277,
+      -273413,
+      0,
+      -84375,
+      -73425,
+      -55300,
+      -69000,
+      -258835,
+      -74750,
+      -135745,
+      -245823,
+      -69502
+     ],
+     "fmt": "$"
+    },
+    {
+     "label": "Other change (not classified)",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      -23529,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "fmt": "$"
+    },
+    {
+     "label": "Net ACV change",
+     "highlight": true,
+     "weeks": [],
+     "months": [
+      -233032,
+      -396860,
+      151713,
+      280286,
+      25618,
+      -67868,
+      -47240,
+      109502,
+      -51981,
+      195393,
+      139102,
+      9630
+     ],
+     "fmt": "$"
+    }
+   ]
+  },
+  {
+   "title": "Upsell breakdown",
+   "rows": [
+    {
+     "label": "More licenses — customers",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      7,
+      7,
+      3,
+      6,
+      6,
+      2,
+      1,
+      7,
+      5,
+      5,
+      5,
+      3
+     ]
+    },
+    {
+     "label": "More licenses — ACV",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      194386,
+      198692,
+      138632,
+      84715,
+      118544,
+      101236,
+      2300,
+      247093,
+      81305,
+      98562,
+      129460,
+      72670
+     ],
+     "fmt": "$"
+    },
+    {
+     "label": "Add-on added — customers",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      2,
+      3,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      4,
+      1,
+      2
+     ]
+    },
+    {
+     "label": "Add-on added — ACV",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      36946,
+      151845,
+      0,
+      5264,
+      50000,
+      0,
+      17901,
+      0,
+      0,
+      88943,
+      9090,
+      12133
+     ],
+     "fmt": "$"
+    },
+    {
+     "label": "Price increase at renewal — customers",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      5,
+      11,
+      2,
+      4,
+      4,
+      1,
+      8,
+      5,
+      1,
+      3,
+      15,
+      4
+     ]
+    },
+    {
+     "label": "Price increase at renewal — ACV",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      40047,
+      39785,
+      6711,
+      69400,
+      7175,
+      5925,
+      53621,
+      95550,
+      15513,
+      6231,
+      108077,
+      50549
+     ],
+     "fmt": "$"
+    },
+    {
+     "label": "Total upsell ACV",
+     "highlight": true,
+     "weeks": [],
+     "months": [
+      271379,
+      390322,
+      145343,
+      159379,
+      175719,
+      107161,
+      73822,
+      342643,
+      96818,
+      193736,
+      246627,
+      135352
+     ],
+     "fmt": "$"
+    }
+   ]
+  },
+  {
+   "title": "Customers by CRM license tier",
+   "rows": [
+    {
+     "label": "1–25 licenses",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      258,
+      248,
+      248,
+      248,
+      250,
+      246,
+      245,
+      240,
+      241,
+      238,
+      237,
+      235
+     ]
+    },
+    {
+     "label": "26–50",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      101,
+      102,
+      105,
+      104,
+      107,
+      107,
+      107,
+      109,
+      108,
+      111,
+      111,
+      110
+     ]
+    },
+    {
+     "label": "51–99",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      51,
+      54,
+      55,
+      57,
+      58,
+      57,
+      57,
+      56,
+      56,
+      56,
+      59,
+      60
+     ]
+    },
+    {
+     "label": "100–250",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      83,
+      85,
+      85,
+      87,
+      88,
+      90,
+      91,
+      91,
+      91,
+      93,
+      92,
+      93
+     ]
+    },
+    {
+     "label": "251–1,000",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      26,
+      25,
+      25,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26
+     ]
+    },
+    {
+     "label": "1,000+",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ]
+    },
+    {
+     "label": "Customers with CRM user licenses",
+     "highlight": true,
+     "weeks": [],
+     "months": [
+      523,
+      518,
+      522,
+      526,
+      533,
+      530,
+      530,
+      526,
+      526,
+      528,
+      529,
+      528
+     ]
+    },
+    {
+     "label": "CRM user licenses",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      42904,
+      43059,
+      43320,
+      43867,
+      44329,
+      44546,
+      44622,
+      44594,
+      44558,
+      44891,
+      45009,
+      45190
+     ]
+    }
+   ]
+  },
+  {
+   "title": "RX revenue by industry — top 5",
+   "rows": [
+    {
+     "label": "Healthcare",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      3467603,
+      3596829,
+      3662526,
+      3696211,
+      3649957,
+      3731445,
+      3777594,
+      3770466,
+      3759130,
+      3738879,
+      3781209,
+      3777669
+     ],
+     "fmt": "$"
+    },
+    {
+     "label": "Retail",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      3143168,
+      3143340,
+      3143340,
+      3148791,
+      3168788,
+      3179689,
+      3052897,
+      3108316,
+      3108062,
+      3112699,
+      3092701,
+      3161353
+     ],
+     "fmt": "$"
+    },
+    {
+     "label": "IT & Services",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      2483561,
+      2499935,
+      2496244,
+      2512438,
+      2496253,
+      2496253,
+      2545034,
+      2587684,
+      2618868,
+      2682258,
+      2661298,
+      2647109
+     ],
+     "fmt": "$"
+    },
+    {
+     "label": "Manufacturing",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      2181568,
+      2254006,
+      2264688,
+      2263904,
+      2162021,
+      2162021,
+      2162021,
+      2136030,
+      2160972,
+      2233027,
+      2284340,
+      2349274
+     ],
+     "fmt": "$"
+    },
+    {
+     "label": "Finserv",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      2309308,
+      2172319,
+      2178116,
+      2259788,
+      2352540,
+      2352540,
+      2337320,
+      2327264,
+      2284980,
+      2329828,
+      2354088,
+      2338024
+     ],
+     "fmt": "$"
+    },
+    {
+     "label": "All other industries",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      11306523,
+      10828442,
+      10901670,
+      11045738,
+      11122929,
+      10962672,
+      10962514,
+      11017122,
+      10962889,
+      10993603,
+      11055760,
+      10965597
+     ],
+     "fmt": "$"
+    },
+    {
+     "label": "Total ACV",
+     "highlight": true,
+     "weeks": [],
+     "months": [
+      24891731,
+      24494871,
+      24646584,
+      24926870,
+      24952488,
+      24884620,
+      24837380,
+      24946882,
+      24894901,
+      25090294,
+      25229396,
+      25239026
+     ],
+     "fmt": "$"
+    }
+   ]
+  },
+  {
+   "title": "Related revenue — not in RX total",
+   "rows": [
+    {
+     "label": "Messaging volumes ACV (email, SMS, WhatsApp)",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      6023252,
+      6099062,
+      6178326,
+      6321741,
+      6463033,
+      6413103,
+      6397733,
+      6327970,
+      6323541,
+      6405355,
+      6402451,
+      6364847
+     ],
+     "fmt": "$"
+    },
+    {
+     "label": "Phenom Hire ACV",
+     "highlight": false,
+     "weeks": [],
+     "months": [
+      3479350,
+      5966001,
+      5971635,
+      6001682,
+      6202520,
+      6325708,
+      6323452,
+      6359461,
+      6385460,
+      6437504,
+      6490880,
+      6495802
+     ],
+     "fmt": "$"
+    }
+   ]
+  }
+ ],
+ "yMin": 23,
+ "yMax": 26
+}

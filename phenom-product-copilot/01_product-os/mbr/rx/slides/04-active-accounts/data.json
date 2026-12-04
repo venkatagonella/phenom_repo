@@ -1,0 +1,544 @@
+{
+ "gap": true,
+ "isNew": true,
+ "chartType": "weeks-months",
+ "kpis": [
+  {
+   "label": "Active in Nov",
+   "value": "378",
+   "sub": "≥1 active recruiter · 86.1% of live CRM accounts"
+  },
+  {
+   "label": "Live accounts",
+   "value": "439",
+   "sub": "CRM in production · All tiers"
+  },
+  {
+   "label": "Total accounts",
+   "value": "472",
+   "sub": "≥1 active CRM SKU · All tiers"
+  },
+  {
+   "label": "Job-linked actions in Nov",
+   "value": "1.58M",
+   "sub": "All tiers"
+  }
+ ],
+ "metricLabel": "Active CRM accounts",
+ "periodLabel": "Complete periods through W48 / Nov · as of 2026-12-03",
+ "weekLabels": [
+  "W43",
+  "W44",
+  "W45",
+  "W46",
+  "W47",
+  "W48"
+ ],
+ "monthLabels": [
+  "Dec",
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov"
+ ],
+ "cyLabel": "Active accounts (this year)",
+ "pyLabel": "Active accounts (same period last year)",
+ "cy": {
+  "weeks": [
+   372,
+   376,
+   373,
+   377,
+   379,
+   378
+  ],
+  "months": [
+   348,
+   348,
+   352,
+   356,
+   356,
+   361,
+   363,
+   366,
+   370,
+   373,
+   375,
+   378
+  ]
+ },
+ "py": {
+  "weeks": [
+   338,
+   339,
+   340,
+   341,
+   341,
+   342
+  ],
+  "months": [
+   318,
+   320,
+   322,
+   325,
+   326,
+   329,
+   331,
+   334,
+   336,
+   339,
+   341,
+   344
+  ]
+ },
+ "wmTables": [
+  {
+   "title": "Account adoption breakdown",
+   "note": "Active = ≥1 active recruiter in the period (mock values from the old definition)",
+   "rows": [
+    {
+     "label": "Total CRM accounts",
+     "highlight": false,
+     "weeks": [
+      437,
+      438,
+      438,
+      439,
+      439,
+      439
+     ],
+     "months": [
+      421,
+      423,
+      424,
+      426,
+      427,
+      429,
+      430,
+      432,
+      434,
+      435,
+      437,
+      439
+     ]
+    },
+    {
+     "label": "Active CRM accounts",
+     "highlight": true,
+     "weeks": [
+      372,
+      376,
+      373,
+      377,
+      379,
+      378
+     ],
+     "months": [
+      348,
+      348,
+      352,
+      356,
+      356,
+      361,
+      363,
+      366,
+      370,
+      373,
+      375,
+      378
+     ]
+    },
+    {
+     "label": "Active (%)",
+     "highlight": false,
+     "weeks": [
+      85.1,
+      85.8,
+      85.2,
+      85.9,
+      86.3,
+      86.1
+     ],
+     "months": [
+      82.7,
+      82.3,
+      83,
+      83.6,
+      83.4,
+      84.1,
+      84.4,
+      84.7,
+      85.3,
+      85.7,
+      85.8,
+      86.1
+     ],
+     "fmt": "%"
+    }
+   ]
+  },
+  {
+   "title": "By customer type — CRM vs Phenom Hire",
+   "note": "Phenom x ATS = Phenom CRM with an external ATS (1-way or 2-way) · Phenom Hire = Phenom is the ATS · Phenom x ATS + Phenom Hire = total customers",
+   "rows": [
+    {
+     "label": "Total customers",
+     "highlight": true,
+     "weeks": [
+      437,
+      438,
+      438,
+      439,
+      439,
+      439
+     ],
+     "months": [
+      421,
+      423,
+      424,
+      426,
+      427,
+      429,
+      430,
+      432,
+      434,
+      435,
+      437,
+      439
+     ]
+    },
+    {
+     "label": "Phenom x ATS",
+     "highlight": false,
+     "weeks": [
+      391,
+      392,
+      391,
+      392,
+      392,
+      392
+     ],
+     "months": [
+      385,
+      386,
+      386,
+      387,
+      387,
+      388,
+      388,
+      389,
+      390,
+      390,
+      391,
+      392
+     ]
+    },
+    {
+     "label": "Active Phenom x ATS (%)",
+     "highlight": false,
+     "weeks": [
+      84.4,
+      84.9,
+      84.7,
+      85.2,
+      85.7,
+      85.5
+     ],
+     "months": [
+      82.1,
+      81.6,
+      82.4,
+      82.9,
+      82.7,
+      83.5,
+      83.8,
+      84.1,
+      84.6,
+      85.1,
+      85.2,
+      85.5
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Phenom Hire",
+     "highlight": false,
+     "weeks": [
+      46,
+      46,
+      47,
+      47,
+      47,
+      47
+     ],
+     "months": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+     ]
+    },
+    {
+     "label": "Active Phenom Hire (%)",
+     "highlight": false,
+     "weeks": [
+      91.3,
+      93.5,
+      89.4,
+      91.5,
+      91.5,
+      91.5
+     ],
+     "months": [
+      88.9,
+      89.2,
+      89.5,
+      89.7,
+      90,
+      90.2,
+      90.5,
+      90.7,
+      90.9,
+      91.1,
+      91.3,
+      91.5
+     ],
+     "fmt": "%"
+    }
+   ]
+  },
+  {
+   "title": "By tier — active accounts",
+   "note": "Account tier from Salesforce · Active (%) = active ÷ live accounts in the tier · The four tiers sum to the totals above",
+   "rows": [
+    {
+     "label": "Elite — active accounts",
+     "highlight": false,
+     "weeks": [
+      59,
+      59,
+      58,
+      59,
+      59,
+      59
+     ],
+     "months": [
+      52,
+      52,
+      54,
+      54,
+      55,
+      55,
+      56,
+      56,
+      57,
+      57,
+      59,
+      59
+     ]
+    },
+    {
+     "label": "Elite — active (%)",
+     "highlight": false,
+     "weeks": [
+      93.7,
+      93.7,
+      92.1,
+      93.7,
+      93.7,
+      93.7
+     ],
+     "months": [
+      89.7,
+      89.7,
+      91.5,
+      91.5,
+      91.7,
+      91.7,
+      91.8,
+      91.8,
+      91.9,
+      91.9,
+      93.7,
+      93.7
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Enterprise — active accounts",
+     "highlight": false,
+     "weeks": [
+      144,
+      145,
+      144,
+      145,
+      146,
+      145
+     ],
+     "months": [
+      133,
+      133,
+      134,
+      136,
+      136,
+      138,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145
+     ]
+    },
+    {
+     "label": "Enterprise — active (%)",
+     "highlight": false,
+     "weeks": [
+      85.7,
+      86.3,
+      85.7,
+      86.3,
+      86.9,
+      86.3
+     ],
+     "months": [
+      83.1,
+      82.6,
+      83.2,
+      84,
+      83.4,
+      84.1,
+      84.8,
+      84.9,
+      85.5,
+      85.6,
+      85.7,
+      86.3
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Strategic Majors — active accounts",
+     "highlight": false,
+     "weeks": [
+      39,
+      39,
+      40,
+      40,
+      41,
+      40
+     ],
+     "months": [
+      34,
+      34,
+      35,
+      35,
+      36,
+      36,
+      37,
+      37,
+      38,
+      38,
+      39,
+      40
+     ]
+    },
+    {
+     "label": "Strategic Majors — active (%)",
+     "highlight": false,
+     "weeks": [
+      88.6,
+      88.6,
+      88.9,
+      88.9,
+      91.1,
+      88.9
+     ],
+     "months": [
+      85,
+      85,
+      85.4,
+      85.4,
+      85.7,
+      85.7,
+      86,
+      86,
+      86.4,
+      86.4,
+      86.7,
+      88.9
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Majors — active accounts",
+     "highlight": false,
+     "weeks": [
+      130,
+      133,
+      131,
+      133,
+      133,
+      134
+     ],
+     "months": [
+      129,
+      129,
+      129,
+      131,
+      129,
+      132,
+      130,
+      132,
+      133,
+      135,
+      133,
+      134
+     ]
+    },
+    {
+     "label": "Majors — active (%)",
+     "highlight": false,
+     "weeks": [
+      80.2,
+      81.6,
+      80.9,
+      81.6,
+      81.6,
+      82.2
+     ],
+     "months": [
+      79.1,
+      78.7,
+      79.1,
+      79.9,
+      79.6,
+      81,
+      80.7,
+      81.5,
+      82.1,
+      83.3,
+      82.6,
+      82.2
+     ],
+     "fmt": "%"
+    }
+   ]
+  }
+ ]
+}

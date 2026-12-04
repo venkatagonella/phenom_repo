@@ -1,0 +1,323 @@
+{
+ "gap": true,
+ "isNew": true,
+ "chartType": "line-cy-py",
+ "chartUnit": " days",
+ "metricLabel": "Avg. time-to-hire — CRM-managed jobs (days)",
+ "goalValue": 40,
+ "goalLabel": "Target: 40 days",
+ "currentYear": {
+  "label": "FY26 (Feb 25 – Jan 26)",
+  "data": [
+   52,
+   51,
+   50,
+   50,
+   49,
+   48,
+   47,
+   47,
+   46,
+   45,
+   45,
+   44
+  ]
+ },
+ "previousYear": {
+  "label": "FY25 (Feb 24 – Jan 25)",
+  "data": [
+   60,
+   59,
+   58,
+   58,
+   57,
+   56,
+   55,
+   55,
+   54,
+   53,
+   53,
+   52
+  ]
+ },
+ "tableTitle": "Platform impact — TTH by Job Zone & coverage depth (days)",
+ "tableNote": "Paired within each Job Zone: high-coverage jobs (4+ stages active in CRM) vs low-coverage jobs (<2 stages) — a like-for-like comparison computed separately per zone · The gap between each pair = platform speed-up · Lower = faster · Full fiscal year (Feb – Jan)",
+ "tableRows": [
+  {
+   "label": "Overall — high coverage (4+)",
+   "highlight": true,
+   "data": [
+    44,
+    43,
+    43,
+    42,
+    42,
+    41,
+    41,
+    40,
+    40,
+    39,
+    39,
+    38
+   ]
+  },
+  {
+   "label": "Overall — low coverage (<2)",
+   "highlight": false,
+   "data": [
+    61,
+    60,
+    60,
+    59,
+    59,
+    58,
+    58,
+    57,
+    57,
+    56,
+    56,
+    55
+   ]
+  },
+  {
+   "label": "Zone 1 (hourly) — high coverage (4+)",
+   "highlight": false,
+   "data": [
+    24,
+    24,
+    23,
+    23,
+    22,
+    22,
+    21,
+    21,
+    20,
+    19,
+    19,
+    18
+   ]
+  },
+  {
+   "label": "Zone 1 (hourly) — low coverage (<2)",
+   "highlight": false,
+   "data": [
+    33,
+    33,
+    33,
+    33,
+    32,
+    33,
+    32,
+    32,
+    32,
+    31,
+    31,
+    31
+   ]
+  },
+  {
+   "label": "Zone 2 (semi-skilled) — high coverage (4+)",
+   "highlight": false,
+   "data": [
+    35,
+    34,
+    34,
+    33,
+    33,
+    32,
+    32,
+    31,
+    30,
+    29,
+    29,
+    28
+   ]
+  },
+  {
+   "label": "Zone 2 (semi-skilled) — low coverage (<2)",
+   "highlight": false,
+   "data": [
+    47,
+    46,
+    47,
+    46,
+    46,
+    46,
+    46,
+    45,
+    45,
+    44,
+    44,
+    44
+   ]
+  },
+  {
+   "label": "Zone 3 (professional) — high coverage (4+)",
+   "highlight": false,
+   "data": [
+    48,
+    47,
+    47,
+    46,
+    46,
+    45,
+    44,
+    44,
+    43,
+    42,
+    41,
+    40
+   ]
+  },
+  {
+   "label": "Zone 3 (professional) — low coverage (<2)",
+   "highlight": false,
+   "data": [
+    64,
+    63,
+    64,
+    63,
+    63,
+    63,
+    62,
+    62,
+    62,
+    61,
+    60,
+    60
+   ]
+  },
+  {
+   "label": "Zone 4 (expert/mgmt) — high coverage (4+)",
+   "highlight": false,
+   "data": [
+    63,
+    62,
+    61,
+    61,
+    60,
+    59,
+    59,
+    58,
+    57,
+    56,
+    56,
+    55
+   ]
+  },
+  {
+   "label": "Zone 4 (expert/mgmt) — low coverage (<2)",
+   "highlight": false,
+   "data": [
+    84,
+    83,
+    83,
+    83,
+    82,
+    82,
+    82,
+    81,
+    81,
+    80,
+    80,
+    80
+   ]
+  },
+  {
+   "label": "Zone 5 (executive) — high coverage (4+)",
+   "highlight": false,
+   "data": [
+    80,
+    79,
+    79,
+    78,
+    77,
+    77,
+    76,
+    75,
+    74,
+    73,
+    73,
+    72
+   ]
+  },
+  {
+   "label": "Zone 5 (executive) — low coverage (<2)",
+   "highlight": false,
+   "data": [
+    106,
+    105,
+    106,
+    105,
+    104,
+    105,
+    104,
+    103,
+    103,
+    102,
+    102,
+    102
+   ]
+  }
+ ],
+ "secondaryTable": {
+  "title": "Time-to-hire by customer integration type (days)",
+  "note": "Lower = faster · Full fiscal year (Feb – Jan)",
+  "tableRows": [
+   {
+    "label": "Phenom Hire",
+    "highlight": true,
+    "data": [
+     40,
+     39,
+     39,
+     38,
+     38,
+     37,
+     37,
+     36,
+     36,
+     35,
+     35,
+     34
+    ]
+   },
+   {
+    "label": "2-way hiring status integration",
+    "highlight": false,
+    "data": [
+     50,
+     49,
+     49,
+     48,
+     48,
+     47,
+     46,
+     46,
+     45,
+     44,
+     44,
+     43
+    ]
+   },
+   {
+    "label": "1-way hiring status integration",
+    "highlight": false,
+    "data": [
+     58,
+     57,
+     57,
+     56,
+     56,
+     55,
+     55,
+     54,
+     54,
+     53,
+     53,
+     52
+    ]
+   }
+  ]
+ }
+}

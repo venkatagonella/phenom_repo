@@ -80,6 +80,8 @@ For a number of Phenom repos, the **default branch is a stub or years stale**. C
 |---|---|---|
 | `crm-jobs-service` | `pre-develop` | `main` / `development` are stubs |
 | `crm-commons` | `release` | matches the published artifact |
+| `crm-projects-workflows-api` | `release` | `master` stale since 2025-10; `main` only has FedRAMP/CVE fixes |
+| `crm-automation-commons` | `release_7.1.5` | `master` stale since 2024-06; one `release_<version>` branch per SDK version, so read the one the consumer pins |
 | `crm-storm-job-pull` | `release_25_02` | `master` is README only |
 | `cp-facet-2.0` | `release-patch` | `master` stale since 2023 |
 | `tags-service` | `master` | `main` is stub only |

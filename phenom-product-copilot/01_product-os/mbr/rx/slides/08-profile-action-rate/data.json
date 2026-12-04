@@ -1,0 +1,340 @@
+{
+ "gap": false,
+ "isNew": true,
+ "chartType": "line-cy-py",
+ "metricLabel": "Profile action rate — views followed by a meaningful action (%)",
+ "goalValue": 45,
+ "goalLabel": "Goal: 45%",
+ "currentYear": {
+  "label": "FY26 (Feb 25 – Jan 26)",
+  "data": [
+   31,
+   31,
+   32,
+   32,
+   33,
+   33,
+   34,
+   34,
+   35,
+   35,
+   34,
+   36
+  ]
+ },
+ "previousYear": {
+  "label": "FY25 (Feb 24 – Jan 25)",
+  "data": [
+   27,
+   27,
+   28,
+   28,
+   29,
+   29,
+   30,
+   30,
+   31,
+   31,
+   30,
+   32
+  ]
+ },
+ "tableTitle": "Profile views and actions",
+ "tableNote": "Views of active profiles only · Action rows are % of views and overlap, so they do not sum · Full fiscal year (Feb – Jan)",
+ "tableRows": [
+  {
+   "label": "All profile views (M)",
+   "highlight": false,
+   "data": [
+    1.8,
+    1.9,
+    2,
+    2.1,
+    2.2,
+    2.1,
+    2.3,
+    2.4,
+    2.5,
+    2.6,
+    2.3,
+    2.5
+   ]
+  },
+  {
+   "label": "Views of active profiles (M)",
+   "highlight": false,
+   "data": [
+    1.5,
+    1.6,
+    1.7,
+    1.8,
+    1.9,
+    1.8,
+    2,
+    2.1,
+    2.1,
+    2.2,
+    2,
+    2.1
+   ]
+  },
+  {
+   "label": "Views followed by a meaningful action (M)",
+   "highlight": false,
+   "data": [
+    0.5,
+    0.5,
+    0.5,
+    0.6,
+    0.6,
+    0.6,
+    0.7,
+    0.7,
+    0.7,
+    0.8,
+    0.7,
+    0.8
+   ]
+  },
+  {
+   "label": "Profile action rate (%)",
+   "highlight": true,
+   "data": [
+    31,
+    31,
+    32,
+    32,
+    33,
+    33,
+    34,
+    34,
+    35,
+    35,
+    34,
+    36
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "— Hiring status change (% of views)",
+   "highlight": false,
+   "data": [
+    16,
+    16,
+    17,
+    17,
+    17,
+    17,
+    18,
+    18,
+    18,
+    18,
+    18,
+    19
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "— Recruiter-initiated apply (% of views)",
+   "highlight": false,
+   "data": [
+    5,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "— Forward profile (% of views)",
+   "highlight": false,
+   "data": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "— 1:1 email or SMS to candidate (% of views)",
+   "highlight": false,
+   "data": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    8,
+    8,
+    7,
+    8
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "— Invite to screening or interview (% of views)",
+   "highlight": false,
+   "data": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "fmt": "%"
+  }
+ ],
+ "secondaryTable": {
+  "title": "Profile action rate (%) — lead vs applicant",
+  "note": "Lead = sourced or imported, no application yet · Applicant = applied to ≥1 job · Rates weight back to the headline by view share",
+  "tableRows": [
+   {
+    "label": "Lead (not applied) — 40% of views",
+    "highlight": false,
+    "data": [
+     17,
+     17,
+     18,
+     18,
+     19,
+     19,
+     20,
+     20,
+     21,
+     21,
+     20,
+     22
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "Applicant — 60% of views",
+    "highlight": false,
+    "data": [
+     40,
+     40,
+     41,
+     41,
+     42,
+     42,
+     43,
+     43,
+     44,
+     44,
+     43,
+     45
+    ],
+    "fmt": "%"
+   }
+  ]
+ },
+ "tertiaryTable": {
+  "title": "Profile action rate (%) by persona",
+  "note": "Same persona definitions as Profile Usage · Sourcers review many leads, so a lower rate is expected",
+  "tableRows": [
+   {
+    "label": "Recruiter — 58% of views",
+    "highlight": false,
+    "data": [
+     37,
+     37,
+     38,
+     38,
+     39,
+     39,
+     40,
+     40,
+     41,
+     41,
+     40,
+     42
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "Sourcer — 25% of views",
+    "highlight": false,
+    "data": [
+     17,
+     17,
+     18,
+     18,
+     19,
+     19,
+     20,
+     20,
+     21,
+     21,
+     20,
+     22
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "Coordinator — 10% of views",
+    "highlight": false,
+    "data": [
+     36,
+     36,
+     37,
+     37,
+     38,
+     38,
+     39,
+     39,
+     40,
+     40,
+     39,
+     41
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "TA leader — 7% of views",
+    "highlight": false,
+    "data": [
+     24,
+     24,
+     25,
+     25,
+     26,
+     26,
+     27,
+     27,
+     28,
+     28,
+     27,
+     29
+    ],
+    "fmt": "%"
+   }
+  ]
+ }
+}

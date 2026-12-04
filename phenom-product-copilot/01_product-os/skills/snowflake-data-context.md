@@ -27,6 +27,7 @@ Use the table below to load the correct local knowledge file. Do NOT search or g
 | Scheduling (detailed schema + query patterns) | `knowledge/interview-management/scheduling/data-context.md` |
 | Interview Intelligence (detailed schema + query patterns) | `knowledge/interview-management/interview-intelligence/data-context.md` |
 | Screening | `knowledge/screening/data-context.md` |
+| RX / CRM (recruiter usage, RX WBR and MBR, customer segments, revenue, Looker RX WBR dashboards) | `knowledge/recruiter-hub/data-context.md`; CRM clickstream event names in `knowledge/recruiter-hub/crm-clickstream-events.md` |
 
 For questions spanning multiple areas, read both the pod-specific file AND the relevant Platform file.
 

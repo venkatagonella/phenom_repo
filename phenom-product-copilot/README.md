@@ -117,7 +117,7 @@ Edit `02_personal-os/me.md` (gitignored, like everything you write in `02_person
 
 ## 5. Skills as slash commands
 
-Every folder in `01_product-os/skills/` with a `SKILL.md` becomes a `/command` in Claude Code and Cursor once it is linked into `~/.claude/skills/`. Run once, and again after a pull that adds a skill:
+Every folder in `01_product-os/skills/` with a `SKILL.md` becomes a `/command` in Claude Code and Cursor once it is linked into `~/.claude/skills/`. Product-specific skills live one level deeper, grouped by product area: `01_product-os/skills/product/<area>/<skill>/` (e.g. `product/automations/ae-trigger-migration/`); the folder name is still the `/command`, so it must be unique. Run once, and again after a pull that adds a skill (`/update-product-os` does it for you):
 
 ```bash
 bash 01_product-os/onboarding/link-skills.sh

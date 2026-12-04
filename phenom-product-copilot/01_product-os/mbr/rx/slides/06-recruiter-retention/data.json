@@ -1,0 +1,219 @@
+{
+ "gap": false,
+ "isNew": true,
+ "chartType": "line-cy-py",
+ "metricLabel": "Recruiter 30-day return rate (%)",
+ "goalValue": 80,
+ "goalLabel": "Goal: 80%",
+ "currentYear": {
+  "label": "FY26 (Feb 25 – Jan 26)",
+  "data": [
+   70,
+   71,
+   72,
+   72,
+   73,
+   74,
+   75,
+   74,
+   76,
+   77,
+   77,
+   78
+  ]
+ },
+ "previousYear": {
+  "label": "FY25 (Feb 24 – Jan 25)",
+  "data": [
+   62,
+   63,
+   64,
+   64,
+   65,
+   66,
+   67,
+   66,
+   68,
+   69,
+   69,
+   70
+  ]
+ },
+ "tableTitle": "Recruiter retention funnel",
+ "tableNote": "Full fiscal year (Feb – Jan) · Return = active recruiter in month N who was also active in month N+1",
+ "tableRows": [
+  {
+   "label": "Active recruiters (month N)",
+   "highlight": false,
+   "data": [
+    7024,
+    7407,
+    7733,
+    7548,
+    7879,
+    7980,
+    8167,
+    8071,
+    8173,
+    8367,
+    8557,
+    8649
+   ]
+  },
+  {
+   "label": "Returned next month",
+   "highlight": false,
+   "data": [
+    4917,
+    5259,
+    5568,
+    5435,
+    5752,
+    5905,
+    6125,
+    5973,
+    6212,
+    6443,
+    6589,
+    6746
+   ]
+  },
+  {
+   "label": "30-day return rate (%)",
+   "highlight": true,
+   "data": [
+    70,
+    71,
+    72,
+    72,
+    73,
+    74,
+    75,
+    74,
+    76,
+    77,
+    77,
+    78
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "Active 3 consecutive months (%)",
+   "highlight": false,
+   "data": [
+    52,
+    53,
+    54,
+    54,
+    55,
+    56,
+    57,
+    56,
+    58,
+    59,
+    59,
+    61
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "New activations this period",
+   "highlight": false,
+   "data": [
+    420,
+    398,
+    452,
+    375,
+    430,
+    410,
+    445,
+    388,
+    470,
+    455,
+    432,
+    468
+   ]
+  },
+  {
+   "label": "Churned (active → inactive)",
+   "highlight": false,
+   "data": [
+    315,
+    298,
+    270,
+    330,
+    290,
+    275,
+    250,
+    310,
+    265,
+    240,
+    255,
+    230
+   ]
+  }
+ ],
+ "secondaryTable": {
+  "title": "30-day return rate by customer integration type",
+  "note": "Same definition as chart · Full fiscal year (Feb – Jan)",
+  "tableRows": [
+   {
+    "label": "2-way hiring status integration",
+    "highlight": false,
+    "data": [
+     78,
+     79,
+     80,
+     80,
+     81,
+     82,
+     83,
+     82,
+     84,
+     85,
+     85,
+     86
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "1-way hiring status integration",
+    "highlight": false,
+    "data": [
+     60,
+     61,
+     62,
+     62,
+     63,
+     64,
+     65,
+     64,
+     66,
+     67,
+     67,
+     68
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "Phenom Hire",
+    "highlight": false,
+    "data": [
+     72,
+     73,
+     74,
+     74,
+     75,
+     76,
+     77,
+     76,
+     78,
+     79,
+     79,
+     80
+    ],
+    "fmt": "%"
+   }
+  ]
+ }
+}

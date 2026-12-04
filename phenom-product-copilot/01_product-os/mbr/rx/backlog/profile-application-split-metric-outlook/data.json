@@ -1,0 +1,219 @@
+{
+ "gap": true,
+ "isNew": true,
+ "isPhase2": true,
+ "chartType": "three-blocks",
+ "blocks": [
+  {
+   "variant": "highlights",
+   "title": "Today (Slides 15–17)",
+   "bullets": [
+    "All recruiter actions roll up to <strong>profile_id</strong> — no page or job-entity attribution.",
+    "Profiles active in last 12 months anchor all contactability and engagement % — valid for every customer today.",
+    "Hiring status changes remain excluded from engagement numerators regardless of where they occur."
+   ]
+  },
+  {
+   "variant": "support",
+   "title": "After split (Phase 2 WBR)",
+   "bullets": [
+    "Every qualifying action logs <strong>surface</strong> (profile page · application page) + <strong>job_entity_id</strong> when job-scoped.",
+    "Headline KPIs stay <strong>profile-deduped</strong> for trend continuity; new breakdown rows show Application vs Profile surface mix.",
+    "Data quality splits: Profile = canonical merged PII (TDP); Application = submitted values per job entity."
+   ]
+  },
+  {
+   "variant": "lowlights",
+   "title": "Instrumentation required",
+   "bullets": [
+    "Entity-scoped event logging on Profile Revamp GA (PHEM-2126461): notes, docs, field edits, views, forwards.",
+    "Snowflake views: active profiles + active job entities + action attribution dimensions.",
+    "Rollout segment: unified vs split-enabled customers until ≥80% GA — avoid mixing incomparable cohorts in CY/PY."
+   ]
+  }
+ ],
+ "tableTitle": "Metric definition evolution — Slides 15–17",
+ "tableNote": "Outlook only — not in WBR reporting until Profile/Application split GA + entity-scoped events",
+ "cohortCols": true,
+ "cohortLabels": [
+  "Today (unified)",
+  "Post-split — Profile scope",
+  "Post-split — Application scope",
+  "WBR denominator"
+ ],
+ "tableRows": [
+  {
+   "label": "Profiles active in last 12 months",
+   "highlight": true,
+   "dataByCol": [
+    "Applied, sourced, viewed, or status-changed in window — Slide 15 definition",
+    "Same population — candidate record is the anchor",
+    "Parallel sub-population: job entities (incl. leads) with activity in window",
+    "Profile metrics → active profiles · Application metrics → active job entities"
+   ]
+  },
+  {
+   "label": "Contactability — both (%)",
+   "highlight": false,
+   "dataByCol": [
+    "Valid email AND phone on candidate profile (merged/canonical)",
+    "Canonical PII from TDP merge — primary email/phone on profile header",
+    "Email/phone as submitted for that job — may differ from profile canonical",
+    "Slide 15 headline stays Profile-scoped; optional appendix: submission vs canonical match rate"
+   ]
+  },
+  {
+   "label": "Any recruiter touch in 30d (%)",
+   "highlight": true,
+   "dataByCol": [
+    "Distinct active profiles with ≥1 manual touch (note, tag, project, 1:1 message, doc, field edit) — surface unknown",
+    "Profile page: cross-job notes, tags, candidate field edits, profile-level docs",
+    "Application page: job-scoped notes, app field edits, job docs, 1:1 message in req context — deduped to profile_id in headline",
+    "Headline ÷ active profiles (deduped) · Breakdown rows by surface and action type"
+   ]
+  },
+  {
+   "label": "1:1 message / project assign",
+   "highlight": false,
+   "dataByCol": [
+    "Separate Slide 16 rows: Received 1:1 message (%) · Assigned to project (%)",
+    "1:1 from Profile context · Project assign typically profile-scoped",
+    "1:1 from Application context (job-scoped send) · Project assign may link to job",
+    "Each row = distinct profiles meeting criterion ÷ active profiles"
+   ]
+  },
+  {
+   "label": "Avg. touches / touched profile",
+   "highlight": false,
+   "dataByCol": [
+    "Qualifying actions ÷ profiles with ≥1 action — no surface split",
+    "Profile-surface actions only in Profile breakdown row",
+    "Application-surface actions only in Application breakdown row",
+    "Roll-up row unchanged for trend; surface rows are additive decomposition, not double-counted"
+   ]
+  },
+  {
+   "label": "Re-surfaced into a new req (%)",
+   "highlight": false,
+   "dataByCol": [
+    "Profile linked to a different job req than most recent prior application",
+    "N/A — inherently job-entity event",
+    "Primary home: candidate added to new job entity / req in period",
+    "Application-scoped · ÷ active profiles (or active job entities for req-level view)"
+   ]
+  },
+  {
+   "label": "Action stickiness & forwards (Slide 17)",
+   "highlight": false,
+   "dataByCol": [
+    "Views and actions on unified profile surface",
+    "Profile page views + actions attributed to profile surface",
+    "Application page views + actions attributed to application surface",
+    "Stickiness computed per surface; headline = weighted blend until split GA stabilises"
+   ]
+  }
+ ],
+ "secondaryTable": {
+  "title": "Action attribution — what counts where (engagement numerators)",
+  "note": "HS changes excluded everywhere · Passive views excluded unless paired with an edit",
+  "cohortCols": true,
+  "cohortLabels": [
+   "Action",
+   "Profile page",
+   "Application page",
+   "Slide 15–17 roll-up"
+  ],
+  "tableRows": [
+   {
+    "label": "Manual note",
+    "highlight": false,
+    "dataByCol": [
+     "Yes — if no job context",
+     "Yes — cross-job / general note",
+     "Yes — job-scoped note (stores job_entity_id)",
+     "Counts once per profile_id per period"
+    ]
+   },
+   {
+    "label": "Tag",
+    "highlight": false,
+    "dataByCol": [
+     "Yes",
+     "Yes — candidate-level tags",
+     "Yes — if tag is job-scoped",
+     "Counts once per profile_id"
+    ]
+   },
+   {
+    "label": "Assign to project",
+    "highlight": false,
+    "dataByCol": [
+     "Yes",
+     "Yes — talent pool / project",
+     "Yes — job-linked project if applicable",
+     "Counts once per profile_id · Slide 16 row"
+    ]
+   },
+   {
+    "label": "1:1 email or SMS",
+    "highlight": false,
+    "dataByCol": [
+     "Yes — manual send only",
+     "Yes",
+     "Yes — typically Application context",
+     "Counts once per profile_id · Excludes campaigns & automations · Slide 16 row"
+    ]
+   },
+   {
+    "label": "Document upload",
+    "highlight": false,
+    "dataByCol": [
+     "Yes",
+     "Yes — profile-level docs (CV, portfolio)",
+     "Yes — job-submitted docs (resume, cover letter)",
+     "Counts once per profile_id"
+    ]
+   },
+   {
+    "label": "Custom field edit",
+    "highlight": false,
+    "dataByCol": [
+     "Yes",
+     "Yes — candidate additional fields",
+     "Yes — application additional fields",
+     "Counts once per profile_id"
+    ]
+   },
+   {
+    "label": "Profile forward",
+    "highlight": false,
+    "dataByCol": [
+     "Yes",
+     "Yes",
+     "Yes — typically from Application context",
+     "Counts once per profile_id · Slide 17"
+    ]
+   },
+   {
+    "label": "Hiring status change",
+    "highlight": true,
+    "dataByCol": [
+     "Tracked separately",
+     "No — excluded",
+     "No — excluded",
+     "System of Record slides (10–13), not Profile engagement"
+    ]
+   },
+   {
+    "label": "Passive profile view",
+    "highlight": false,
+    "dataByCol": [
+     "No — excluded",
+     "No",
+     "No",
+     "Rediscovery metric uses views separately (Slide 16)"
+    ]
+   }
+  ]
+ }
+}

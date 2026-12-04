@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ACTIVITY_NAME — Activity preview</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+/* PASTE spec/css/shell.css HERE. No other CSS. */
+</style>
+</head>
+<body>
+<div class="app">
+  <main class="canvas">
+    <!-- PASTE node from 20-node-preview.md -->
+  </main>
+  <aside class="panel">
+    <div class="panel__chrome">
+      <button type="button" class="icon-btn" aria-label="Help">
+        <svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <circle cx="8" cy="8" r="6.6" />
+          <path d="M6.3 6.1a1.8 1.8 0 1 1 2.5 1.7c-.5.2-.8.6-.8 1.1v.3" stroke-linecap="round" />
+          <circle cx="8" cy="11.4" r=".7" fill="currentColor" stroke="none" />
+        </svg>
+      </button>
+      <button type="button" class="icon-btn" aria-label="Close">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true">
+          <path d="M2 2l10 10M12 2L2 12" />
+        </svg>
+      </button>
+    </div>
+    <div class="panel__body">
+      <h1 class="panel__title">ACTIVITY_NAME</h1>
+      <p class="panel__description">ACTIVITY_DESCRIPTION</p>
+      <!-- Include .tabs only when spec.tabs.length > 1 -->
+      <div class="tabs" role="tablist">
+        <button type="button" class="tabs__tab" role="tab" aria-selected="true" data-tab="CONFIGURATION">Configuration</button>
+        <button type="button" class="tabs__tab" role="tab" aria-selected="false" data-tab="ADVANCED">Advanced</button>
+        <button type="button" class="tabs__tab" role="tab" aria-selected="false" data-tab="USER_INTERFACE">User Interface</button>
+      </div>
+      <div class="fields" data-panel="CONFIGURATION"><!-- FIELDS --></div>
+      <div class="fields" data-panel="ADVANCED" hidden><!-- FIELDS --></div>
+      <div class="fields" data-panel="USER_INTERFACE" hidden><!-- FIELDS --></div>
+    </div>
+  </aside>
+</div>
+<script>
+  document.querySelectorAll(".tabs__tab").forEach(function (tab) {
+    tab.addEventListener("click", function () {
+      var target = tab.dataset.tab;
+      document.querySelectorAll(".tabs__tab").forEach(function (t) {
+        t.setAttribute("aria-selected", String(t === tab));
+      });
+      document.querySelectorAll(".fields").forEach(function (panel) {
+        panel.hidden = panel.dataset.panel !== target;
+      });
+    });
+  });
+  // Dropdowns: include only when the spec has a dropdown (inputs/input-select.md).
+  document.querySelectorAll("[data-select]").forEach(function (root) {
+    var control = root.querySelector(".select__control");
+    var menu = root.querySelector(".select__menu");
+    var value = root.querySelector(".select__value");
+    var clear = root.querySelector(".select__clear");
+    var all = root.querySelector(".select__all");
+    var search = root.querySelector(".select__search input");
+    var multi = root.hasAttribute("data-multiple");
+    var inputs = Array.prototype.slice.call(root.querySelectorAll(".select__option input"));
+    var placeholder = root.dataset.placeholder || "Select";
+    var x = '<svg width="10" height="10" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12" /></svg>';
+    function label(i) { return i.parentNode.textContent.trim(); }
+    function picked() { return inputs.filter(function (i) { return i.checked; }); }
+    function render() {
+      var sel = picked();
+      value.textContent = "";
+      if (!sel.length) {
+        var ph = document.createElement("span");
+        ph.className = "select__placeholder";
+        ph.textContent = placeholder;
+        value.appendChild(ph);
+      } else if (multi) {
+        sel.forEach(function (i) {
+          var chip = document.createElement("span");
+          chip.className = "chip";
+          chip.textContent = label(i);
+          var rm = document.createElement("button");
+          rm.type = "button";
+          rm.className = "chip__remove";
+          rm.setAttribute("aria-label", "Remove " + label(i));
+          rm.innerHTML = x;
+          rm.addEventListener("click", function (e) { e.stopPropagation(); i.checked = false; render(); });
+          chip.appendChild(rm);
+          value.appendChild(chip);
+        });
+      } else {
+        var t = document.createElement("span");
+        t.className = "select__text";
+        t.textContent = label(sel[0]);
+        value.appendChild(t);
+      }
+      if (clear) clear.hidden = !sel.length;
+      if (all) {
+        all.checked = sel.length === inputs.length;
+        all.indeterminate = sel.length > 0 && sel.length < inputs.length;
+      }
+    }
+    function open(state) {
+      menu.hidden = !state;
+      root.classList.toggle("is-open", state);
+      control.setAttribute("aria-expanded", String(state));
+      if (state && search) search.focus();
+    }
+    control.addEventListener("click", function () { open(menu.hidden); });
+    control.addEventListener("keydown", function (e) {
+      if (e.target !== control) return;
+      if (e.key === "Enter" || e.key === " " || e.key === "ArrowDown") { e.preventDefault(); open(true); }
+      if (e.key === "Escape") open(false);
+    });
+    menu.addEventListener("keydown", function (e) { if (e.key === "Escape") { open(false); control.focus(); } });
+    inputs.forEach(function (i) {
+      i.addEventListener("change", function () { render(); if (!multi) { open(false); control.focus(); } });
+    });
+    if (clear) clear.addEventListener("click", function (e) {
+      e.stopPropagation();
+      inputs.forEach(function (i) { i.checked = false; });
+      render();
+    });
+    if (all) all.addEventListener("change", function () {
+      inputs.forEach(function (i) { if (!i.parentNode.hidden) i.checked = all.checked; });
+      render();
+    });
+    if (search) search.addEventListener("input", function () {
+      var q = search.value.toLowerCase();
+      inputs.forEach(function (i) { i.parentNode.hidden = label(i).toLowerCase().indexOf(q) === -1; });
+    });
+    document.addEventListener("click", function (e) { if (!root.contains(e.target)) open(false); });
+    render();
+  });
+  // Outcome branches: include only when the spec has an outcome toggle (components/22-branch-outcomes.md).
+  document.querySelectorAll("[data-outcomes-toggle]").forEach(function (toggle) {
+    var flow = document.querySelector(".flow");
+    function sync() {
+      flow.querySelectorAll("[data-outcome]").forEach(function (b) {
+        b.hidden = (b.dataset.outcome === "single") === toggle.checked;
+      });
+    }
+    toggle.addEventListener("change", sync);
+    sync();
+  });
+</script>
+</body>
+</html>

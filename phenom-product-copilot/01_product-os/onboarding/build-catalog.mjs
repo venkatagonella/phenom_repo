@@ -209,11 +209,19 @@ function listFiles(dir, ext) {
   return readdirSync(dir).filter((f) => f.endsWith(ext)).map((f) => join(dir, f));
 }
 
+/** Skill folders: skills/<name>/SKILL.md and grouped ones such as skills/product/<area>/<name>/SKILL.md.
+ *  A folder with a SKILL.md is a skill; nothing inside it is scanned further. */
 function listSkillFolders(dir) {
   if (!existsSync(dir)) return [];
-  return readdirSync(dir)
-    .map((d) => join(dir, d, "SKILL.md"))
-    .filter((p) => existsSync(p));
+  const out = [];
+  for (const d of readdirSync(dir)) {
+    const sub = join(dir, d);
+    if (!statSync(sub).isDirectory()) continue;
+    const skill = join(sub, "SKILL.md");
+    if (existsSync(skill)) out.push(skill);
+    else out.push(...listSkillFolders(sub));
+  }
+  return out;
 }
 
 /** An example output, capped so the catalog stays small. */
@@ -416,7 +424,7 @@ if (CHECK) {
 
 // Changelog: non-merge commits on the shared repo, newest first
 const SECTION = [
-  [/^skills\/([^/]+)\/SKILL\.md$/, "skill"],
+  [/^skills\/(?:.+\/)?([^/]+)\/SKILL\.md$/, "skill"],
   [/^skills\/([^/]+)\.mdc?$/, "skill"],
   [/^policies\/([^/]+)\.md$/, "policy"],
   [/^agents\/([^/]+)\.yaml$/, "agent"],

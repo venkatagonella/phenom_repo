@@ -1,0 +1,260 @@
+{
+ "gap": false,
+ "isNew": true,
+ "chartType": "line-cy-py",
+ "metricLabel": "Profiles with any recruiter touch in last 30 days (%)",
+ "goalValue": 55,
+ "goalLabel": "Goal: 55%",
+ "currentYear": {
+  "label": "FY26 (Feb 25 – Jan 26)",
+  "data": [
+   52,
+   53,
+   53,
+   54,
+   55,
+   55,
+   56,
+   55,
+   57,
+   58,
+   58,
+   59
+  ]
+ },
+ "previousYear": {
+  "label": "FY25 (Feb 24 – Jan 25)",
+  "data": [
+   44,
+   45,
+   45,
+   46,
+   46,
+   47,
+   48,
+   47,
+   49,
+   50,
+   50,
+   51
+  ]
+ },
+ "tableTitle": "Recruiter touches on active profiles",
+ "tableNote": "Denominator = Profiles active in last 12 months · Touch % = rolling 30-day window · Action rows are per-profile (not mutually exclusive) · Excludes HS changes, campaigns & automations · Full fiscal year (Feb – Jan)",
+ "tableRows": [
+  {
+   "label": "Profiles active in last 12 months (M)",
+   "highlight": false,
+   "data": [
+    9.2,
+    9.4,
+    9.6,
+    9.7,
+    9.9,
+    10.1,
+    10.3,
+    10.2,
+    10.5,
+    10.7,
+    10.9,
+    11.1
+   ],
+   "fmt": "M"
+  },
+  {
+   "label": "Any recruiter touch in last 30 days (%)",
+   "highlight": true,
+   "data": [
+    52,
+    53,
+    53,
+    54,
+    55,
+    55,
+    56,
+    55,
+    57,
+    58,
+    58,
+    59
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "— Note or tag added (%)",
+   "highlight": false,
+   "data": [
+    38,
+    39,
+    39,
+    40,
+    40,
+    41,
+    42,
+    41,
+    43,
+    44,
+    44,
+    45
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "— Assigned to a project (%)",
+   "highlight": false,
+   "data": [
+    18,
+    19,
+    19,
+    20,
+    20,
+    21,
+    22,
+    21,
+    23,
+    24,
+    24,
+    25
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "— Received 1:1 message — email or SMS (%)",
+   "highlight": false,
+   "data": [
+    34,
+    35,
+    35,
+    36,
+    37,
+    38,
+    39,
+    38,
+    40,
+    41,
+    42,
+    43
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "Avg. touches / touched profile / mo",
+   "highlight": false,
+   "data": [
+    2.1,
+    2.2,
+    2.2,
+    2.3,
+    2.3,
+    2.4,
+    2.4,
+    2.4,
+    2.5,
+    2.6,
+    2.6,
+    2.7
+   ]
+  },
+  {
+   "label": "Talent rediscovery — views on dormant profiles (%)",
+   "highlight": false,
+   "data": [
+    38,
+    39,
+    40,
+    40,
+    41,
+    42,
+    43,
+    42,
+    44,
+    45,
+    46,
+    47
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "Re-surfaced into a new req (%)",
+   "highlight": false,
+   "data": [
+    28,
+    29,
+    29,
+    30,
+    30,
+    31,
+    32,
+    31,
+    33,
+    34,
+    34,
+    35
+   ],
+   "fmt": "%"
+  }
+ ],
+ "secondaryTable": {
+  "title": "Any recruiter touch in last 30 days (%) — by customer integration type",
+  "note": "Roll-up = note, tag, project assign, 1:1 message, doc upload, or field edit · Denominator = Profiles active in last 12 months · Full fiscal year (Feb – Jan)",
+  "tableRows": [
+   {
+    "label": "2-way hiring status integration",
+    "highlight": false,
+    "data": [
+     48,
+     49,
+     49,
+     50,
+     51,
+     51,
+     52,
+     51,
+     53,
+     54,
+     54,
+     55
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "1-way hiring status integration",
+    "highlight": false,
+    "data": [
+     32,
+     33,
+     33,
+     34,
+     35,
+     35,
+     36,
+     35,
+     37,
+     38,
+     38,
+     39
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "Phenom Hire",
+    "highlight": false,
+    "data": [
+     42,
+     43,
+     43,
+     44,
+     45,
+     45,
+     46,
+     45,
+     47,
+     48,
+     48,
+     49
+    ],
+    "fmt": "%"
+   }
+  ]
+ }
+}

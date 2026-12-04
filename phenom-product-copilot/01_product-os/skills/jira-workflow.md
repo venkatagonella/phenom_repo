@@ -31,7 +31,7 @@ When asked to create a new epic or story without meeting context:
    - Cross-team dependencies?
    - Target fix version or Backlog?
 
-2. **Produce a draft** using the Epic or Story template from policies. Follow **Writing Style / Clarity** in `policies/jira-epic-rules.md` (plain language for first-time readers; no cryptic labels or local asset paths).
+2. **Produce a draft** using the Epic or Story template from policies. Follow **Writing Style / Clarity** in `policies/jira-epic-rules.md` (plain language for first-time readers; no cryptic labels or local asset paths). **Every Epic draft includes the brief release notes** (plain text, five sections; `jira-epic-rules.md` → "Release Notes"). Stories never get release notes.
 3. **Flag gaps** — call out missing information the user should fill in
 4. **Never create in Jira** — present the draft for review first
 
@@ -55,7 +55,7 @@ When the user provides meeting notes, a transcript, or asks to extract Jira item
 ## Proposed Jira Items — [Meeting Title / Date]
 
 ### New Epics
-- **[Epic Title]** — [one-line summary, fix version, product prefix]
+- **[Epic Title]** — [one-line summary, fix version, product prefix] + draft release notes
 
 ### New Stories (under existing epic [PHEM-XXXXXX])
 - **[SCH – FE – Story Title]** — [one-line summary]
@@ -81,6 +81,7 @@ When the user shares a Jira key or asks to review team work:
    - [ ] Dependencies are identified with team + reason
    - [ ] Naming convention is correct ([Prefix] – [FE/BE] – [Title])
    - [ ] No floating items — linked to an epic or initiative
+   - [ ] Epics: release notes filled in `customfield_14372` (plain text, five sections, matches How to Enable); Stories: release notes field empty
 
 3. **Provide specific feedback** — what's missing, unclear, or improvable
 4. **Offer a revised version** if significant changes are needed
@@ -133,13 +134,14 @@ Jira's default template overwrites descriptions on creation. Always:
 
 1. `createJiraIssue` — required fields only, **no description**
 2. Wait ~1.5 seconds
-3. `editJiraIssue` — full description as markdown (`contentFormat: "markdown"`) — see `jira-api` skill
+3. `editJiraIssue` — full description as markdown (`contentFormat: "markdown"`); for Epics, the release notes go into `customfield_14372` in the same call — see `jira-api` skill
 
 ### Verification after creation
 
 - Confirm the PHEM key returned
 - Verify description rendered correctly
-- Check all custom fields populated (product, fix version, priority)
+- Check all custom fields populated (product, fix version, priority, How to Enable)
+- Epics: release notes present in `customfield_14372` and free of markup
 
 ### Knowledge sync-back (required after every creation)
 

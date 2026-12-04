@@ -90,6 +90,7 @@ For roadmap analysis, the relevant statuses are `To Do`, `In Progress`, `UX Queu
 | Validation by QA before assigning to Customers | `customfield_15421` | select |
 | Epic Name | `customfield_10113` | text |
 | Epic Description | `customfield_15450` | textarea |
+| Release Notes Description | `customfield_14372` | textarea — **Epic only**, plain text, set at creation (see `jira-epic-rules` → "Release Notes") |
 | Rank: Overall | `customfield_15213` | textarea |
 | Customer(s) | `customfield_15214` | textarea |
 | Client | `customfield_11213` | select (~1,300 values — look up, don't hardcode) |
@@ -117,7 +118,6 @@ Stories share most Epic fields (incl. `customfield_15211`, Priority, PM Owner). 
 | DEV Owner | `customfield_15225` | userpicker |
 | DEV ETA | `customfield_15541` | datepicker |
 | Due Date | `customfield_13700` | datepicker |
-| Release Notes Description | `customfield_14372` | textarea |
 | KM Plan | `customfield_15734` | text |
 | Team (Atlassian team) | `customfield_13000` | atlassian-team |
 

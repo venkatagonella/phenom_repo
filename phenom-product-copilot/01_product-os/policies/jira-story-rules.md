@@ -39,6 +39,7 @@ For all product prefixes → see `jira-constants` policy.
 - Naming: `[Prefix] – [FE/BE] – [Story Title]` — always use this format.
 - Clear Acceptance Criteria. Use Given / When / Then (Gherkin) format. Aim for 3–5 criteria per Story.
 - Stories marked `UX Required = YES` must pass Visual QA and UX sign-off before closing.
+- No release notes on Stories. Leave `Release Notes Description` empty; release notes are written once on the parent Epic (see `jira-epic-rules.md` → "Release Notes").
 
 ---
 

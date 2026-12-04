@@ -1,0 +1,203 @@
+{
+ "gap": false,
+ "isNew": true,
+ "chartType": "line-cy-py",
+ "metricLabel": "Live accounts making HS changes in-period (%)",
+ "goalValue": 75,
+ "goalLabel": "Goal: 75%",
+ "currentYear": {
+  "label": "FY26 (Feb 25 – Jan 26)",
+  "data": [
+   64,
+   65,
+   66,
+   66,
+   67,
+   68,
+   69,
+   68,
+   69,
+   70,
+   71,
+   72
+  ]
+ },
+ "previousYear": {
+  "label": "FY25 (Feb 24 – Jan 25)",
+  "data": [
+   56,
+   57,
+   58,
+   58,
+   59,
+   60,
+   61,
+   60,
+   61,
+   62,
+   63,
+   64
+  ]
+ },
+ "tableTitle": "Accounts making HS changes by integration type",
+ "tableRows": [
+  {
+   "label": "2-way hiring status integration",
+   "highlight": false,
+   "data": [
+    74,
+    75,
+    76,
+    76,
+    77,
+    78,
+    79,
+    78,
+    79,
+    80,
+    81,
+    82
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "1-way hiring status integration",
+   "highlight": false,
+   "data": [
+    53,
+    54,
+    55,
+    55,
+    56,
+    57,
+    58,
+    57,
+    58,
+    59,
+    60,
+    61
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "Phenom Hire",
+   "highlight": false,
+   "data": [
+    68,
+    69,
+    70,
+    70,
+    71,
+    72,
+    73,
+    72,
+    73,
+    74,
+    75,
+    76
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "All live accounts",
+   "highlight": true,
+   "data": [
+    64,
+    65,
+    66,
+    66,
+    67,
+    68,
+    69,
+    68,
+    69,
+    70,
+    71,
+    72
+   ],
+   "fmt": "%"
+  }
+ ],
+ "secondaryTable": {
+  "title": "Stage depth — % of accounts with HS changes reaching Screening or later",
+  "note": "Depth index = accounts that made HS changes in Screening, Interview, or Offer ÷ all live accounts. Measures mid-to-late funnel CRM embed · Full fiscal year (Feb – Jan)",
+  "tableRows": [
+   {
+    "label": "2-way hiring status integration",
+    "highlight": false,
+    "data": [
+     45,
+     46,
+     47,
+     47,
+     48,
+     49,
+     50,
+     49,
+     50,
+     51,
+     52,
+     53
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "1-way hiring status integration",
+    "highlight": false,
+    "data": [
+     24,
+     25,
+     25,
+     26,
+     27,
+     27,
+     28,
+     27,
+     28,
+     29,
+     30,
+     30
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "Phenom Hire",
+    "highlight": false,
+    "data": [
+     40,
+     41,
+     42,
+     42,
+     43,
+     44,
+     45,
+     44,
+     45,
+     46,
+     47,
+     48
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "All live accounts",
+    "highlight": true,
+    "data": [
+     37,
+     38,
+     39,
+     39,
+     40,
+     41,
+     42,
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "fmt": "%"
+   }
+  ]
+ }
+}

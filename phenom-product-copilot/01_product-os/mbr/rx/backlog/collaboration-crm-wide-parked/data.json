@@ -1,0 +1,156 @@
+{
+ "gap": false,
+ "isNew": true,
+ "chartType": "line-cy-py",
+ "metricLabel": "Recruiter Action Stickiness (%)",
+ "goalValue": 55,
+ "goalLabel": "Goal: 55%",
+ "currentYear": {
+  "label": "FY26 (Feb 25 – Jan 26)",
+  "data": [
+   38,
+   39,
+   40,
+   40,
+   41,
+   42,
+   43,
+   42,
+   44,
+   45,
+   46,
+   47
+  ]
+ },
+ "previousYear": {
+  "label": "FY25 (Feb 24 – Jan 25)",
+  "data": [
+   30,
+   31,
+   32,
+   32,
+   33,
+   34,
+   35,
+   34,
+   36,
+   37,
+   38,
+   39
+  ]
+ },
+ "tableTitle": "Profile actions & forwards",
+ "tableNote": "Action = manual note, tag, document, or field edit on a viewed profile · Full fiscal year (Feb – Jan)",
+ "tableRows": [
+  {
+   "label": "Total unique profile views (K)",
+   "highlight": false,
+   "data": [
+    820,
+    840,
+    858,
+    850,
+    872,
+    890,
+    908,
+    898,
+    920,
+    938,
+    956,
+    975
+   ]
+  },
+  {
+   "label": "Profiles actioned (note/tag/doc/edit) (K)",
+   "highlight": false,
+   "data": [
+    312,
+    328,
+    343,
+    340,
+    358,
+    374,
+    390,
+    377,
+    405,
+    422,
+    440,
+    458
+   ]
+  },
+  {
+   "label": "Action stickiness (%)",
+   "highlight": true,
+   "data": [
+    38,
+    39,
+    40,
+    40,
+    41,
+    42,
+    43,
+    42,
+    44,
+    45,
+    46,
+    47
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "Profile forwards (volume, K)",
+   "highlight": false,
+   "data": [
+    60,
+    63,
+    66,
+    65,
+    68,
+    70,
+    72,
+    71,
+    74,
+    76,
+    78,
+    80
+   ]
+  },
+  {
+   "label": "Profile forward adoption (% active recruiters)",
+   "highlight": false,
+   "data": [
+    32,
+    34,
+    36,
+    35,
+    37,
+    38,
+    39,
+    38,
+    39,
+    40,
+    42,
+    43
+   ],
+   "fmt": "%"
+  },
+  {
+   "label": "Forwards per active user",
+   "highlight": false,
+   "data": [
+    3.1,
+    3.2,
+    3.3,
+    3.3,
+    3.4,
+    3.5,
+    3.6,
+    3.5,
+    3.6,
+    3.7,
+    3.8,
+    3.9
+   ]
+  }
+ ]
+}

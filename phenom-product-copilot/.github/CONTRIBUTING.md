@@ -46,7 +46,7 @@ Promotion and retirement are pull requests that change `metadata.status`. The ow
 |-------------|---------|
 | Tell the owner something worked, broke or is missing | From Claude Code: `/skill-feedback <skill> <what happened>`. In the browser: the item's page in the catalog, then **Leave feedback** |
 | Fix it yourself | `/skill-feedback` and say you want to make the change: it edits on a branch and opens the pull request. Or use **Propose a change** on the item's page to edit in GitHub |
-| Add a new skill | Create `01_product-os/skills/<name>/SKILL.md` with the metadata block, `status: sandbox`, and open a pull request |
+| Add a new skill | Create `01_product-os/skills/<name>/SKILL.md` (cross-product) or `01_product-os/skills/product/<area>/<name>/SKILL.md` (one product area, e.g. `automations`) with the metadata block, `status: sandbox`, and open a pull request. The folder name is the `/command` and must be unique |
 
 Feedback issues carry a label with the item's id (`skill:prd`), added by the label workflow. The catalog shows open feedback and pull requests on each item's page.
 

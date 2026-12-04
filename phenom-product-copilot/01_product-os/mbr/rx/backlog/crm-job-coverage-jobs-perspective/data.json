@@ -1,0 +1,261 @@
+{
+ "gap": false,
+ "isNew": true,
+ "chartType": "line-cy-py",
+ "metricLabel": "CRM Job Coverage Rate (%)",
+ "goalValue": 80,
+ "goalLabel": "Goal: 80%",
+ "currentYear": {
+  "label": "FY26 (Feb 25 – Jan 26)",
+  "data": [
+   56,
+   59,
+   61,
+   60,
+   62,
+   63,
+   64,
+   63,
+   64,
+   65,
+   67,
+   68
+  ]
+ },
+ "previousYear": {
+  "label": "FY25 (Feb 24 – Jan 25)",
+  "data": [
+   48,
+   50,
+   52,
+   51,
+   53,
+   54,
+   55,
+   54,
+   55,
+   56,
+   57,
+   58
+  ]
+ },
+ "tableTitle": "Job funnel — volumes & headline coverage",
+ "tableRows": [
+  {
+   "label": "Jobs with ≥5 applications",
+   "highlight": false,
+   "data": [
+    12400,
+    12550,
+    12680,
+    12600,
+    12780,
+    12920,
+    13050,
+    12980,
+    13100,
+    13240,
+    13380,
+    13500
+   ]
+  },
+  {
+   "label": "Jobs worked in CRM",
+   "highlight": false,
+   "data": [
+    6944,
+    7405,
+    7735,
+    7560,
+    7924,
+    8140,
+    8352,
+    8287,
+    8384,
+    8606,
+    8965,
+    9180
+   ]
+  },
+  {
+   "label": "Jobs w/ hire (outcome)",
+   "highlight": false,
+   "data": [
+    1420,
+    1460,
+    1490,
+    1480,
+    1520,
+    1550,
+    1580,
+    1570,
+    1600,
+    1630,
+    1660,
+    1690
+   ]
+  },
+  {
+   "label": "CRM job coverage (worked ÷ ≥5 apps)",
+   "highlight": true,
+   "data": [
+    56,
+    59,
+    61,
+    60,
+    62,
+    63,
+    64,
+    63,
+    64,
+    65,
+    67,
+    68
+   ],
+   "fmt": "%"
+  }
+ ],
+ "secondaryTable": {
+  "title": "CRM job coverage by customer integration type",
+  "note": "Same definition as chart — jobs worked in CRM ÷ jobs with ≥5 applications · Full fiscal year (Feb – Jan)",
+  "tableRows": [
+   {
+    "label": "2-way hiring status integration",
+    "highlight": false,
+    "data": [
+     64,
+     66,
+     68,
+     67,
+     69,
+     70,
+     71,
+     70,
+     71,
+     72,
+     74,
+     75
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "1-way hiring status integration",
+    "highlight": false,
+    "data": [
+     48,
+     50,
+     51,
+     50,
+     52,
+     53,
+     54,
+     53,
+     54,
+     55,
+     57,
+     58
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "Phenom Hire",
+    "highlight": false,
+    "data": [
+     58,
+     60,
+     61,
+     60,
+     62,
+     63,
+     64,
+     63,
+     64,
+     65,
+     67,
+     68
+    ],
+    "fmt": "%"
+   }
+  ]
+ },
+ "tertiaryTable": {
+  "title": "New hiring pipeline vs old pipeline",
+  "note": "New = unified CRM hiring pipeline (post-cutover / net-new config). Old = legacy pipeline (prior ATS sync model) — confirm cutover rules in Snowflake. Volumes sum to Table 1 “jobs ≥5 apps”; coverage = worked ÷ ≥5 apps within each cohort · Full fiscal year (Feb – Jan)",
+  "tableRows": [
+   {
+    "label": "New pipeline — jobs ≥5 applications",
+    "highlight": false,
+    "data": [
+     3800,
+     3900,
+     4020,
+     3980,
+     4080,
+     4180,
+     4280,
+     4240,
+     4320,
+     4400,
+     4520,
+     4640
+    ]
+   },
+   {
+    "label": "Old pipeline — jobs ≥5 applications",
+    "highlight": false,
+    "data": [
+     8600,
+     8650,
+     8660,
+     8620,
+     8700,
+     8740,
+     8770,
+     8740,
+     8780,
+     8840,
+     8860,
+     8860
+    ]
+   },
+   {
+    "label": "New pipeline — CRM job coverage",
+    "highlight": true,
+    "data": [
+     64,
+     65,
+     66,
+     65,
+     67,
+     68,
+     69,
+     68,
+     69,
+     70,
+     71,
+     73
+    ],
+    "fmt": "%"
+   },
+   {
+    "label": "Old pipeline — CRM job coverage",
+    "highlight": false,
+    "data": [
+     50,
+     51,
+     51,
+     50,
+     52,
+     52,
+     53,
+     52,
+     53,
+     54,
+     54,
+     55
+    ],
+    "fmt": "%"
+   }
+  ]
+ }
+}

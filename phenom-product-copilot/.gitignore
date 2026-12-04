@@ -32,6 +32,7 @@ me.md
 /.cursor/rules/**
 .cursor/debug-*.log
 /01_product-os/mcp/.cursor/mcp.json
+/01_product-os/mbr/*/dist/
 **/node_modules/**
 **/__pycache__/**
 **/*.pyc
