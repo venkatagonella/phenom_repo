@@ -204,7 +204,7 @@ LIMIT 500
 | Sheet column | Jira field |
 |--------------|------------|
 | `JIRA - Ticket Classification` | `customfield_18695`.value |
-| `jira_ticket_classification_child` | `customfield_18695`.child.value |
+| `JIRA - Ticket Classification (Child)` | `customfield_18695`.child.value |
 | `JIRA - Product Area` | `customfield_15211.child.value` (Product Experience : Product) |
 
 Keep Component (`customfield_15126`) and Sub-Component (`customfield_14807`) in the local cache; the live Tickets tab has no destination columns for them.

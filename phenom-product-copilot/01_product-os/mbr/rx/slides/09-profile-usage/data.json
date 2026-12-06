@@ -1,11 +1,4 @@
 {
- "gap": true,
- "isNew": true,
- "chartType": "weeks-months",
- "chartUnit": "%",
- "metricLabel": "Profile usage — active users who opened a profile (%)",
- "goalValue": 90,
- "goalLabel": "Goal: 90%",
  "weekLabels": [
   "W43",
   "W44",
@@ -28,331 +21,258 @@
   "Oct",
   "Nov"
  ],
- "cyLabel": "This year",
- "pyLabel": "Last year",
- "cy": {
-  "weeks": [
-   79.6,
-   80,
-   79.8,
-   80.3,
-   80.6,
-   80.4
-  ],
-  "months": [
-   77.8,
-   78.2,
-   78.6,
-   79,
-   79.5,
-   79.9,
-   80.4,
-   80.8,
-   81.3,
-   81.9,
-   82.4,
-   83
-  ]
- },
+ "cyLabel": "Dec 2025 – Nov 2026",
+ "pyLabel": "Last year (not pulled)",
+ "periodLabel": "Complete periods through W48 / Nov · US only",
  "py": {
   "weeks": [
-   75.1,
-   75.5,
-   75.3,
-   75.8,
-   76.1,
-   75.9
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ],
   "months": [
-   73.3,
-   73.7,
-   74.1,
-   74.5,
-   75,
-   75.4,
-   75.9,
-   76.3,
-   76.8,
-   77.4,
-   77.9,
-   78.5
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ },
+ "customerType": "ats",
+ "gap": false,
+ "isNew": true,
+ "chartType": "weeks-months",
+ "chartUnit": "%",
+ "metricLabel": "Profile usage — active users who opened a profile (%)",
+ "cy": {
+  "weeks": [
+   84.8,
+   84.9,
+   86.7,
+   84.7,
+   84.8,
+   83.9
+  ],
+  "months": [
+   94.4,
+   94.5,
+   94.9,
+   93.4,
+   92.9,
+   91.4,
+   91.0,
+   90.2,
+   89.2,
+   88.6,
+   88.7,
+   88.5
   ]
  },
  "wmTables": [
   {
    "title": "Profile usage",
-   "note": "",
+   "note": "US accounts with profile views · approximate: profile users per account ÷ the account's active CRM users from the Active Users slide",
    "rows": [
     {
-     "label": "Active users (K)",
+     "label": "Active CRM users (K)",
      "highlight": false,
      "weeks": [
-      9.2,
-      9.4,
-      9.2,
-      9.5,
-      9.6,
-      9.5
+      9.9,
+      9.8,
+      9.8,
+      9.8,
+      9.8,
+      8.6
      ],
      "months": [
-      12.7,
-      13,
-      13.3,
-      13.5,
-      13.7,
-      13.9,
-      14.2,
-      14.4,
-      14.7,
-      14.8,
-      15.1,
-      15.3
-     ]
+      8.8,
+      9.4,
+      9.9,
+      10.3,
+      10.5,
+      10.5,
+      10.9,
+      11.2,
+      11.5,
+      12.2,
+      12.6,
+      12.1
+     ],
+     "info": "Active CRM users of the US accounts with profile views (Active Users slide). Subsidiaries roll up to the paying account, so a few non-US users are included."
     },
     {
      "label": "Profile users — opened ≥1 profile (K)",
      "highlight": false,
      "weeks": [
-      7.3,
-      7.5,
-      7.3,
-      7.6,
-      7.7,
-      7.6
+      8.4,
+      8.3,
+      8.5,
+      8.3,
+      8.3,
+      7.2
      ],
      "months": [
+      8.4,
+      8.9,
+      9.4,
+      9.6,
+      9.8,
+      9.6,
       9.9,
-      10.2,
-      10.5,
-      10.7,
+      10.1,
+      10.3,
       10.9,
-      11.1,
-      11.4,
-      11.6,
-      12,
-      12.1,
-      12.4,
-      12.7
+      11.2,
+      10.7
      ]
     },
     {
      "label": "Profile usage (%)",
      "highlight": true,
      "weeks": [
-      79.6,
-      80,
-      79.8,
-      80.3,
-      80.6,
-      80.4
+      84.8,
+      84.9,
+      86.7,
+      84.7,
+      84.8,
+      83.9
      ],
      "months": [
-      77.8,
-      78.2,
-      78.6,
-      79,
-      79.5,
-      79.9,
-      80.4,
-      80.8,
-      81.3,
-      81.9,
-      82.4,
-      83
+      94.4,
+      94.5,
+      94.9,
+      93.4,
+      92.9,
+      91.4,
+      91.0,
+      90.2,
+      89.2,
+      88.6,
+      88.7,
+      88.5
      ],
      "fmt": "%"
     },
     {
-     "label": "Users with a meaningful profile action (K)",
+     "label": "Users with a key action on a profile (K)",
      "highlight": false,
      "weeks": [
-      3.8,
-      3.9,
-      3.8,
-      4,
-      4.1,
-      4
+      5.5,
+      5.4,
+      5.5,
+      5.3,
+      5.4,
+      4.7
      ],
      "months": [
-      5.4,
-      5.6,
-      5.8,
-      6,
-      6.1,
-      6.3,
+      5.3,
+      5.7,
+      5.9,
+      6.2,
+      6.2,
+      6.2,
+      6.5,
+      6.5,
       6.6,
-      6.8,
-      7.1,
+      6.9,
       7.2,
-      7.5,
-      7.7
+      6.9
      ]
     },
     {
      "label": "— of profile users (%)",
      "highlight": false,
      "weeks": [
-      52,
-      52.5,
-      52.2,
-      52.9,
-      53.3,
-      53.1
+      64.9,
+      65.1,
+      64.5,
+      64.1,
+      65.5,
+      64.9
      ],
      "months": [
-      54.1,
-      54.6,
-      55.2,
-      55.8,
-      56.3,
-      56.9,
-      57.6,
-      58.2,
-      58.8,
-      59.5,
-      60.1,
-      60.8
+      63.6,
+      64.0,
+      63.2,
+      64.1,
+      63.6,
+      64.4,
+      65.6,
+      64.9,
+      64.6,
+      63.1,
+      64.1,
+      64.5
      ],
      "fmt": "%"
     }
    ]
   },
   {
-   "title": "Profile usage by persona",
+   "title": "By customer type — profile usage (%)",
    "note": "",
    "rows": [
     {
-     "label": "Recruiter",
+     "label": "Phenom x ATS",
      "highlight": false,
      "weeks": [
-      82.2,
-      82.6,
-      82.4,
-      82.9,
-      83.2,
-      83
-     ],
-     "months": [
-      80.4,
-      80.8,
-      81.2,
-      81.6,
-      82.1,
-      82.5,
-      83,
-      83.4,
-      83.9,
-      84.5,
-      85,
-      85.6
-     ],
-     "fmt": "%"
-    },
-    {
-     "label": "Sourcer",
-     "highlight": false,
-     "weeks": [
-      85.6,
-      86,
-      85.8,
-      86.3,
-      86.6,
-      86.4
-     ],
-     "months": [
-      83.8,
       84.2,
-      84.6,
-      85,
-      85.5,
-      85.9,
-      86.4,
-      86.8,
-      87.3,
-      87.9,
-      88.4,
-      89
+      84.4,
+      86.1,
+      84.2,
+      84.4,
+      83.4
+     ],
+     "months": [
+      94.5,
+      94.6,
+      95.0,
+      93.5,
+      93.0,
+      91.4,
+      90.8,
+      89.8,
+      88.7,
+      88.3,
+      88.3,
+      88.1
      ],
      "fmt": "%"
     },
     {
-     "label": "Coordinator",
+     "label": "Phenom Hire",
      "highlight": false,
      "weeks": [
-      70.6,
-      71,
-      70.8,
-      71.3,
-      71.6,
-      71.4
+      96.0,
+      95.1,
+      97.0,
+      94.0,
+      93.0,
+      93.1
      ],
      "months": [
-      68.8,
-      69.2,
-      69.6,
-      70,
-      70.5,
-      70.9,
-      71.4,
-      71.8,
-      72.3,
-      72.9,
-      73.4,
-      74
-     ],
-     "fmt": "%"
-    },
-    {
-     "label": "TA leader",
-     "highlight": false,
-     "weeks": [
-      64.6,
-      65,
-      64.8,
-      65.3,
-      65.6,
-      65.4
-     ],
-     "months": [
-      62.8,
-      63.2,
-      63.6,
-      64,
-      64.5,
-      64.9,
-      65.4,
-      65.8,
-      66.3,
-      66.9,
-      67.4,
-      68
-     ],
-     "fmt": "%"
-    },
-    {
-     "label": "Other recruiting roles",
-     "highlight": false,
-     "weeks": [
-      73.6,
-      74,
-      73.8,
-      74.3,
-      74.6,
-      74.4
-     ],
-     "months": [
-      71.8,
-      72.2,
-      72.6,
-      73,
-      73.5,
-      73.9,
-      74.4,
-      74.8,
-      75.3,
-      75.9,
-      76.4,
-      77
+      92.9,
+      92.8,
+      92.6,
+      92.5,
+      90.1,
+      91.0,
+      95.7,
+      97.6,
+      98.0,
+      96.0,
+      96.8,
+      96.8
      ],
      "fmt": "%"
     }

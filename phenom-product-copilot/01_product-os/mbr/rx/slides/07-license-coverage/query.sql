@@ -1,6 +1,2 @@
--- License Coverage
--- Owner: TBD
--- Returns the series in data.json (weeks + months, this year vs last year) and each breakdown table.
--- Definition: see slide.md → Data source panel. Fully qualify tables (DATABASE.SCHEMA.TABLE); see 01_product-os/skills/snowflake-data-context.md.
-
--- TODO
+-- License Coverage: no own pull. build_data.py reads the account rows that ../04-active-accounts/refresh.py pulls
+-- (SQL steps in ../04-active-accounts/query.sql). Definitions: ../../definitions.md

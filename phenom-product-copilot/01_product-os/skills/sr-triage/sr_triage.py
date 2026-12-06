@@ -159,15 +159,16 @@ def cmd_batches(xlsx, outdir, all_rows=False, size=40, version=None, only_ids=No
         if not all_rows and f'rulebook {version}' in g(r, 'matched_rules'): continue
         det = g(r, 'Details')
         issues = detail_issues(det)
-        locked = {'product_experience': g(r, REC + 'Product Experience'), 'product': g(r, REC + 'Product Area'), 'l1': g(r, REC + 'L1 - Category'), 'l2': g(r, REC + 'L1 - Sub-Category'), 'type': g(r, REC + 'Ticket Type')} if reviewed else None
+        locked = {'product_experience': g(r, REC + 'Product Experience'), 'product': g(r, REC + 'Product Area'), 'l1': g(r, REC + 'Category (L1)'), 'l2': g(r, REC + 'Sub-category (L2)'), 'type': g(r, REC + 'Ticket Type')} if reviewed else None
         picked.append({'id': tid, 'summary': g(r, 'Summary'), 'pm_locked': locked, 'details_needs_rewrite': bool(issues), 'details_issues': issues,
                        
                        'details_full': det[:12000],  # full SN + Jira narrative; classify from this, never from a truncated slice
+                       'ticket_kind': g(r, 'Ticket Kind') or 'Service Request',  # column C: Service Request / Defect / Product Feedback
                        'filed': {'sn_component': g(r, 'SN - Component'), 'sn_subcomponent': g(r, 'SN - Sub-Component'),
                                  'sn_request_category': g(r, 'SN - Request Category'), 'jira_product_area': g(r, 'JIRA - Product Area'),
                                  'jira_type': g(r, 'JIRA - Type of Issue/Request'), 'jira_status': g(r, 'JIRA - Status'),
                                  # §5 child order: inherit from Jira, then Support, when the parent matches
-                                 'jira_classification': g(r, 'JIRA - Ticket Classification'), 'jira_classification_child': g(r, 'jira_ticket_classification_child'),
+                                 'jira_classification': g(r, 'JIRA - Ticket Classification'), 'jira_classification_child': g(r, 'JIRA - Ticket Classification (Child)'),
                                  'sn_classification': g(r, 'SN - Classification'), 'sn_classification_child': g(r, 'SN - Classification (Child)')}})
     n = 0
     for i in range(0, len(picked), size):

@@ -28,7 +28,7 @@ last_reviewed: 2026-07-27
 | CRM platform / CRM UI shell | Recruiter Hub | `repos/recruiter-hub/` |
 | Screening questions, knockout logic, assessment integrations | Product Experiences → Screening | `repos/product-experiences/screening/` |
 | Campaigns / candidate nurture | Product Experiences → Candidate Engagement | `repos/product-experiences/candidate-engagement/` — start with `candidates-email-campaign` (campaign API), `crm-campaigns-v2` (v2 engine: segmentation, scheduling, Spark/Kafka), `storm-campaign`/`crm-storm-transactions` (+ `*-conf`) for event tracking & analytics |
-| IX job sync into CRM / hiring team on ingest | Recruiter Hub → jobs | `crm-storm-job-pull` (**`release_*`**) + `crm-storm-job-pull-conf`; job APIs still `crm-jobs-service` |
+| IX job sync into CRM / hiring team on ingest | Recruiter Hub → jobs | `crm-storm-job-pull` (**`release-patch`**) + `crm-storm-job-pull-conf`; job APIs split between `crm-jobs-service` (hub path `crm-jobs-service`) and legacy `jobs-api` (hub path `jobs-api`, branch `release-patch`) — check which one the UI calls |
 | Hub profile / apply / ATS streaming | Recruiter Hub → storm | `storm-candidates` + `storm-candidates-conf`; signals/fit-score/automation → matching `*-conf` until runtimes cloned |
 | Hiring Manager experience / emails to HMs | Recruiter Hub → hrm | `hrm-jobs-api` + `hrm-profile-api`/`hrm-profile-service` (forward/feedback); `hrm-gigs-api` (gig manager emails); `hrm-accounts-api` (identity); delivery via Messaging |
 | CRM automations / recipe runtime | Platform → Automations → CRM Automations | `repos/platform/automations/crm-automations/` — start with `crm-automation-service` (recipe CRUD + Temporal activities), `crm-automations-ui` (UI), `automation-search-service` (recipe search) |

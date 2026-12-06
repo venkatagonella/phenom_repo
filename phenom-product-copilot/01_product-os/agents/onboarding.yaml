@@ -175,7 +175,7 @@ Every PM has a private vault in `02_personal-os/` next to `01_product-os/` (inbo
 
 Clones are **not** in git. `engineering/index/` is. After Copilot is cloned:
 
-1. **Bitbucket SSH** (hard prerequisite): `ssh -T git@bitbucket.org` should show `logged in as <you>`.
+1. **Bitbucket SSH** (hard prerequisite): `ssh -T git@ssh.bitbucket.org` should show `authenticated via ssh key` (Bitbucket moved SSH off `bitbucket.org`; see `engineering/SETUP.md`).
 2. Infer a `--only` filter from `me.md` products (do not clone all 76 repos on day one):
 
 | If they work on… | `./engineering/scripts/sync-repos.sh --only` |

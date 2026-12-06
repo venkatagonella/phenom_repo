@@ -115,7 +115,30 @@ body{font-family:'Poppins',sans-serif;-webkit-font-smoothing:antialiased;backgro
 .two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 
 /* ── NOTES ── */
+.row-info{display:inline-flex;align-items:center;justify-content:center;width:15px;height:15px;margin-left:6px;border:1px solid #A0A6B0;border-radius:50%;color:#6B7280;font-size:10px;font-weight:600;font-style:normal;line-height:1;cursor:help;vertical-align:1px}
+.ct-info{display:inline-flex;align-items:center;margin-left:10px;font-style:normal;font-size:11.5px;font-weight:600;color:#6B7280;white-space:nowrap}
+.row-info:hover,.row-info:focus{border-color:#353B46;color:#353B46;outline:none}
+#info-pop{position:fixed;z-index:1000;display:none;max-width:320px;background:#27282C;color:#fff;font-size:12px;font-weight:400;line-height:1.5;padding:10px 12px;border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,.18);pointer-events:none;white-space:normal}
 .tbl th.wm-gap,.tbl td.wm-gap{background:#F4F6FA;color:#A0A6B0;text-align:center;width:24px;padding-left:4px;padding-right:4px}
+/* clickable numbers → list of the tickets behind them (rows with `keys`, slide-level `tickets`) */
+.drill{background:none;border:none;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline dotted #A0A6B0;text-underline-offset:3px}
+.drill:hover,.drill:focus{color:#5B3FD9;text-decoration-color:#5B3FD9;outline:none}
+#drill-modal,#ds-modal{position:fixed;inset:0;z-index:1100;display:none;align-items:center;justify-content:center;background:rgba(17,24,39,.35)}
+#drill-modal.open,#ds-modal.open{display:flex}
+#drill-modal .dm-box,#ds-modal .dm-box{background:#fff;border-radius:16px;width:min(980px,calc(100vw - 32px));max-height:min(80vh,760px);display:flex;flex-direction:column;box-shadow:0 20px 50px rgba(0,0,0,.2)}
+#drill-modal .dm-head,#ds-modal .dm-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:18px 20px 12px;border-bottom:1px solid #e2e8f0}
+#drill-modal .dm-title,#ds-modal .dm-title{font-size:14px;font-weight:600;color:#27282C}
+#drill-modal .dm-sub,#ds-modal .dm-sub{font-size:12px;color:#7A818C;margin-top:2px}
+#drill-modal .dm-close,#ds-modal .dm-close{background:none;border:none;font-size:20px;line-height:1;color:#7A818C;cursor:pointer;padding:2px 6px}
+#drill-modal .dm-body,#ds-modal .dm-body{overflow:auto;padding:4px 8px 12px}
+#drill-modal .tbl{min-width:0;width:100%;table-layout:fixed}
+#drill-modal .tbl td,#drill-modal .tbl th{text-align:left;vertical-align:top;white-space:normal;overflow-wrap:anywhere}
+#drill-modal .tbl th:first-child{min-width:0}
+#drill-modal .tbl td:first-child,#drill-modal .tbl td:last-child{white-space:nowrap;overflow-wrap:normal}
+#drill-modal .tbl td:nth-child(n+3),#drill-modal .tbl th:nth-child(n+3){text-align:right}
+#drill-modal .tbl.tk td:nth-child(n+3),#drill-modal .tbl.tk th:nth-child(n+3){text-align:left}
+#drill-modal a{color:#5B3FD9;font-weight:600;text-decoration:none}
+#drill-modal a:hover{text-decoration:underline}
 .kpi-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-bottom:18px}
 .kpi-card{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:16px 18px}
 .kpi-label{font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:0.8px;color:#7A818C}
@@ -135,7 +158,11 @@ body{font-family:'Poppins',sans-serif;-webkit-font-smoothing:antialiased;backgro
 .tbl-expand:hover{background:#FAF5FF}
 .tbl tr.grp td{font-weight:600}
 .tbl tr.sub td{color:#64748B;font-size:12px}
-.tbl tr.sub td:first-child{padding-left:32px}
+.tbl tr.sub td:first-child{padding-left:40px}
+.tbl tr.cat-row{cursor:pointer}
+.tbl tr.cat-row:hover td{background:#FAF5FF}
+.tbl tr.cat-row.open td{font-weight:600}
+.tbl .caret{display:inline-block;width:16px;color:#6D28D9;font-size:11px}
 .chip{padding:7px 18px;border-radius:999px;border:1px solid #e2e8f0;background:#fff;color:#464F5E;font:600 12.5px Poppins,sans-serif;cursor:pointer;transition:all .15s}
 .chip:hover{border-color:#c4b5fd}
 .chip.active{background:#7c3aed;border-color:#7c3aed;color:#fff}
@@ -144,11 +171,45 @@ body{font-family:'Poppins',sans-serif;-webkit-font-smoothing:antialiased;backgro
 #tb-tools .badge{font-size:10.5px}
 #topbar-nav{display:flex;align-items:center;gap:10px}
 .ds-toggle{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border:1px solid #e2e8f0;border-radius:8px;background:#fff;font:500 11px Poppins,sans-serif;color:#464F5E;cursor:pointer}
-.ds-toggle:hover,.ds-toggle.open{border-color:#c4b5fd;color:#6D28D9}
-.ds-caret{font-size:9px;transition:transform .15s}
-.ds-toggle.open .ds-caret{transform:rotate(90deg)}
-.ds-panel{display:none;background:#F8FAFC;border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px;font-size:11.5px;color:#464F5E;line-height:1.55;margin:-8px 0 18px}
-.ds-panel.open{display:block}
+.ds-toggle:hover{border-color:#c4b5fd;color:#6D28D9}
+.ds-toggle .ds-i{display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;border:1px solid currentColor;border-radius:50%;font-size:9px;font-weight:700}
+/* Data source pop-up (frame shared with #drill-modal) */
+#ds-modal .dm-box{width:min(880px,calc(100vw - 32px));max-height:min(86vh,900px)}
+#ds-modal .dm-body{padding:6px 22px 8px}
+#ds-modal .dm-foot{border-top:1px solid #e2e8f0;padding:10px 22px;font-size:12px;color:#7A818C;display:flex;align-items:center;gap:6px}
+#ds-modal .dm-foot button{background:none;border:none;font:600 12px Poppins,sans-serif;color:#6D28D9;cursor:pointer;padding:0}
+#ds-modal .dm-foot button:hover{text-decoration:underline}
+#ds-modal .ds-plain{font-size:12.5px;line-height:1.65;color:#464F5E;padding:12px 0}
+/* markdown blocks: intro page (intro.md) and structured Data source pop-ups (build.py md_html) */
+.md{color:#464F5E;font-size:12.5px;line-height:1.6}
+.md-sec{margin:0 0 26px}
+.md-sec h2{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:0.8px;color:#7A818C;margin:0 0 10px}
+#ds-modal .md-sec{margin:16px 0 0;padding-bottom:16px;border-bottom:1px solid #F1F5F9}
+#ds-modal .md-sec:last-child{border-bottom:none}
+.md p{margin:0 0 8px}
+.md p:last-child{margin-bottom:0}
+.md strong{color:#27282C;font-weight:600}
+.md code{font:500 11px ui-monospace,SFMono-Regular,Menlo,monospace;background:#F4F6FA;color:#464F5E;padding:1px 5px;border-radius:5px;white-space:nowrap}
+.md ul{margin:0 0 8px;padding-left:18px}
+.md ul li{margin:0 0 6px}
+.md-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.md-card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:14px 16px}
+.md-card h3{font-size:13px;font-weight:600;color:#27282C;margin:0 0 6px}
+.md-callout{background:#F5F3FF;border:1px solid #DDD6FE;border-radius:10px;padding:9px 14px;color:#4C1D95;margin:10px 0 0}
+.md-callout strong{color:#4C1D95}
+.md-steps{list-style:none;counter-reset:st;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin:0 0 12px;padding:0}
+.md-steps li{counter-increment:st;position:relative;background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:12px 14px}
+.md-steps li::before{content:counter(st);display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:#7c3aed;color:#fff;font-size:10.5px;font-weight:700;margin-bottom:6px}
+.md-steps li:not(:last-child)::after{content:'›';position:absolute;right:-11px;top:50%;transform:translateY(-50%);color:#A0A6B0;font-size:16px;font-weight:600}
+.md-steps li b{display:block;font-weight:600;color:#27282C;margin-bottom:2px}
+.md-steps li span{display:block;font-size:12px;color:#64748B;line-height:1.5}
+.md-tbl{border:1px solid #e2e8f0;border-radius:12px;overflow:hidden}
+.md .tbl{min-width:0}
+.md .tbl td,.md .tbl th{white-space:normal;text-align:left;vertical-align:top}
+.md .tbl th:first-child{min-width:0}
+.md .tbl td:first-child,.md .tbl th:first-child{position:static;box-shadow:none;width:28%}
+.md .tbl td:first-child{font-weight:600}
+.intro-page{max-width:1100px}
 .note-box{background:#FFFBEB;border:1px solid #FDE68A;border-radius:12px;padding:12px 16px;font-size:12px;font-weight:500;color:#92400E;line-height:1.55;margin-bottom:20px}
 
 /* ── PROTO BANNER ── */
@@ -376,6 +437,100 @@ function supportBreakdownWeekData(td, idx) {
   return td.weeks.breakdown[idx]?.data || null;
 }
 
+// Clickable numbers: a cell whose row carries ticket keys opens a list of those tickets with links to Jira.
+// Data: slide-level `tickets` = {KEY: [summary, customer, status, created]} (local overlay only, never committed);
+// rows carry `keys` (category tables: one list per column) or `keysWeeks` / `keysMonths` (weeks-months tables).
+const JIRA_BROWSE = 'https://phenompeople.atlassian.net/browse/';
+// Accounts work the same way: slide-level `accounts` = {ID: [name, tier]} and `acctStats` = {period label: {ID: [seats,
+// active CRM users, open jobs, hiring-team recruiters, registered recruiters]}} (local overlay only).
+const drillCell = (s, v, keys, title, period) => ((s.tickets || s.accounts) && keys && keys.length)
+  ? `<button class="drill" data-keys="${escAttr(keys.join(','))}" data-title="${escAttr(title)}"${period ? ` data-period="${escAttr(period)}"` : ''}>${v}</button>` : v;
+(function () {
+  const m = document.createElement('div'); m.id = 'drill-modal';
+  m.innerHTML = '<div class="dm-box" role="dialog" aria-modal="true"><div class="dm-head"><div><div class="dm-title"></div><div class="dm-sub"></div></div><button class="dm-close" aria-label="Close">×</button></div><div class="dm-body"></div></div>';
+  document.body.appendChild(m);
+  const close = () => m.classList.remove('open');
+  m.addEventListener('click', e => { if (e.target === m || e.target.closest('.dm-close')) close(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); }, true);
+  document.addEventListener('click', e => {
+    const b = e.target.closest && e.target.closest('.drill'); if (!b) return;
+    e.stopPropagation();
+    const s = deckSlides()[currentIdx] || {}, idx = s.tickets || {};
+    if (s.accounts && !s.tickets) { showAccounts(m, s, b); return; }
+    const keys = b.dataset.keys.split(',').sort((a, c) => String((idx[c] || [])[3] || '').localeCompare(String((idx[a] || [])[3] || '')));
+    m.querySelector('.dm-title').textContent = b.dataset.title;
+    m.querySelector('.dm-sub').textContent = `${keys.length} ticket${keys.length === 1 ? '' : 's'} · newest first · opens in Jira`;
+    const esc = t => escAttr(t == null ? '' : t);
+    const cust = keys.some(k => (idx[k] || [])[1]);   // Customer column only when at least one ticket has one
+    m.querySelector('.dm-body').innerHTML = `<table class="tbl tk"><colgroup><col style="width:104px"><col>${cust ? '<col style="width:22%">' : ''}<col style="width:150px"><col style="width:104px"></colgroup><thead><tr><th>Ticket</th><th>Summary</th>${cust ? '<th>Customer</th>' : ''}<th>Status</th><th>Created</th></tr></thead><tbody>${
+      keys.map(k => { const t = idx[k] || []; return `<tr><td><a href="${JIRA_BROWSE}${encodeURIComponent(k)}" target="_blank" rel="noopener">${esc(k)}</a></td><td>${esc(t[0])}</td>${cust ? `<td>${esc(t[1])}</td>` : ''}<td>${esc(t[2])}</td><td>${esc(t[3])}</td></tr>`; }).join('')
+    }</tbody></table>`;
+    m.classList.add('open');
+  }, true);
+})();
+
+// Data source pop-up: structured (slide.md "### " sections → s.dsHtml) or the old plain text (s.notes)
+const dsModal = (function () {
+  const m = document.createElement('div'); m.id = 'ds-modal';
+  m.innerHTML = '<div class="dm-box" role="dialog" aria-modal="true"><div class="dm-head"><div><div class="dm-title"></div><div class="dm-sub"></div></div><button class="dm-close" aria-label="Close">×</button></div><div class="dm-body"></div><div class="dm-foot"></div></div>';
+  document.body.appendChild(m);
+  const close = () => m.classList.remove('open');
+  m.addEventListener('click', e => { if (e.target === m || e.target.closest('.dm-close')) close(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); }, true);
+  return { m, close };
+})();
+function openDataSource(s) {
+  const m = dsModal.m;
+  m.querySelector('.dm-title').textContent = `Data source · ${s.title}`;
+  m.querySelector('.dm-sub').textContent = s.question || '';
+  const b = m.querySelector('.dm-body');
+  if (s.dsHtml) b.innerHTML = `<div class="md">${s.dsHtml}</div>`;
+  else { b.innerHTML = '<div class="ds-plain"></div>'; b.firstChild.textContent = s.notes; }
+  const introIdx = deckSlides().findIndex(x => x.chartType === 'intro');
+  const foot = m.querySelector('.dm-foot');
+  foot.innerHTML = introIdx < 0 ? '' : 'Rules that apply to every slide: <button type="button">Read me first</button>';
+  foot.style.display = introIdx < 0 ? 'none' : '';
+  foot.querySelector('button')?.addEventListener('click', () => { dsModal.close(); goTo(introIdx); });
+  b.scrollTop = 0;
+  m.classList.add('open');
+}
+function renderIntro(body, s) {
+  const d = document.createElement('div');
+  d.className = 'md intro-page';
+  d.innerHTML = s.introHtml;
+  body.appendChild(d);
+}
+
+function showAccounts(m, s, b) {
+  const st = (s.acctStats || {})[b.dataset.period] || {}, acc = s.accounts;
+  const n = v => v == null ? '-' : Number(v).toLocaleString('en-US');
+  const ids = b.dataset.keys.split(',').sort((a, c) => ((st[c] || [])[0] || 0) - ((st[a] || [])[0] || 0));
+  m.querySelector('.dm-title').textContent = b.dataset.title;
+  m.querySelector('.dm-sub').textContent = `${ids.length} account${ids.length === 1 ? '' : 's'} · most CRM seats first`;
+  const esc = t => escAttr(t == null ? '' : t);
+  m.querySelector('.dm-body').innerHTML = `<table class="tbl"><colgroup><col><col style="width:130px"><col style="width:90px"><col style="width:110px"><col style="width:90px"><col style="width:120px"><col style="width:110px"></colgroup><thead><tr><th>Customer</th><th>Tier</th><th>CRM seats</th><th>Active CRM users</th><th>Open jobs</th><th>Hiring-team recruiters</th><th>Registered recruiters</th></tr></thead><tbody>${
+    ids.map(id => { const a = acc[id] || [id, ''], x = st[id] || []; return `<tr><td>${esc(a[0])}</td><td>${esc(a[1])}</td><td>${n(x[0])}</td><td>${n(x[1])}</td><td>${n(x[2])}</td><td>${n(x[3])}</td><td>${n(x[4])}</td></tr>`; }).join('')
+  }</tbody></table>`;
+  m.classList.add('open');
+}
+
+// (i) icon behind a table row label; text comes from the row's `info` field
+const escAttr = t => String(t).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+const infoIcon = t => t ? `<span class="row-info" tabindex="0" aria-label="${escAttr(t)}" data-info="${escAttr(t)}">i</span>` : '';
+(function () {
+  const pop = document.createElement('div'); pop.id = 'info-pop'; document.body.appendChild(pop);
+  const show = el => {
+    pop.textContent = el.dataset.info; pop.style.display = 'block';
+    const r = el.getBoundingClientRect(), w = pop.offsetWidth, h = pop.offsetHeight;
+    pop.style.left = Math.max(8, Math.min(r.left - 8, innerWidth - w - 8)) + 'px';
+    pop.style.top = (r.bottom + 8 + h > innerHeight ? r.top - h - 8 : r.bottom + 8) + 'px';
+  };
+  const hide = () => { pop.style.display = 'none'; };
+  ['mouseover','focusin'].forEach(e => document.addEventListener(e, ev => { const el = ev.target.closest && ev.target.closest('.row-info'); if (el) show(el); }));
+  ['mouseout','focusout'].forEach(e => document.addEventListener(e, ev => { if (ev.target.closest && ev.target.closest('.row-info')) hide(); }));
+  document.addEventListener('scroll', hide, true);
+})();
+
 function fmtTableVal(v, fmt) {
   if (v == null || v === '') return '-';
   if (fmt === '%') return (typeof v === 'number' && v % 1 !== 0 ? v.toFixed(1) : v) + '%';
@@ -499,20 +654,18 @@ function render() {
   const q = document.createElement('div');
   q.className = 'slide-question';
   q.textContent = s.question;
+  // Customer type explanation (set by build.py on every slide that shows Phenom Hire / Phenom x ATS)
+  if (s.customerTypeInfo) q.insertAdjacentHTML('beforeend', `<span class="ct-info">Phenom Hire vs Phenom x ATS${infoIcon(s.customerTypeInfo)}</span>`);
   body.appendChild(q);
 
   // Status flags + "Data source" toggle sit in the top bar, right side, next to Prev / Next
   const meta = document.getElementById('tb-tools');
   meta.innerHTML = '';
-  let ds = null;
-  if (s.notes) {
-    ds = document.createElement('div');
-    ds.className = 'ds-panel';
-    ds.textContent = s.notes;
+  if (s.notes || s.dsHtml) {
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'ds-toggle';
-    btn.innerHTML = '<span class="ds-caret">▸</span> Data source';
+    btn.innerHTML = '<span class="ds-i">i</span> Data source';
     meta.appendChild(btn);
   }
   if (s.isOld) meta.innerHTML += `<span class="badge badge-old">Legacy — for reference</span>`;
@@ -521,8 +674,9 @@ function render() {
   if (s.sectionTag) meta.innerHTML += `<span class="badge badge-phase2">${s.sectionTag}</span>`;
   if (s.owner) meta.innerHTML += `<span class="badge badge-owner">Owner: ${s.owner}</span>`;
   if (s.gap) meta.innerHTML += `<span class="badge badge-gap">Data Gap</span>`;
-  if (ds) meta.querySelector('.ds-toggle').onclick = function () { const open = ds.classList.toggle('open'); this.classList.toggle('open', open); };
-  if (ds) body.appendChild(ds);
+  meta.querySelector('.ds-toggle')?.addEventListener('click', () => openDataSource(s));
+
+  if (s.chartType === 'intro') { renderIntro(body, s); return; }
 
   // Pod chips for weeks-months slides with per-pod data (e.g. Product Feedback: Core / Profile)
   if (s.pods) {
@@ -582,6 +736,9 @@ function render() {
     tableIdx++;
   }
   if (s.wmTables) s.wmTables.forEach(t => renderWeeksMonthsTable(body, s, t));
+  // Category tables on weeks-months slides (e.g. Product Feedback themes per pod); each table brings its own columns
+  if (s.chartType === 'weeks-months' && s.categoryTables)
+    s.categoryTables.forEach((t, i) => renderCategoryTable(body, s, {}, s.pods ? Object.keys(s.pods)[s.activePod || 0] : '', t, i));
   if (s.rankTables) s.rankTables.forEach(t => renderRankTable(body, t));
   if (s.tertiaryTable && s.tertiaryTable.tableRows) {
     renderTable(body, {
@@ -773,7 +930,7 @@ function renderDefectsCard(parent, s) {
       `<div class="legend-item"><div class="ll" style="background:${colors[i % colors.length]}"></div><span>${ln.label}</span></div>`).join('');
     renderSupportBreakdownTable(parent, td, podLabel, isSR ? 'sr' : 'defects');
     (td.categoryTables || []).forEach((tbl, i) => renderCategoryTable(parent, s, td, podLabel, tbl, i));
-    renderSupportCategoryTable(parent, s, td, isSR ? 'sr' : 'defects', podLabel);
+    if (td.featureSample) renderSupportCategoryTable(parent, s, td, isSR ? 'sr' : 'defects', podLabel);   // sample until labels exist
     return;
   }
 
@@ -871,27 +1028,44 @@ function renderSupportCategoryTable(parent, s, td, kind, pod) {
 }
 
 // Category table from data.json (td.categoryTables[i] = {title, total, rows:[{label, data, children?}]}).
-// Rows with children get a "Show sub-categories" toggle that adds level 2 under each level 1 row.
+// Rows are sorted by their total, largest first ("Not classified" / "Not labelled yet" / "Other / blank" stay last).
+// Click a category row to open its sub-categories; this toggles rows in place, so the page does not re-render or jump.
+const CAT_LAST = /^(Not classified|Not labelled yet|Other \/ blank|No category)$/;
 function renderCategoryTable(parent, s, td, pod, tbl, idx) {
-  const cols = supportPeriodLabels(td);
-  const key = 'catTable' + idx + pod + 'Expanded';
-  const expanded = !!s[key];
-  const hasKids = tbl.rows.some(r => (r.children || []).length);
-  const cell = v => `<td>${v == null ? '-' : v}</td>`;
+  const cols = tbl.cols || supportPeriodLabels(td);   // tbl.cols: a shorter window, e.g. the labelled months only
+  const showSum = cols.length <= 6;                   // short windows get a total column so the order is visible
+  const key = 'catTable' + idx + pod + 'Open';
+  const open = s[key] || (s[key] = {});
+  const sum = d => d.reduce((a, v) => a + (typeof v === 'number' ? v : 0), 0);
+  const order = (a, b) => (CAT_LAST.test(a.label) - CAT_LAST.test(b.label)) || (sum(b.data) - sum(a.data));
+  const rows = tbl.rows.slice().sort(order);
+  // r.keys[i] = ticket keys behind column i (optional) → the number opens the ticket list
+  const cells = (d, r = {}, label = '') => d.map((v, i) => `<td>${v == null ? '-' : drillCell(s, v, (r.keys || [])[i], `${label} · ${cols[i]} · ${pod}`)}</td>`).join('')
+    + (showSum ? `<td><strong>${drillCell(s, sum(d), r.keys ? [].concat(...r.keys) : null, `${label} · ${cols[0].split('–')[0]}–${cols[cols.length - 1].split('–').pop()} · ${pod}`)}</strong></td>` : '');
   const tc = document.createElement('div');
   tc.className = 'tcard support-category-table';
   tc.innerHTML = `<div class="tcard-head"><span class="tcard-title">${tbl.title} — ${pod}</span></div>`;
-  let html = `<div class="tbl-wrap"><table class="tbl"><thead><tr><th></th>${cols.map(c => `<th>${c}</th>`).join('')}</tr></thead><tbody>`;
-  html += `<tr class="hl"><td>Total</td>${tbl.total.map(cell).join('')}</tr>`;
-  tbl.rows.forEach(c => {
-    const kids = expanded ? (c.children || []) : [];
-    html += `<tr${kids.length ? ' class="grp"' : ''}><td>${c.label}</td>${c.data.map(cell).join('')}</tr>`;
-    kids.forEach(k => { html += `<tr class="sub"><td>${k.label}</td>${k.data.map(cell).join('')}</tr>`; });
+  let html = `<div class="tbl-wrap"><table class="tbl"><thead><tr><th></th>${cols.map(c => `<th>${c}</th>`).join('')}${showSum ? '<th>Total</th>' : ''}</tr></thead><tbody>`;
+  html += `<tr class="hl"><td>Total</td>${cells(tbl.total, { keys: tbl.totalKeys }, tbl.title)}</tr>`;
+  rows.forEach((c, i) => {
+    const kids = (c.children || []).slice().sort(order);
+    const isOpen = !!open[c.label];
+    html += kids.length
+      ? `<tr class="cat-row${isOpen ? ' open' : ''}" data-i="${i}"><td><span class="caret">${isOpen ? '▾' : '▸'}</span>${c.label}</td>${cells(c.data, c, c.label)}</tr>`
+      : `<tr><td><span class="caret"></span>${c.label}</td>${cells(c.data, c, c.label)}</tr>`;
+    kids.forEach(k => { html += `<tr class="sub" data-p="${i}"${isOpen ? '' : ' hidden'}><td>${k.label}</td>${cells(k.data, k, `${c.label} › ${k.label}`)}</tr>`; });
   });
   html += `</tbody></table></div>`;
-  if (hasKids) html += `<button type="button" class="tbl-expand">${expanded ? 'Hide sub-categories' : 'Show sub-categories'}</button>`;
   tc.innerHTML += html;
-  if (hasKids) tc.querySelector('.tbl-expand').onclick = () => { s[key] = !expanded; goTo(currentIdx); };
+  tc.querySelectorAll('tr.cat-row').forEach(tr => {
+    tr.onclick = () => {
+      const i = tr.dataset.i, label = rows[i].label, now = !open[label];
+      open[label] = now;
+      tr.classList.toggle('open', now);
+      tr.querySelector('.caret').textContent = now ? '▾' : '▸';
+      tc.querySelectorAll(`tr.sub[data-p="${i}"]`).forEach(r => { r.hidden = !now; });
+    };
+  });
   parent.appendChild(tc);
 }
 
@@ -905,8 +1079,15 @@ function renderSupportBreakdownTable(parent, td, podLabel, kind) {
     tc.className = 'tcard support-breakdown-table';
     tc.innerHTML = `<div class="tcard-head"><span class="tcard-title">${td.rowsTitle || (isSR ? 'Service request breakdown' : 'Defect breakdown')} — ${podLabel}</span></div>`;
     let html = `<div class="tbl-wrap"><table class="tbl"><thead><tr><th></th>${cols.map((c, i) => `<th${weekCount && i === weekCount ? ' class="month-start"' : ''}>${c}</th>`).join('')}</tr></thead><tbody>`;
+    const s = deckSlides()[currentIdx] || {};
     td.rows.forEach(r => {
-      html += `<tr${r.hl ? ' class="hl"' : ''}><td>${r.label}</td>${supportTableCells(supportMergeSeries(td, null, r.data, true), weekCount, r.fmt || null)}</tr>`;
+      const vals = supportMergeSeries(td, null, r.data, true);
+      // r.keys[m] = Jira keys behind month m → clickable numbers (local overlay only)
+      const cells = (r.keys && s.tickets)
+        ? vals.map((v, i) => `<td${weekCount && i === weekCount ? ' class="month-start"' : ''}>${v == null || v === '' ? '-'
+            : drillCell(s, v, r.keys[i - weekCount], `${r.label} · ${cols[i]} · ${podLabel}`)}</td>`).join('')
+        : supportTableCells(vals, weekCount, r.fmt || null);
+      html += `<tr${r.hl ? ' class="hl"' : ''}><td>${r.label}</td>${cells}</tr>`;
     });
     html += `</tbody></table></div>`;
     tc.innerHTML += html;
@@ -978,9 +1159,13 @@ function renderWeeksMonthsCard(parent, s) {
   const join = d => hasW ? [...d.weeks, null, ...d.months] : [...d.months];
   const lbl = {display:true,align:'top',offset:5,color:C.heading,font:{size:9.5,weight:'600',family:'Poppins'},formatter:v=>v==null?'':v};
   const lblPy = {display:true,align:'bottom',offset:5,color:C.muted,font:{size:9,weight:'500',family:'Poppins'},formatter:v=>v==null?'':v};
+  // lineLabels: two different measures instead of this year vs last year (e.g. created vs still open) → second line solid purple
+  const names = s.lineLabels || ['This year', 'Last year'];
+  const pyColor = s.lineLabels ? C.accent : C.previousYear;
+  if (s.lineLabels) lblPy.color = C.accent;
   const datasets = [
-    {label:'This year',data:join(s.cy),borderColor:C.currentYear,borderWidth:2.5,pointRadius:3.5,pointBackgroundColor:C.currentYear,fill:false,tension:0.25,spanGaps:false,datalabels:lbl},
-    {label:'Last year',data:join(s.py),borderColor:C.previousYear,borderDash:[5,4],borderWidth:1.5,pointRadius:2.5,pointBackgroundColor:C.previousYear,fill:false,tension:0.25,spanGaps:false,datalabels:lblPy},
+    {label:names[0],data:join(s.cy),borderColor:C.currentYear,borderWidth:2.5,pointRadius:3.5,pointBackgroundColor:C.currentYear,fill:false,tension:0.25,spanGaps:false,datalabels:lbl},
+    {label:names[1],data:join(s.py),borderColor:pyColor,borderDash:s.lineLabels?[]:[5,4],borderWidth:s.lineLabels?2.5:1.5,pointRadius:s.lineLabels?3.5:2.5,pointBackgroundColor:pyColor,fill:false,tension:0.25,spanGaps:false,datalabels:lblPy},
   ];
   if (s.goalValue != null) datasets.unshift({label:'Goal',data:labels.map(l=>l==='—'?null:s.goalValue),borderColor:C.goal,borderDash:[6,4],borderWidth:1.5,pointRadius:0,fill:false,spanGaps:false,datalabels:{display:false}});
   if (unit || pre) { lbl.formatter = v => v==null ? '' : pre + v + unit; lblPy.formatter = v => v==null ? '' : pre + v + unit; }
@@ -1002,8 +1187,10 @@ function renderWeeksMonthsCard(parent, s) {
   makeChart(document.getElementById('main-chart'), {type:'line',data:{labels,datasets},options:wmOpts});
   document.getElementById('chart-legend').innerHTML =
     (s.goalValue != null ? `<div class="legend-item"><div class="ll" style="background:transparent;border-top:2px dashed ${C.goal};height:0;margin-top:1px"></div><span>Goal</span></div>` : '') +
-    `<div class="legend-item"><div class="ll" style="background:${C.currentYear}"></div><span>${'This year'}</span></div>` +
-    `<div class="legend-item"><div class="ll" style="background:transparent;border-top:2px dashed ${C.previousYear};height:0;margin-top:1px"></div><span>${'Last year'}</span></div>`;
+    `<div class="legend-item"><div class="ll" style="background:${C.currentYear}"></div><span>${names[0]}</span></div>` +
+    (s.lineLabels
+      ? `<div class="legend-item"><div class="ll" style="background:${pyColor}"></div><span>${names[1]}</span></div>`
+      : `<div class="legend-item"><div class="ll" style="background:transparent;border-top:2px dashed ${C.previousYear};height:0;margin-top:1px"></div><span>${names[1]}</span></div>`);
 }
 
 // Simple ranked table (e.g. top / bottom customers by growth): columns + rows of cells; numeric cells right-aligned, negatives red
@@ -1035,7 +1222,9 @@ function renderWeeksMonthsTable(parent, s, t) {
   tc.innerHTML = `<div class="tcard-head"><span class="tcard-title">${t.title}</span><span class="tcard-note">${t.note||''}</span></div>`;
   let html = `<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Measure</th>${hasW ? s.weekLabels.map(w=>`<th>${w}</th>`).join('') + '<th class="wm-gap">—</th>' : ''}${s.monthLabels.map(m=>`<th>${m}</th>`).join('')}</tr></thead><tbody>`;
   t.rows.forEach(r => {
-    html += `<tr class="${r.highlight?'hl':''}"><td>${r.label}</td>${hasW ? (r.weeks || []).map(v=>`<td>${fmt(v,r.fmt)}</td>`).join('') + '<td class="wm-gap">·</td>' : ''}${r.months.map(v=>`<td>${fmt(v,r.fmt)}</td>`).join('')}</tr>`;
+    const pod = s.pods ? Object.keys(s.pods)[s.activePod || 0] : '';
+    const ttl = p => [r.label, p, pod].filter(Boolean).join(' · ');
+    html += `<tr class="${r.highlight?'hl':''}"><td>${r.label}${infoIcon(r.info)}</td>${hasW ? (r.weeks || []).map((v,i)=>`<td>${drillCell(s, fmt(v,r.fmt), (r.keysWeeks||[])[i], ttl(s.weekLabels[i]), s.weekLabels[i])}</td>`).join('') + '<td class="wm-gap">·</td>' : ''}${r.months.map((v,i)=>`<td>${drillCell(s, fmt(v,r.fmt), (r.keysMonths||[])[i], ttl(s.monthLabels[i]), s.monthLabels[i])}</td>`).join('')}</tr>`;
   });
   tc.innerHTML += html + `</tbody></table></div>`;
   parent.appendChild(tc);

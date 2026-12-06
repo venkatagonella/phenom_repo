@@ -38,7 +38,7 @@ See `index/repo-catalog.md` for full stack/status/"also used by" detail.
 | `video-assessment-gdpr` | Candidate-facing video assessment info API **plus** privacy/compliance (scheduled auto-purge, compliance events, migration, S3/Mongo utilities) — naming undersells its scope, see manifest | `app/.../controllers/VideoAssessmentController.java` (`assessmentInfoByCandidateId`), `GdprTestController.java` |
 | `odva-transcription-app` | Transcribes video/audio assessment recordings — AWS Transcribe (established) + AssemblyAI (in progress on current branch); publishes via Kafka/SQS, stores in MongoDB/S3 | `src/main/java/com/phenom/transcription/services/TranscribeJob.java`, `AssemblyAiOrchestrationService.java` |
 
-**Note:** all six have an empty `master`/`main` (real code lives on feature/release branches). Each is checked out locally to its most-recently-updated branch — see `index/repo-catalog.md` for exact branch names and dates, and re-check `git branch -r` periodically since `sync-repos.sh` won't auto-advance to a newer branch on its own.
+**Note:** all six have an empty `master`. `video-hub`, `video-assessment-ats`, `video-assessment-gdpr` and `odva-transcription-app` are read on **`prod`** (`main` → `preview` → `prod` model); the two `assessment-*` repos on their newest release branch. Pins live in `scripts/repos.yaml` and `sync-repos.sh` checks them out.
 
 **Suggested feasibility flow for video assessment questions:** `video-hub` (entry/auth) → `video-assessment-ats` (event processing / ATS sync) → `assessment-streaming-service` or `assessment-management-service` (assessment data) → `odva-transcription-app` (if transcript/content is involved) → `video-assessment-gdpr` (if retention/consent is involved).
 

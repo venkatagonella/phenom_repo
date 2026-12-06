@@ -7,9 +7,18 @@
 #   name    (required) — Bitbucket repo slug
 #   url     (required) — clone URL (SSH)
 #   path    (required) — target folder under repos/
-#   branch  (optional) — checkout this branch instead of the remote default.
-#                        Required whenever the default branch is a stub or
-#                        stale; see SETUP.md for the full list and why.
+#   branch  (set on every entry) — the branch we read: the one that holds
+#                        released code. Remote default branches are often
+#                        stale (old `master`), so never rely on them.
+#                        `latest:release` = newest monthly release branch
+#                        (releaseNov26 style), resolved on each sync.
+#
+# How the branch was chosen (audit 2026-12-03, see SETUP.md):
+#   1. `prod` when it gets merges (new main → preview → prod model)
+#   2. else `release-patch` when active and not just a subset of `release`
+#   3. else `release`, then `main`, when active
+#   4. else the newest mainline; dead repos stay on `master`
+#   `*-conf` repos hold per-environment config branches; we read `DEV`.
 #
 # After adding a repo here, run `./sync-repos.sh` to clone/pull it, then:
 #   1. Add a row to ../index/repo-catalog.md
@@ -24,234 +33,284 @@
 
 repos:
   - name: campaign-execution-service
-    url: git@bitbucket.org:phenompeople/campaign-execution-service.git
+    url: git@ssh.bitbucket.org:phenompeople/campaign-execution-service.git
     path: product-experiences/candidate-engagement/campaign-execution-service
+    branch: prod
 
   - name: video-hub
-    url: git@bitbucket.org:phenompeople/video-hub.git
+    url: git@ssh.bitbucket.org:phenompeople/video-hub.git
     path: product-experiences/screening/video-hub
+    branch: prod
 
   - name: assessment-management-service
-    url: git@bitbucket.org:phenompeople/assessment-management-service.git
+    url: git@ssh.bitbucket.org:phenompeople/assessment-management-service.git
     path: product-experiences/screening/assessment-management-service
+    branch: release_2.2
 
   - name: video-assessment-ats
-    url: git@bitbucket.org:phenompeople/video-assessment-ats.git
+    url: git@ssh.bitbucket.org:phenompeople/video-assessment-ats.git
     path: product-experiences/screening/video-assessment-ats
+    branch: prod
 
   - name: assessment-streaming-service
-    url: git@bitbucket.org:phenompeople/assessment-streaming-service.git
+    url: git@ssh.bitbucket.org:phenompeople/assessment-streaming-service.git
     path: product-experiences/screening/assessment-streaming-service
+    branch: release_1.0
 
   - name: odva-transcription-app
-    url: git@bitbucket.org:phenompeople/odva-transcription-app.git
+    url: git@ssh.bitbucket.org:phenompeople/odva-transcription-app.git
     path: product-experiences/screening/odva-transcription-app
+    branch: prod
 
   - name: video-assessment-gdpr
-    url: git@bitbucket.org:phenompeople/video-assessment-gdpr.git
+    url: git@ssh.bitbucket.org:phenompeople/video-assessment-gdpr.git
     path: product-experiences/screening/video-assessment-gdpr
+    branch: prod
 
   # Recruiter Hub — RX platform (sub-folders by domain)
   - name: cp_ui_app_2.0
-    url: git@bitbucket.org:phenompeople/cp_ui_app_2.0.git
+    url: git@ssh.bitbucket.org:phenompeople/cp_ui_app_2.0.git
     path: recruiter-hub/shell/cp_ui_app_2.0
+    branch: release-patch
 
   - name: crm-config-service
-    url: git@bitbucket.org:phenompeople/crm-config-service.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-config-service.git
     path: recruiter-hub/config/crm-config-service
+    branch: main
 
   - name: crm-recruiter-dashboard
-    url: git@bitbucket.org:phenompeople/crm-recruiter-dashboard.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-recruiter-dashboard.git
     path: recruiter-hub/dashboard/crm-recruiter-dashboard
+    branch: release
 
   - name: crm-candidate-lists
-    url: git@bitbucket.org:phenompeople/crm-candidate-lists.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-candidate-lists.git
     path: recruiter-hub/candidates/crm-candidate-lists
+    branch: main
 
   # Recruiter Hub — Tier A (core candidate + job domain)
   - name: crm-candidates-ui
-    url: git@bitbucket.org:phenompeople/crm-candidates-ui.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-candidates-ui.git
     path: recruiter-hub/candidates/crm-candidates-ui
+    branch: release-patch
 
   - name: candidates-api
-    url: git@bitbucket.org:phenompeople/candidates-api.git
+    url: git@ssh.bitbucket.org:phenompeople/candidates-api.git
     path: recruiter-hub/candidates/candidates-api
+    branch: release-patch
 
   - name: candidates-microservice
-    url: git@bitbucket.org:phenompeople/candidates-microservice.git
+    url: git@ssh.bitbucket.org:phenompeople/candidates-microservice.git
     path: recruiter-hub/candidates/candidates-microservice
+    branch: main
 
   - name: hrm-profile-api
-    url: git@bitbucket.org:phenompeople/hrm-profile-api.git
+    url: git@ssh.bitbucket.org:phenompeople/hrm-profile-api.git
     path: recruiter-hub/hrm/hrm-profile-api
+    branch: prod
 
   # Recruiter Hub — HRM (hiring-manager experience; emails to HMs live here)
   - name: hrm-jobs-api
-    url: git@bitbucket.org:phenompeople/hrm-jobs-api.git
+    url: git@ssh.bitbucket.org:phenompeople/hrm-jobs-api.git
     path: recruiter-hub/hrm/hrm-jobs-api
+    branch: prod
 
   - name: hrm-jobs-service
-    url: git@bitbucket.org:phenompeople/hrm-jobs-service.git
+    url: git@ssh.bitbucket.org:phenompeople/hrm-jobs-service.git
     path: recruiter-hub/hrm/hrm-jobs-service
+    branch: prod
 
   - name: hrm-profile-service
-    url: git@bitbucket.org:phenompeople/hrm-profile-service.git
+    url: git@ssh.bitbucket.org:phenompeople/hrm-profile-service.git
     path: recruiter-hub/hrm/hrm-profile-service
+    branch: prod
 
   - name: hrm-accounts-api
-    url: git@bitbucket.org:phenompeople/hrm-accounts-api.git
+    url: git@ssh.bitbucket.org:phenompeople/hrm-accounts-api.git
     path: recruiter-hub/hrm/hrm-accounts-api
+    branch: prod
 
   - name: hrm-gigs-api
-    url: git@bitbucket.org:phenompeople/hrm-gigs-api.git
+    url: git@ssh.bitbucket.org:phenompeople/hrm-gigs-api.git
     path: recruiter-hub/hrm/hrm-gigs-api
+    branch: prod
 
   - name: crm-jobs-ui
-    url: git@bitbucket.org:phenompeople/crm-jobs-ui.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-jobs-ui.git
     path: recruiter-hub/jobs/crm-jobs-ui
+    branch: release-patch
 
   - name: crm-jobs-service
-    url: git@bitbucket.org:phenompeople/crm-jobs-service.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-jobs-service.git
     path: recruiter-hub/jobs/crm-jobs-service
-    branch: pre-develop
+    branch: requisitions
+
+  # Legacy-but-live Play jobs edge behind hub path /jobs-api/ (job edit, recruiter assignment, postings, req templates)
+  - name: jobs-api
+    url: git@ssh.bitbucket.org:phenompeople/jobs-api.git
+    path: recruiter-hub/jobs/jobs-api
+    branch: release-patch
 
   # Campaigns (Candidate Engagement) batch
   - name: candidates-email-campaign
-    url: git@bitbucket.org:phenompeople/candidates-email-campaign.git
+    url: git@ssh.bitbucket.org:phenompeople/candidates-email-campaign.git
     path: product-experiences/candidate-engagement/candidates-email-campaign
+    branch: main
 
   - name: storm-campaign
-    url: git@bitbucket.org:phenompeople/storm-campaign.git
+    url: git@ssh.bitbucket.org:phenompeople/storm-campaign.git
     path: product-experiences/candidate-engagement/storm-campaign
+    branch: master
 
   - name: storm-campaign-conf
-    url: git@bitbucket.org:phenompeople/storm-campaign-conf.git
+    url: git@ssh.bitbucket.org:phenompeople/storm-campaign-conf.git
     path: product-experiences/candidate-engagement/storm-campaign-conf
     branch: DEV
 
   - name: storm-sms-campaign-conf
-    url: git@bitbucket.org:phenompeople/storm-sms-campaign-conf.git
+    url: git@ssh.bitbucket.org:phenompeople/storm-sms-campaign-conf.git
     path: product-experiences/candidate-engagement/storm-sms-campaign-conf
+    branch: master
 
   - name: storm-hob-campaign
-    url: git@bitbucket.org:phenompeople/storm-hob-campaign.git
+    url: git@ssh.bitbucket.org:phenompeople/storm-hob-campaign.git
     path: product-experiences/candidate-engagement/storm-hob-campaign
+    branch: master
 
   - name: storm-hob-campaign-conf
-    url: git@bitbucket.org:phenompeople/storm-hob-campaign-conf.git
+    url: git@ssh.bitbucket.org:phenompeople/storm-hob-campaign-conf.git
     path: product-experiences/candidate-engagement/storm-hob-campaign-conf
+    branch: master
 
   - name: crm-campaigns-v2
-    url: git@bitbucket.org:phenompeople/crm-campaigns-v2.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-campaigns-v2.git
     path: product-experiences/candidate-engagement/crm-campaigns-v2
+    branch: main
 
   - name: crm-storm-transactions
-    url: git@bitbucket.org:phenompeople/crm-storm-transactions.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-storm-transactions.git
     path: product-experiences/candidate-engagement/crm-storm-transactions
+    branch: master
 
   - name: crm-storm-transactions-conf
-    url: git@bitbucket.org:phenompeople/crm-storm-transactions-conf.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-storm-transactions-conf.git
     path: product-experiences/candidate-engagement/crm-storm-transactions-conf
     branch: DEV
 
   # CRM Storm libraries — candidate processing (Karthik / ServiceList + Storm Libraries)
   - name: storm-candidates
-    url: git@bitbucket.org:phenompeople/storm-candidates.git
+    url: git@ssh.bitbucket.org:phenompeople/storm-candidates.git
     path: recruiter-hub/storm/storm-candidates
+    branch: release
 
   - name: storm-candidates-conf
-    url: git@bitbucket.org:phenompeople/storm-candidates-conf.git
+    url: git@ssh.bitbucket.org:phenompeople/storm-candidates-conf.git
     path: recruiter-hub/storm/storm-candidates-conf
     branch: DEV
 
   - name: storm-candsignals-conf
-    url: git@bitbucket.org:phenompeople/storm-candsignals-conf.git
+    url: git@ssh.bitbucket.org:phenompeople/storm-candsignals-conf.git
     path: recruiter-hub/storm/storm-candsignals-conf
     branch: DEV
 
   - name: storm-candauto-conf
-    url: git@bitbucket.org:phenompeople/storm-candauto-conf.git
+    url: git@ssh.bitbucket.org:phenompeople/storm-candauto-conf.git
     path: recruiter-hub/storm/storm-candauto-conf
     branch: DEV
 
   - name: storm-candidatescore-conf
-    url: git@bitbucket.org:phenompeople/storm-candidatescore-conf.git
+    url: git@ssh.bitbucket.org:phenompeople/storm-candidatescore-conf.git
     path: recruiter-hub/storm/storm-candidatescore-conf
     branch: DEV
 
   - name: storm-integrations
-    url: git@bitbucket.org:phenompeople/storm-integrations.git
+    url: git@ssh.bitbucket.org:phenompeople/storm-integrations.git
     path: recruiter-hub/storm/storm-integrations
+    branch: master
 
   # CRM Storm — IX → CRM job ingest (Karthik: processes jobs coming from IX)
   - name: crm-storm-job-pull
-    url: git@bitbucket.org:phenompeople/crm-storm-job-pull.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-storm-job-pull.git
     path: recruiter-hub/jobs/crm-storm-job-pull
-    branch: release_25_02
+    branch: release-patch
 
   - name: crm-storm-job-pull-conf
-    url: git@bitbucket.org:phenompeople/crm-storm-job-pull-conf.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-storm-job-pull-conf.git
     path: recruiter-hub/jobs/crm-storm-job-pull-conf
     branch: DEV
 
   # Messaging (Platform) batch
   - name: candidates_email_microservice
-    url: git@bitbucket.org:phenompeople/candidates_email_microservice.git
+    url: git@ssh.bitbucket.org:phenompeople/candidates_email_microservice.git
     path: platform/messaging/candidates_email_microservice
+    branch: main
 
   - name: candidates-sms-services
-    url: git@bitbucket.org:phenompeople/candidates-sms-services.git
+    url: git@ssh.bitbucket.org:phenompeople/candidates-sms-services.git
     path: platform/messaging/candidates-sms-services
+    branch: main
 
   - name: crm-messaging-platform
-    url: git@bitbucket.org:phenompeople/crm-messaging-platform.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-messaging-platform.git
     path: platform/messaging/crm-messaging-platform
+    branch: main
 
   - name: candidates-notifications
-    url: git@bitbucket.org:phenompeople/candidates-notifications.git
+    url: git@ssh.bitbucket.org:phenompeople/candidates-notifications.git
     path: platform/messaging/candidates-notifications
+    branch: main
 
   # Automation Engine — Workflow (Platform) batch
   - name: automation-ui-2
-    url: git@bitbucket.org:phenompeople/automation-ui-2.git
+    url: git@ssh.bitbucket.org:phenompeople/automation-ui-2.git
     path: platform/automations/workflow/automation-ui-2
+    branch: prod
 
   - name: automation-service-2
-    url: git@bitbucket.org:phenompeople/automation-service-2.git
+    url: git@ssh.bitbucket.org:phenompeople/automation-service-2.git
     path: platform/automations/workflow/automation-service-2
+    branch: prod
 
   - name: automation-engine-mfes
-    url: git@bitbucket.org:phenompeople/automation-engine-mfes.git
+    url: git@ssh.bitbucket.org:phenompeople/automation-engine-mfes.git
     path: platform/automations/workflow/automation-engine-mfes
+    branch: develop
 
   - name: action-centre
-    url: git@bitbucket.org:phenompeople/action-centre.git
+    url: git@ssh.bitbucket.org:phenompeople/action-centre.git
     path: platform/automations/workflow/action-centre
+    branch: action-center-final
 
   - name: ae_statesmith
-    url: git@bitbucket.org:phenompeople/ae_statesmith.git
+    url: git@ssh.bitbucket.org:phenompeople/ae_statesmith.git
     path: platform/automations/workflow/ae_statesmith
+    branch: main
 
   # CRM Automations (Platform) batch
   - name: crm-automation
-    url: git@bitbucket.org:phenompeople/crm-automation.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-automation.git
     path: platform/automations/crm-automations/crm-automation
+    branch: master
 
   - name: crm-workflows
-    url: git@bitbucket.org:phenompeople/crm-workflows.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-workflows.git
     path: platform/automations/crm-automations/crm-workflows
+    branch: release-patch
 
   - name: crm-automations-ui
-    url: git@bitbucket.org:phenompeople/crm-automations-ui.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-automations-ui.git
     path: platform/automations/crm-automations/crm-automations-ui
+    branch: release-patch
 
   - name: crm-automation-service
-    url: git@bitbucket.org:phenompeople/crm-automation-service.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-automation-service.git
     path: platform/automations/crm-automations/crm-automation-service
+    branch: release-patch
 
   - name: automation-search-service
-    url: git@bitbucket.org:phenompeople/automation-search-service.git
+    url: git@ssh.bitbucket.org:phenompeople/automation-search-service.git
     path: platform/automations/crm-automations/automation-search-service
+    branch: release-patch
 
   # crm-automation-commons = the "CM SDK" (Maven com.phenompeople.crm:crm-automation-commons).
   # Every CRM service raises automation triggers through its CRMAutomationUtils, so the Kafka
@@ -259,119 +318,139 @@ repos:
   # branch per published version; consumers pin different versions (3.0 → 7.1.0), so read
   # origin/release_<version> matching the consumer's pom.xml / build.sbt.
   - name: crm-automation-commons
-    url: git@bitbucket.org:phenompeople/crm-automation-commons.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-automation-commons.git
     path: platform/automations/crm-automations/crm-automation-commons
     branch: release_7.1.5
 
   # Interview Management — Scheduling (SCHEDULING project)
   - name: scheduling-main-app
-    url: git@bitbucket.org:phenompeople/scheduling-main-app.git
+    url: git@ssh.bitbucket.org:phenompeople/scheduling-main-app.git
     path: product-experiences/interview-management/scheduling-main-app
+    branch: latest:release
 
   - name: phenom-internal-calendar
-    url: git@bitbucket.org:phenompeople/phenom-internal-calendar.git
+    url: git@ssh.bitbucket.org:phenompeople/phenom-internal-calendar.git
     path: product-experiences/interview-management/phenom-internal-calendar
+    branch: latest:release
 
   - name: scheduling-messaging-service
-    url: git@bitbucket.org:phenompeople/scheduling-messaging-service.git
+    url: git@ssh.bitbucket.org:phenompeople/scheduling-messaging-service.git
     path: product-experiences/interview-management/scheduling-messaging-service
+    branch: latest:release
 
   - name: scheduling-meeting-links
-    url: git@bitbucket.org:phenompeople/scheduling-meeting-links.git
+    url: git@ssh.bitbucket.org:phenompeople/scheduling-meeting-links.git
     path: product-experiences/interview-management/scheduling-meeting-links
+    branch: master
 
   - name: scheduling-orchestration
-    url: git@bitbucket.org:phenompeople/scheduling-orchestration.git
+    url: git@ssh.bitbucket.org:phenompeople/scheduling-orchestration.git
     path: product-experiences/interview-management/scheduling-orchestration
+    branch: latest:release
 
   - name: scheduling-rule-parser
-    url: git@bitbucket.org:phenompeople/scheduling-rule-parser.git
+    url: git@ssh.bitbucket.org:phenompeople/scheduling-rule-parser.git
     path: product-experiences/interview-management/scheduling-rule-parser
+    branch: latest:release
 
   # Interview Management — Structured interview & Interview Intelligence (II project)
   - name: evaluation-service
-    url: git@bitbucket.org:phenompeople/evaluation-service.git
+    url: git@ssh.bitbucket.org:phenompeople/evaluation-service.git
     path: product-experiences/interview-management/evaluation-service
+    branch: prod
 
   - name: interview-management-service
-    url: git@bitbucket.org:phenompeople/interview-management-service.git
+    url: git@ssh.bitbucket.org:phenompeople/interview-management-service.git
     path: product-experiences/interview-management/interview-management-service
+    branch: prod
 
   - name: meeting-bot-orchestrator
-    url: git@bitbucket.org:phenompeople/meeting-bot-orchestrator.git
+    url: git@ssh.bitbucket.org:phenompeople/meeting-bot-orchestrator.git
     path: product-experiences/interview-management/meeting-bot-orchestrator
+    branch: prod
 
   - name: ii-phone-recordings-service
-    url: git@bitbucket.org:phenompeople/ii-phone-recordings-service.git
+    url: git@ssh.bitbucket.org:phenompeople/ii-phone-recordings-service.git
     path: product-experiences/interview-management/ii-phone-recordings-service
+    branch: prod
 
   - name: speaker-identification
-    url: git@bitbucket.org:phenompeople/speaker-identification.git
+    url: git@ssh.bitbucket.org:phenompeople/speaker-identification.git
     path: product-experiences/interview-management/speaker-identification
+    branch: master
 
   - name: interview-management-ui
-    url: git@bitbucket.org:phenompeople/interview-management-ui.git
+    url: git@ssh.bitbucket.org:phenompeople/interview-management-ui.git
     path: product-experiences/interview-management/interview-management-ui
+    branch: main
 
   # Recruiter Hub — Tier B (RX platform coverage)
   - name: crm-hiring-status-service
-    url: git@bitbucket.org:phenompeople/crm-hiring-status-service.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-hiring-status-service.git
     path: recruiter-hub/pipeline/crm-hiring-status-service
+    branch: main
 
   - name: crm-profile-search-service
-    url: git@bitbucket.org:phenompeople/crm-profile-search-service.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-profile-search-service.git
     path: recruiter-hub/search/crm-profile-search-service
+    branch: release_26_01
 
   - name: crm-domain-search-service
-    url: git@bitbucket.org:phenompeople/crm-domain-search-service.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-domain-search-service.git
     path: recruiter-hub/search/crm-domain-search-service
+    branch: main
 
   - name: crm-filters-ui
-    url: git@bitbucket.org:phenompeople/crm-filters-ui.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-filters-ui.git
     path: recruiter-hub/search/crm-filters-ui
+    branch: prod
 
   - name: cp-facet-2.0
-    url: git@bitbucket.org:phenompeople/cp-facet-2.0.git
+    url: git@ssh.bitbucket.org:phenompeople/cp-facet-2.0.git
     path: recruiter-hub/search/cp-facet-2.0
     branch: release-patch
 
   - name: crm-lists-ui
-    url: git@bitbucket.org:phenompeople/crm-lists-ui.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-lists-ui.git
     path: recruiter-hub/candidates/crm-lists-ui
+    branch: release
 
   - name: crm-settings-service
-    url: git@bitbucket.org:phenompeople/crm-settings-service.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-settings-service.git
     path: recruiter-hub/config/crm-settings-service
+    branch: release
 
   - name: notes-service
-    url: git@bitbucket.org:phenompeople/notes-service.git
+    url: git@ssh.bitbucket.org:phenompeople/notes-service.git
     path: recruiter-hub/candidates/notes-service
+    branch: release_patch
 
   - name: tags-service
-    url: git@bitbucket.org:phenompeople/tags-service.git
+    url: git@ssh.bitbucket.org:phenompeople/tags-service.git
     path: recruiter-hub/candidates/tags-service
-    branch: master
+    branch: release-patch
 
   - name: crm-projects-ui
-    url: git@bitbucket.org:phenompeople/crm-projects-ui.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-projects-ui.git
     path: recruiter-hub/projects/crm-projects-ui
+    branch: release
 
   # Projects backend (hub path /projects-workflows/). master is stale (2025-10);
   # release carries the feature work (68 commits ahead of main, which only has FedRAMP/CVE fixes).
   - name: crm-projects-workflows-api
-    url: git@bitbucket.org:phenompeople/crm-projects-workflows-api.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-projects-workflows-api.git
     path: recruiter-hub/projects/crm-projects-workflows-api
     branch: release
 
   # Recruiter Hub — shared libraries
   - name: crm-commons
-    url: git@bitbucket.org:phenompeople/crm-commons.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-commons.git
     path: recruiter-hub/shared/crm-commons
     branch: release
 
   # Platform — Privacy & Compliance
   # crm-gdpr: master is stale (Jan 2025); prod is what runs live.
   - name: crm-gdpr
-    url: git@bitbucket.org:phenompeople/crm-gdpr.git
+    url: git@ssh.bitbucket.org:phenompeople/crm-gdpr.git
     path: platform/privacy-compliance/crm-gdpr
     branch: prod

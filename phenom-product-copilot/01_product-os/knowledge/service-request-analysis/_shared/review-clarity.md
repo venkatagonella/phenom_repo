@@ -7,7 +7,7 @@ Current sheet outputs:
 
 | Output | Values |
 |--------|--------|
-| Recommendation Conficence Level | `high` · `medium` · `low` |
+| Recommendation Confidence Level | `high` · `medium` · `low` |
 | Recommendation PM Review Required | `TRUE` · `FALSE` |
 | Recommendation Status | `proposed` · `reviewed` |
 

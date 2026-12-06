@@ -11,9 +11,56 @@ How much recurring RX revenue do we hold, and how is it moving?
 
 ## Data source panel
 
-Shown when someone clicks **Data source** on the slide: definition, source tables, filters, caveats.
+Shown when someone clicks **Data source** on the slide. `### ` headings make it the structured pop-up (build.py `md_html`); rules every slide shares live in `intro.md`.
 
-Renewal ACV of RX subscription lines active at month end, from OMNI_PROD.REVENUE.PRODUCT_RENEWAL_ACV_MONTHLY (same as Looker Revenue Intelligence → Total Renewal ACV); industry from the Salesforce account. RX = CRM core (CRM user licenses, CRM module, Executive CRM) + CRM add-ons (departmentalization, Gopher licenses, CRM API, vendor management, recruiter-initiated apply). Messaging volume SKUs and Phenom Hire are shown separately and are not in the RX total. Scheduling, Screening, Interview Intelligence, sourcing, agents, assessments and integrations are out of scope. Movement per month: new business, upsell, downsell, churn (account churned) — they sum to the month-over-month change in total ACV. Last 12 complete months vs the same months a year earlier. Upsell is split into more licenses, add-on added, and price increase at renewal (same or fewer licenses). License tiers count CRM User Licenses (RX-4001) per customer at month end: 1–25, 26–50, 51–99, 100–250, 251–1,000, 1,000+.
+### What this slide shows
+
+How much recurring revenue customers pay for RX, and how it moves from month to month.
+
+> **Total renewal ACV — RX** (the chart) = sum of renewal ACV on all RX subscription lines live at month end
+
+### How we count RX revenue
+
+RX = CRM core (CRM user licenses, CRM module, Executive CRM) plus CRM add-ons (departmentalization, Gopher licenses, CRM API, vendor management, recruiter-initiated apply). A line is live when its renewal value is above zero at month end, the SKU has not been exited and the product group has not churned. Messaging volumes and Phenom Hire are shown on their own rows and are not in the RX total. Scheduling, Screening, Interview Intelligence, sourcing, agents, assessments and integrations are out of scope.
+
+### Rows on this slide
+
+| Row | How it is calculated |
+|---|---|
+| Total ACV | Renewal ACV of RX lines live at month end (the chart) |
+| Average ACV | Total ACV ÷ paying accounts |
+| Paying accounts | Accounts with at least one live RX line |
+| New business, upsell, downsell, churn accounts | Accounts with that movement on an RX line in the month. Churn = the account churned; downsell = any other drop |
+| Net change in paying accounts | Paying accounts this month − last month |
+| New business, upsell, downsell, churn ACV | ACV change from that movement in the month |
+| Other change (not classified) | Part of the month's ACV change that is none of the four movements |
+| Net ACV change | Total ACV this month − last month = the four movements + other change |
+| More licenses, add-on added, price increase at renewal (customers and ACV) | Upsell split: more licenses; a new add-on; higher ACV at renewal with the same or fewer licenses |
+| Total upsell ACV | The three upsell ACV rows added up (= Upsell ACV) |
+| 1–25 licenses to 1,000+ | Customers by the CRM User Licenses (RX-4001) they hold at month end |
+| Customers with CRM user licenses, CRM user licenses | Customers with live RX-4001 lines, and the licenses they hold |
+| Healthcare, Retail, IT & Services, Manufacturing, Finserv, All other industries | Total ACV by the industry on the Salesforce account; top 5 in the latest month |
+| Messaging volumes ACV, Phenom Hire ACV | Renewal ACV of the message volume SKUs (email, SMS, short code, WhatsApp) and of Phenom Hire (RX-2000), live at month end; not in the RX total |
+
+### Period and groups
+
+- **Month** only: the last 12 complete months, against the same months a year earlier on the chart. No weeks on this slide.
+- **Customer type** on this slide is by subscription, on purpose: Phenom Hire = the RX-2000 SKU with renewal value above zero, shown as its own row. Revenue reports what customers pay for; the usage slides split by ATS.
+- **Industry** comes from the Salesforce account. No tier split on this slide.
+
+### Read with care
+
+- **A customer can sit in more than one upsell row.** The three upsell ACV rows still add up to Upsell ACV.
+- **License tiers count CRM User Licenses only.** Franchise licenses (RX-CRM-4035) are in the revenue but not in the tiers.
+- **Same table as Looker.** Revenue Intelligence → Total Renewal ACV reads the same table; compare only with the same RX SKU list.
+- **No goal is set yet** (decided 4 Dec 2026).
+
+### Sources
+
+| Source | Used for | Table |
+|---|---|---|
+| Salesforce subscriptions | RX, messaging and Phenom Hire ACV, movements, CRM user licenses | `OMNI_PROD.REVENUE.PRODUCT_RENEWAL_ACV_MONTHLY` |
+| Salesforce accounts | Industry | `CID.SALESFORCE_SCHEMA.ACCOUNT` |
 
 ## Owner notes
 

@@ -30,8 +30,8 @@ Cross-pod Automation Engine: triggers, recipes, conditions, actions, scheduled t
 | `automation-ui-2` | Main AE UI — workflow builder, recipe editor, automation central, developer portal | `src/routes/definitions.tsx` → `src/pages/WorkflowDashboard`, `src/pages/VerticalEditor/` |
 | `automation-service-2` | Backend for workflow config, triggers, actions, versioning, audience validation, analytics | `AutomationServiceApplication.java`, `controllers/AsyncWorkFlowController.java`, `controllers/AutomationEntityController.java` |
 | `automation-engine-mfes` | MFE monorepo (action center, policy engine) — **use `develop` branch** | `apps/`, `packages/`, `ARCHITECTURE.md` |
-| `action-centre` | Action center backend — **use `action-center-dev-2` branch** | `ActionCentreApplication.java`, `ae-action-centre-domain/` |
-| `ae_statesmith` | Hiring pipeline state machine — **use `auto-transitions` branch** | `StatesmithApplication.java`, `controllers/ApplicationController.java` |
+| `action-centre` | Action center backend — **use `action-center-final` branch** (`main`/`prod` are stubs) | `web/.../WebApplication.java`, `worker/.../WorkerApplication.java`, `README.md` |
+| `ae_statesmith` | Hiring pipeline state machine — **use `main` branch** | `StatesmithApplication.java`, `controllers/ApplicationController.java` |
 
 ### Common feasibility patterns (Workflow)
 

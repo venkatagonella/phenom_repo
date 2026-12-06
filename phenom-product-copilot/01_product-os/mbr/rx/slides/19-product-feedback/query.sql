@@ -1,6 +1,13 @@
--- Product Feedback
--- Owner: Sebastian Niewöhner
--- Returns the series in data.json (weeks + months, this year vs last year) and each breakdown table.
--- Definition: see slide.md → Data source panel. Fully qualify tables (DATABASE.SCHEMA.TABLE); see 01_product-os/skills/snowflake-data-context.md.
-
--- TODO
+-- Product Feedback (RX) — Owner: Sebastian Niewöhner
+-- Source: Jira CUSP (not in Snowflake: the Snowflake Jira copies have no Product Experience : Product).
+-- Atlassian MCP searchJiraIssuesUsingJql (cloudId abbe3ee2-54f7-4096-a7a0-62a220d87814), maxResults 100,
+-- fields ["created", "status", "customfield_15211", "summary", "customfield_11213"] (summary + client feed the ticket popup), following nextPageToken; save pages as p1.json, p2.json, … :
+--
+--   project = CUSP AND issuetype = "Product Feedback"
+--     AND "Product Experience : Product" = "Recruiter Experience (RX)"
+--     AND "Product Experience : Product" in ("CRM - Core", "CRM - Profile")
+--     AND created >= "2025-12-01" AND created < "2026-12-01"      -- last 12 complete months; shift each month
+--   ORDER BY created ASC
+--
+-- Then: python3 01_product-os/mbr/rx/feedback_refresh.py <that folder> --asof <today>
+-- "Still open today" is read from each ticket's current status, so run it on the day you refresh.

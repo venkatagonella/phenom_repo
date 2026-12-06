@@ -793,9 +793,274 @@
        "children": []
       }
      ]
+    },
+    {
+     "title": "Defects by feature area",
+     "cols": [
+      "Sep",
+      "Oct",
+      "Nov"
+     ],
+     "total": [
+      21,
+      22,
+      24
+     ],
+     "rows": [
+      {
+       "label": "Workflows & automations",
+       "data": [
+        5,
+        4,
+        3
+       ],
+       "children": [
+        {
+         "label": "Job Workflow (Publish / Unpublish / Close / Approval)",
+         "data": [
+          5,
+          4,
+          3
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Integrations & sync",
+       "data": [
+        3,
+        2,
+        6
+       ],
+       "children": [
+        {
+         "label": "ATS Integration Issues",
+         "data": [
+          2,
+          2,
+          6
+         ]
+        },
+        {
+         "label": "(no sub-category) (FSI - Job Synch)",
+         "data": [
+          1,
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Data & records",
+       "data": [
+        5,
+        1,
+        4
+       ],
+       "children": [
+        {
+         "label": "Projects & talent communities",
+         "data": [
+          0,
+          0,
+          3
+         ]
+        },
+        {
+         "label": "Tags",
+         "data": [
+          2,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Notes & note issues",
+         "data": [
+          1,
+          0,
+          1
+         ]
+        },
+        {
+         "label": "Merge, unmerge & duplicate profiles (CRM - Profile)",
+         "data": [
+          1,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Candidate location & geo (CRM - Profile)",
+         "data": [
+          1,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Data migration & clean-up",
+         "data": [
+          0,
+          1,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Experience surfaces",
+       "data": [
+        2,
+        3,
+        3
+       ],
+       "children": [
+        {
+         "label": "Spotlight, search & filters",
+         "data": [
+          1,
+          2,
+          1
+         ]
+        },
+        {
+         "label": "Job list & overview",
+         "data": [
+          1,
+          0,
+          2
+         ]
+        },
+        {
+         "label": "CRM user interface",
+         "data": [
+          0,
+          1,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Configuration & setup",
+       "data": [
+        2,
+        3,
+        3
+       ],
+       "children": [
+        {
+         "label": "Job configuration",
+         "data": [
+          0,
+          3,
+          2
+         ]
+        },
+        {
+         "label": "Field configuration",
+         "data": [
+          2,
+          0,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Insights & reporting",
+       "data": [
+        2,
+        3,
+        0
+       ],
+       "children": [
+        {
+         "label": "Reports, dashboards & exports",
+         "data": [
+          2,
+          3,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Content & localization",
+       "data": [
+        1,
+        2,
+        1
+       ],
+       "children": [
+        {
+         "label": "Job description & posting",
+         "data": [
+          1,
+          1,
+          1
+         ]
+        },
+        {
+         "label": "Localization & translations",
+         "data": [
+          0,
+          1,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Reliability & performance",
+       "data": [
+        0,
+        3,
+        1
+       ],
+       "children": [
+        {
+         "label": "Performance & stability",
+         "data": [
+          0,
+          3,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Communications",
+       "data": [
+        0,
+        1,
+        0
+       ],
+       "children": [
+        {
+         "label": "Core-adjacent notifications",
+         "data": [
+          0,
+          1,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Not labelled yet",
+       "data": [
+        1,
+        0,
+        3
+       ]
+      }
+     ]
     }
    ],
-   "featureSample": true
+   "featureSample": false
   },
   {
    "monthLabels": [
@@ -1632,9 +1897,460 @@
        "children": []
       }
      ]
+    },
+    {
+     "title": "Defects by feature area",
+     "cols": [
+      "Sep",
+      "Oct",
+      "Nov"
+     ],
+     "total": [
+      66,
+      65,
+      45
+     ],
+     "rows": [
+      {
+       "label": "Data & records",
+       "data": [
+        29,
+        25,
+        13
+       ],
+       "children": [
+        {
+         "label": "Merge, unmerge & duplicate profiles",
+         "data": [
+          9,
+          17,
+          6
+         ]
+        },
+        {
+         "label": "Resumes, attachments & parsing",
+         "data": [
+          7,
+          1,
+          4
+         ]
+        },
+        {
+         "label": "Profile identity & field corrections",
+         "data": [
+          7,
+          4,
+          0
+         ]
+        },
+        {
+         "label": "Candidate location & geo",
+         "data": [
+          1,
+          2,
+          1
+         ]
+        },
+        {
+         "label": "GDPR deletion & candidate purge (Compliance)",
+         "data": [
+          1,
+          0,
+          1
+         ]
+        },
+        {
+         "label": "Projects & talent communities (CRM - Core)",
+         "data": [
+          2,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Accidental deletion recovery & restore (Compliance)",
+         "data": [
+          1,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Lists, audiences & activity records (CRM - Messaging and Campaigns)",
+         "data": [
+          0,
+          1,
+          0
+         ]
+        },
+        {
+         "label": "Talent community & profile TC fields",
+         "data": [
+          1,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Retention policy & scheduled anonymization (Compliance)",
+         "data": [
+          0,
+          0,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Workflows & automations",
+       "data": [
+        11,
+        9,
+        10
+       ],
+       "children": [
+        {
+         "label": "Hiring status sync on profile",
+         "data": [
+          8,
+          7,
+          9
+         ]
+        },
+        {
+         "label": "Trigger & execution failures (CRM - Automation)",
+         "data": [
+          1,
+          0,
+          1
+         ]
+        },
+        {
+         "label": "Hiring status & candidate moves (CRM - Core)",
+         "data": [
+          1,
+          1,
+          0
+         ]
+        },
+        {
+         "label": "Subscriptions & job alerts (CRM - Messaging and Campaigns)",
+         "data": [
+          0,
+          1,
+          0
+         ]
+        },
+        {
+         "label": "Conditions, filters & audience selection (CRM - Automation)",
+         "data": [
+          1,
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Integrations & sync",
+       "data": [
+        12,
+        9,
+        8
+       ],
+       "children": [
+        {
+         "label": "ATS / employee profile sync",
+         "data": [
+          8,
+          7,
+          7
+         ]
+        },
+        {
+         "label": "ATS / external deletion & purge sync (Compliance)",
+         "data": [
+          1,
+          0,
+          1
+         ]
+        },
+        {
+         "label": "ATS Integration Issues (CRM - Core)",
+         "data": [
+          2,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Profile source, traffic & UTM attribution",
+         "data": [
+          1,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "(no sub-category) (CRM - Events and University Recruiting)",
+         "data": [
+          0,
+          1,
+          0
+         ]
+        },
+        {
+         "label": "ATS sync & external triggers (CRM - Automation)",
+         "data": [
+          0,
+          1,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Experience surfaces",
+       "data": [
+        8,
+        11,
+        5
+       ],
+       "children": [
+        {
+         "label": "Profile UI, view, activity & external links",
+         "data": [
+          3,
+          2,
+          2
+         ]
+        },
+        {
+         "label": "Spotlight, search & filters (CRM - Core)",
+         "data": [
+          1,
+          4,
+          2
+         ]
+        },
+        {
+         "label": "Job & Application Fields",
+         "data": [
+          2,
+          3,
+          1
+         ]
+        },
+        {
+         "label": "CRM user interface (CRM - Core)",
+         "data": [
+          2,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Job list & overview (CRM - Core)",
+         "data": [
+          0,
+          2,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Reliability & performance",
+       "data": [
+        2,
+        4,
+        1
+       ],
+       "children": [
+        {
+         "label": "Privacy request processing failures (Compliance)",
+         "data": [
+          1,
+          2,
+          1
+         ]
+        },
+        {
+         "label": "Profile performance & platform errors",
+         "data": [
+          1,
+          2,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Access & permissions",
+       "data": [
+        1,
+        1,
+        4
+       ],
+       "children": [
+        {
+         "label": "Record visibility (CRM - Role & Access Management)",
+         "data": [
+          0,
+          1,
+          2
+         ]
+        },
+        {
+         "label": "Custom roles & permissions (CRM - Role & Access Management)",
+         "data": [
+          1,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Scopes & departmentalization (CRM - Role & Access Management)",
+         "data": [
+          0,
+          0,
+          1
+         ]
+        },
+        {
+         "label": "User accounts & SSO (CRM - Role & Access Management)",
+         "data": [
+          0,
+          0,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Configuration & setup",
+       "data": [
+        2,
+        3,
+        1
+       ],
+       "children": [
+        {
+         "label": "Profile fields, mappings & tenant setup",
+         "data": [
+          1,
+          2,
+          1
+         ]
+        },
+        {
+         "label": "Tenant & feature setup (CRM - Core)",
+         "data": [
+          1,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Domain, sender & whitelisting (CRM - Messaging and Campaigns)",
+         "data": [
+          0,
+          1,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Insights & reporting",
+       "data": [
+        1,
+        1,
+        1
+       ],
+       "children": [
+        {
+         "label": "Compliance reports, audits & extracts (Compliance)",
+         "data": [
+          1,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Profile reports, audits & exports",
+         "data": [
+          0,
+          1,
+          0
+         ]
+        },
+        {
+         "label": "Campaign analytics & metrics (CRM - Messaging and Campaigns)",
+         "data": [
+          0,
+          0,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Communications",
+       "data": [
+        0,
+        2,
+        0
+       ],
+       "children": [
+        {
+         "label": "Forward candidate & profile share",
+         "data": [
+          0,
+          1,
+          0
+         ]
+        },
+        {
+         "label": "Consent, opt-in & repermission (general) (Compliance)",
+         "data": [
+          0,
+          1,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Content & localization",
+       "data": [
+        0,
+        0,
+        2
+       ],
+       "children": [
+        {
+         "label": "Localization & translations (CRM - Core)",
+         "data": [
+          0,
+          0,
+          1
+         ]
+        },
+        {
+         "label": "Templates & placeholders (CRM - Messaging and Campaigns)",
+         "data": [
+          0,
+          0,
+          1
+         ]
+        }
+       ]
+      }
+     ]
     }
    ],
-   "featureSample": true
+   "featureSample": false
   }
  ]
 }

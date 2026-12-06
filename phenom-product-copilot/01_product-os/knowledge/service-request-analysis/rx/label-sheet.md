@@ -16,8 +16,8 @@ One writer only: the `sr-triage` skill ([`skills/sr-triage/SKILL.md`](../../../s
 | `Recommendation Product Experience` / `Product Area` | Jira names from `policies/jira-constants.md` |
 | `Recommendation JIRA - Ticket Classification` | Jira Ticket Classification parent |
 | `Recommendation JIRA - Ticket Classification (Child)` | Child (sub-classification), rulebook §5; source in `matched_rules` as `child: jira / support / rule <id> / agent` |
-| `Recommendation L1 - Category` / `L1 - Sub-Category` | Product Taxonomy tab (active or proposed rows) |
-| `Recommendation Reasoning`, `Conficence Level`, `PM Review Required` | per rulebook §7–8 |
+| `Recommendation Category (L1)` / `Sub-category (L2)` | Product Taxonomy tab (active or proposed rows) |
+| `Recommendation Reasoning`, `Confidence Level`, `PM Review Required` | per rulebook §7–8 |
 | `Recommendation Status` | `proposed`; only a PM sets `reviewed` (never overwritten) |
 | `Recommendation Analysed By` / `On` | `SR Triage Agent` / run date |
 | `matched_rules` | `rulebook <version>; <rule ids>` |
@@ -29,7 +29,7 @@ Three values per ticket, compared at **parent** level and, where the parents agr
 | Source | Column | Notes |
 |--------|--------|-------|
 | Support filed | `SN - Classification` (child: `SN - Classification (Child)`) | as filed in ServiceNow |
-| Jira filed | `JIRA - Ticket Classification` (child: `jira_ticket_classification_child`) | as filed in Jira; only escalated tickets |
+| Jira filed | `JIRA - Ticket Classification` (child: `JIRA - Ticket Classification (Child)`) | as filed in Jira; only escalated tickets |
 | Recommended | `Recommendation JIRA - Ticket Classification` + `… (Child)` | parent by the SR triage agent; child inherited from Jira/Support when the parent matches, else rule or agent |
 
 Filed values are normalised only when comparing (the sheet is never changed): `Non-intutive Product Behaviour` → `Non-intuitive Product Behaviour`, `Localization / i18n` → `Localisation / i18n`, `Security-Related Issues` → parent `Code Issues` (child Security). `Incorrect Discovery` and blank children keep their parent and count as "child not on the official list". A match = same parent. Filed children are shown as supporting detail only.

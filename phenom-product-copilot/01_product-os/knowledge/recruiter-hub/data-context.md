@@ -1,6 +1,6 @@
 # RX (Recruiter Experience / CRM) — data context for the MBR
 
-Checked against Snowflake on 2026-12-04. Use this file to pick the source for any RX metric, then build the query. Event-level detail: [crm-clickstream-events.md](crm-clickstream-events.md). Applications, jobs, hiring pipeline basics: `knowledge/platform/core-entities.md` and `cross-pod-join-patterns.md`.
+Checked against Snowflake on 2026-12-04; shared RX MBR tables and the learnings from loading a full year added 2026-12-05 (§5, §7, §8). Use this file to pick the source for any RX metric, then build the query. **Start with the shared tables `CID.KPI_SCHEMA.RX_MBR_*` (§5) for North Star, profile and status-change questions: they are already one row per day and query in seconds.** Event-level detail: [crm-clickstream-events.md](crm-clickstream-events.md). Applications, jobs, hiring pipeline basics: `knowledge/platform/core-entities.md` and `cross-pod-join-patterns.md`.
 
 Four layers hold RX data:
 
@@ -17,11 +17,13 @@ Four layers hold RX data:
 |---|---|---|
 | Customer list, tier, region, industry, ATS, journey stage | `OMNI_PROD.CORE.ACCOUNTS` | `RAW_SCHEMA.DIM_CUSTOMER_INFO_SF_LOOKER` (frozen since 2025-08) |
 | Segment as it was at a past month end | `OMNI_PROD.CORE.ACCOUNT_HISTORY_DAILY` (`IS_MONTH_SNAPSHOT`) | today's `ACCOUNTS` |
-| Phenom Hire vs Phenom x ATS | Active `RX-2000` subscription in `OMNI_PROD.REVENUE.PRODUCT_RENEWAL_ACV_MONTHLY`; cross-check `CORE.ACCOUNTS.ATS = 'Phenom Hire'` | The WBR's 12-refnum list; Salesforce `PHENOM_HIRE_CUSTOMER_C` (empty) |
+| Phenom Hire vs Phenom x ATS | `CORE.ACCOUNTS.ATS = 'Phenom Hire'` (28 customers, decided 2026-12-05: who runs Phenom Hire as their ATS). Revenue questions only: active `RX-2000` subscription (49) | The WBR's 12-refnum list; Salesforce `PHENOM_HIRE_CUSTOMER_C` (empty) |
 | Revenue, licenses bought, add-ons | `OMNI_PROD.REVENUE.PRODUCT_RENEWAL_ACV_MONTHLY` (+ `PRODUCT_CATALOG.PRODUCTS`) | — |
 | Active users, feature adoption, clicks | Clickstream, excluding system events | `RX_WBR_SUMMARY_DATA` IDs 21/27 (count any event, stale) |
 | Did a recruiter change a status, add a note, assign a job, send a message | `RB_RECRUITER_ACTIVITY`, `RB_NOTES_LIST`, `RB_JOB_ACTIVITIES` | Clickstream alone (no candidate ID) |
-| Status changes made in Phenom vs synced from the ATS vs automation | `RB_RECRUITER_ACTIVITY` (`ACTION_TYPE = 'CHANGEDJOBSTATUS'`, split by `RECRUITER_NAME` / `REQUEST_SOURCE`) | — |
+| Status changes made in Phenom vs synced from the ATS vs automation | `CID.KPI_SCHEMA.RX_MBR_NS_STATUS` (per day × account, already split); raw: `RB_RECRUITER_ACTIVITY` (`ACTION_TYPE = 'CHANGEDJOBSTATUS'`, split by `RECRUITER_NAME` / `REQUEST_SOURCE`) | — |
+| Key actions per recruiter and job, open jobs, working recruiters | `CID.KPI_SCHEMA.RX_MBR_NS_ACTIONS`, `RX_MBR_NS_OPEN_JOBS` | Day-by-day scans of `RB_RECRUITER_ACTIVITY` |
+| Profile views and what followed on the same page; profile edits | `CID.KPI_SCHEMA.RX_MBR_PROFILE_PAGE_VIEWS`, `RX_MBR_PROFILE_EDITS` (US) | Plain clickstream (no candidate) |
 | Open jobs, applications, hires, funnel | `RB_APPLICATIONS_DETAILS`, `RB_JOBS` (see core-entities) | `CHI_CV_DAILY.OPEN_JOBS` (definition unclear) |
 | Who is a recruiter, role, persona, last login | `RB_CRM_USER_PROFILE` + `ROLE_TO_LICENSE_MAPPING` | — |
 | Support tickets, CSAT, SLA | `OMNI_PROD.SUPPORT.SUPPORT_CASES` (+ `SUPPORT_CASE_ISSUES` for Jira links) | — |
@@ -121,7 +123,17 @@ Views over the CRM's production stores (US + IR regions), near real time. Large:
 
 Volumes on one weekday (2026-12-02) in `RB_RECRUITER_ACTIVITY`: `CHANGEDJOBSTATUS` 4.4M (220k flagged `REQUEST_SOURCE = 'automation'`), `ATTACHMENTADDED` 2.9M, `TAGADD` 2.3M, `SENDEMAIL_ANALYTICS` 2.0M, automated `SENDEMAIL` 574k, `SENDSMS` 312k, `REJECTEDPROFILE` 267k, `NOTEADDED` 190k, `JOBAPPLIEDBYRECRUITER` 42k, `INTERVIEW_FEEDBACK` 2.4k. Most volume is system or automation, so always split by actor (§7 recipe 15).
 
-Not found anywhere in Layer C: **tasks** (only the clickstream `Task edit panel` events) and **profile field corrections** as a clean event (`PROFILE_EDIT` 6.4k/day and `ADDITIONAL_FIELDS_EDIT` exist; the latter is mostly automation and fastTrack).
+Not found anywhere in Layer C: **tasks** (only the clickstream `Task edit panel` events) and **which profile field was corrected**: `PROFILE_EDIT` / `CRM_EDIT_CANDIDATE` (about 2–3k a day by people) carry the candidate but `ACTION_VALUE` is empty, and the clickstream "Save Candidate Edit Profile" (about 1.6k a day) has no candidate ID. Only work experience has its own event (`FACT_CRM_OVERALL_ACTIONS` 'Feature work experience edit' / 'Save edited work experience fields', with candidate). `ADDITIONAL_FIELDS_EDIT` is mostly automation and fastTrack. No audit or history table for profile fields exists in `RAW_SCHEMA` (checked 2026-12-05).
+
+Other facts learned loading a full year (2026-12-05):
+- `RB_RECRUITER_ACTIVITY` is a view over four regional tables, about 12.9B rows, **unclustered**: a one-day filter still scans most of it (one day ≈ 6 min on CID_FLASH, one month ≈ 6.5 min, `CREATED_DATE_KEY` does not help). Put the day on every row and query a month at a time.
+- The first status of a new application is logged as a `SYSTEM` `CHANGEDJOBSTATUS` with `PREVIOUS_STATUS` empty or `Lead…` ("Lead > Applicant", "Lead > Not Reviewed"): new applications landing, not status changes. 21% of SYSTEM rows for Phenom x ATS, 87% for Phenom Hire.
+- Rejections are their own event (`REJECTEDPROFILE`, about 90–100k a day by people), not a `CHANGEDJOBSTATUS`; count them separately so nothing is double-counted.
+- Hiring-manager status changes from the Hiring Manager solution sit in `RB_HRM_ACTIVITIES_OF` (`CHANGE_CANDIDATE_JOB_STATUS`, `SOURCE = 'HRM'`); about half are not in `RB_RECRUITER_ACTIVITY` at all (match on refnum, job, candidate within 2 minutes).
+- No bulk flag on the activity row: ≥5 changes by one person in the same minute is the bulk signature used (about 40% of person changes).
+- Some activity rows have only `RECRUITER_USER_ID`, no email (notably `JOBAPPLIEDBYRECRUITER`): resolve the email via `RB_CRM_USER_PROFILE.RECRUITER_USER_ID`.
+- Screening: invites in `RB_VIDEO_SCREENS` (`ORIGINATOR` recruiter / automation / hvh automation / hiring manager), evaluations in `RB_VIDEO_ASSESSMENT_EVALUATE_INFO` (`ORIGINATOR` crm / hrm); both small and fast.
+- `RB_APPLICATION_HISTORY` is not a full status log (about 38k rows a day vs 4.4M status changes, no actor); `RB_HSI_HIRING_STATUS_SUMMARY` only has ATS sync run totals.
 
 `RB_SERVICEHUB_USER_LOGINS` has no rows for the last 30 days: do not use it for logins; use `RB_CRM_USER_PROFILE.LAST_LOGIN_TIME` or clickstream sessions.
 
@@ -129,7 +141,7 @@ Not found anywhere in Layer C: **tasks** (only the clickstream `Task edit panel`
 
 | View | What | Status (2026-12-04) |
 |---|---|---|
-| `FACT_CRM_OVERALL_ACTIONS` | Clickstream plus automation events, modeled. **Carries `CANDIDATE_ID`** on Profile Viewed, Change Hiring Status, Bulk Status Change, Open Candidate Profile Page and Fit Score, plus `JOB_ID`, `RECRUITER_EMAIL`, `HIRING_PREVIOUS/CURRENT_STATUS`, `SOURCE` (`Automation` vs UI). | Live, but **US and CA regions only** (`REGION_SKEY` 1 and 3); IR and MB are missing, about 85% of profile views in a European-hours sample. Use it for candidate-level recipes (profile action rate) on US/CA customers, and say so on the slide. |
+| `FACT_CRM_OVERALL_ACTIONS` | Clickstream plus automation events, modeled. **Carries `CANDIDATE_ID`** on Profile Viewed, Change Hiring Status, Bulk Status Change, Open Candidate Profile Page and Fit Score, plus `JOB_ID`, `RECRUITER_EMAIL`, `HIRING_PREVIOUS/CURRENT_STATUS`, `SOURCE` (`Automation` vs UI). `ACTION_TYPE` groups events: `profile_viewed` (Profile Viewed + Open lead detail panel), `hiring_status_change`, `assigned_to_job`, `profile_forward`, `emails_sent`, `submit_campaign`. No candidate on the interview invite ('Invite For Interview Flow' / 'Click Send Invite') or on 'Save Candidate Edit Profile'. | Live, but **US and CA regions only** (`REGION_SKEY` 1 and 3); IR and MB are missing, about 85% of profile views in a European-hours sample. Use it for candidate-level recipes (profile action rate) on US/CA customers, and say so on the slide. |
 | `FACT_CRM_OVERALL_ACTION_SUMMARY` | Recruiter × day, about 80 metric columns (logins, profile views, status changes incl. automation, notes, AI discoveries, fit-score feedback) | Stale: last day 2025-06-27. |
 | `FACT_CRM_LOGIN_INFO`, `FACT_CRM_HIRING_SUMMARY` (candidate × job: hired date, time to hire, source), `FACT_CRM_PROJECT_ACTIVITIES`, `FACT_CRM_FITSCORE*`, `FACT_CRM_CAMPAIGN_*` | As named | Freshness not checked (queries queued out). Check before use. |
 | `FACT_APM_HSI_SYNC`, `FACT_APM_JOB_SYNC_SUMMARY` | ATS status and job sync runs | Dead since 2023. Use `RB_HSI_HIRING_STATUS_SUMMARY` instead. |
@@ -145,6 +157,29 @@ Full inventory of CID schemas and `RB_*` / `FACT_*` view families, and the sched
 | `CID.KPI_SCHEMA.RX_WBR_SUMMARY_DATA` | RX WBR (Looker dashboards 2293 and 2319) | Stale: users/customers/active jobs to week of 2026-10-19, action counts to week of 2026-08-10. Details below. |
 | `CID.KPI_SCHEMA.RX_EVENTS_WBR_*` | Events product WBR | Fresh weekly (task-loaded); not core CRM. |
 | `CID.KPI_SCHEMA.RX_HIRING_FUNNEL_RAW_DATA` | Job × funnel counts and stage durations | Last loaded 2026-07-13. |
+
+### Shared RX MBR tables (`CID.KPI_SCHEMA.RX_MBR_*`, since 2026-12-05)
+
+Built from the raw layers by the RX MBR pipeline (`mbr/rx/pipeline/`, SQL in `mbr/rx/`), Dec 2025 onwards, one row per day. Readable by `ANALYTICS_USERS`. Recruiter emails kept (lower-cased); join customer fields from `OMNI_PROD.CORE.ACCOUNTS` on `REFNUM`. How to top them up: `mbr/rx/pipeline/README.md`.
+
+| Table | Grain | Built from | Used by |
+|---|---|---|---|
+| `RX_MBR_PROFILE_PAGE_VIEWS` | One profile page view (US): view kind (full profile / side panel), seconds open, whether and which key action followed in the same page view, clicks and seconds to it | `FACT_CRM_OVERALL_ACTIONS` (`profile_page_views.sql`) | Slides 08–11 |
+| `RX_MBR_PROFILE_EDITS` | Day × account × candidate × person × source (`profile_edit` / `work_experience`), with edit count | `RB_RECRUITER_ACTIVITY` + `FACT_CRM_OVERALL_ACTIONS` (`profile_corrections.sql`) | Slide 11 |
+| `RX_MBR_NS_ACTIONS` | Day × account × job × person: candidates moved by the six North Star key actions (`c_status`, `c_reject`, `c_apply`, `c_interview`, `c_screening_invite`, `c_screening_eval`) | `RB_RECRUITER_ACTIVITY`, `RB_VIDEO_SCREENS`, `RB_VIDEO_ASSESSMENT_EVALUATE_INFO` (`north_star_actions.sql`) | Slides 02, 03 |
+| `RX_MBR_NS_STATUS` | Day × account: status changes synced / automation / manual / bulk / reject / hiring managers, first status of new applications excluded | Same + `RB_HRM_ACTIVITIES_OF` | Slide 15 |
+| `RX_MBR_NS_OPEN_JOBS` | Period end (Sundays, month ends) × open job × registered recruiter (NULL = none) | `RB_APPLICATIONS`, `RB_JOBS_HIRING_TEAM`, CRM roles (`north_star_open_jobs.sql`) | Slides 02, 03 |
+| `RX_MBR_LOAD_LOG` | Table × loaded day / month / period | — | Pipeline |
+
+Example: profile action rate by month and customer type.
+
+```sql
+SELECT DATE_TRUNC('month', p.DAY) AS month, IFF(a.ATS = 'Phenom Hire', 'Phenom Hire', 'Phenom x ATS') AS customer_type,
+       COUNT(*) AS page_views, ROUND(100 * AVG(p.ACTED), 1) AS action_rate_pct
+FROM CID.KPI_SCHEMA.RX_MBR_PROFILE_PAGE_VIEWS p
+JOIN OMNI_PROD.CORE.ACCOUNTS a ON a.REFNUM = p.REFNUM
+GROUP BY 1, 2 ORDER BY 1, 2;
+```
 
 ### RX WBR table (`RX_WBR_SUMMARY_DATA`) in short
 
@@ -165,7 +200,7 @@ Full inventory of CID schemas and `RB_*` / `FACT_*` view families, and the sched
 
 | Breakdown | Source | Rule |
 |---|---|---|
-| Customer type | `PRODUCT_RENEWAL_ACV_MONTHLY` | Phenom Hire = `SKU = 'RX-2000'` and `RENEWAL_ACV > 0` in the month; else Phenom x ATS |
+| Customer type | `CORE.ACCOUNTS.ATS` | Phenom Hire = `ATS = 'Phenom Hire'`; else Phenom x ATS (changed 2026-12-05; the Revenue slide keeps `RX-2000` with `RENEWAL_ACV > 0`) |
 | Tier | `ACCOUNT_HISTORY_DAILY.TIER` at month end | Elite, Enterprise, Strategic Majors, Majors |
 | Industry (top 5) | `ACCOUNT_HISTORY_DAILY.INDUSTRY` | Values are not normalised (e.g. "Non Profit" vs "Non-Profit Organization Management"); group before ranking |
 | Region | `CORE.ACCOUNTS.REGION` | NA, INTL, India |
@@ -181,20 +216,20 @@ Each recipe names the sources and the logic. "Validate" marks steps not yet run 
 | # | Slide | Recipe |
 |---|---|---|
 | 01 | Revenue | `PRODUCT_RENEWAL_ACV_MONTHLY`, RX product groups (current `query.sql`). |
-| 02 | Recruiters working their jobs | Denominator: licensed recruiters on the hiring team (`RB_JOBS_HIRING_TEAM`, `ROLE = 'Recruiter'`) of ≥1 open job (≥5 applications in 4 weeks, `RB_APPLICATIONS_DETAILS`). Numerator: those with ≥5 key actions on those jobs: `RB_RECRUITER_ACTIVITY` (`CHANGEDJOBSTATUS` by a named recruiter, `JOBAPPLIEDBYRECRUITER`, `REJECTEDPROFILE`) + `RB_JOB_ACTIVITIES` (`SOURCE = 'CRM-UI'`) + clickstream job events with `JOB_ID`. Join on email / `RECRUITER_USER_ID` + `JOB_ID`. Validate. |
-| 03 | Active open jobs | Open jobs as above; active = ≥1 key action in the period from the same action set, keyed by `REFNUM` + `JOB_ID`. |
+| 02 | Recruiters working their jobs | **Built (2026-12-05).** Registered recruiters (Recruiter / Sourcer on the hiring team of an open job, any CRM role, email match) from `RX_MBR_NS_OPEN_JOBS`; working = ≥25 candidates moved on their own open jobs in the month (4 weeks for weekly points) from `RX_MBR_NS_ACTIONS`. Nov 2026: 35.1% of 19.8K. Logic: `mbr/rx/north_star_refresh.py`. |
+| 03 | Active open jobs | **Built.** Open jobs per period end from `RX_MBR_NS_OPEN_JOBS`; active = ≥1 candidate moved in that week alone / month (`RX_MBR_NS_ACTIONS`, any person). Nov 2026: 26.7% of 332K. |
 | 04 | Active accounts | Customers (`CORE.ACCOUNTS`) with ≥5 active open jobs (recipe 03). |
 | 05 | Active users | Clickstream `CRM_EVENTS`, distinct email with ≥1 business event (catalog §1, not passive views), customers only; segments from §6. Cross-check against `CRM_ACTIVE_USER_RATE_DAILY`. |
 | 06 | Recruiter retention | Monthly active users (recipe 05) present in each of the last 3 months; or reuse WBR IDs 28/31 logic on fresh data. |
 | 07 | License coverage | Hiring-team recruiters of open jobs (`RB_JOBS_HIRING_TEAM`) matched by email to `RB_CRM_USER_PROFILE` with a licensed role and `FIRST_LOGIN_DATE` not null. Check whether the ATS sync keeps hiring-team members without a Phenom account. |
-| 08 | Profile action rate | Clickstream sessions: `Profile Viewed` / `Open lead detail panel` followed within the same `PT_SESSION` by an action event (status change, forward, email/SMS, invite, apply). Candidate-level match is not possible from clickstream; the session approximation is the best available. Validate. |
-| 09 | Profile usage | Active users (05) with ≥1 profile-view event ÷ active users. |
-| 10 | Profile effort | Events between profile open and the action in the same session (clickstream, ordered by `TIME_STAMP`). Validate event coverage first. |
-| 11 | Profile corrections | `RB_RECRUITER_ACTIVITY` `PROFILE_EDIT` / `CRM_EDIT_CANDIDATE` by a named recruiter, plus clickstream `Candidate Edit Profile / Save`, `Feature work experience edit`, `Merge Candidate Profiles`; ÷ profiles viewed. Exclude `ADDITIONAL_FIELDS_EDIT` from automation and fastTrack. |
+| 08 | Profile action rate | **Built.** Candidate-level page views from `FACT_CRM_OVERALL_ACTIONS` (US): a page view runs from a profile view until another candidate, 30 min idle or session end; acted = a key action on that candidate in the same page view (`RX_MBR_PROFILE_PAGE_VIEWS.ACTED`). Nov 2026: 29.8% (full profile 33%, side panel 13%); 23% of views last under 5 s with almost no action. |
+| 09 | Profile usage | **Built, approximate.** Profile users per account (`RX_MBR_PROFILE_PAGE_VIEWS`) ÷ slide 05 active CRM users per account. Nov 2026: 88.5% monthly, about 85% weekly. Exact version needs person-level active users. |
+| 10 | Profile effort | **Built.** Median seconds from profile open to the first top-5 key action (`SECONDS_TO_ACTION`, first action in status / apply / forward / email / interview, ≤10 min). About 30–34 s; clicks as reference (the interview dialog counts each scheduling step). |
+| 11 | Profile corrections | **Built.** Viewed profiles with ≥1 hand edit by a person in the period (`RX_MBR_PROFILE_EDITS` joined to page views on refnum + candidate) ÷ viewed profiles. Nov 2026: 1.65%. The field is not logged (see §4), so only work experience vs other. Merges out. |
 | 12 | Notes | `RB_NOTES_LIST` recruiter note types (exclude HM replies `HIRING_MANAGER_*`, logged `Sent Text` / `Sent Email`, `FORWARD_PROFILE`); job notes from `RB_FEATURE_NOTES_LIST` / `RB_JOB_ACTIVITIES ADD_NOTE`. |
 | 13 | Projects | `RB_PROJECTS` (created, status), `RB_PROJECT_ACTIVITIES` (stage moves), `RB_CANDIDATE_PROJECT_ASSOCIATION` (candidates; join to applications on `USER_ID` for "moved to job"). |
 | 14 | Tasks | Clickstream only (`Task edit panel`, `Generative AI Notes / check for task`). No task table. |
-| 15 | Status changes in Phenom | `RB_RECRUITER_ACTIVITY`, `ACTION_TYPE = 'CHANGEDJOBSTATUS'`: `RECRUITER_NAME = 'SYSTEM'` = system / ATS sync (about 90% of rows); `REQUEST_SOURCE = 'automation'` or name 'Automation' = automation; other named users = made in Phenom (split bulk vs single with clickstream `Apply Bulk Status Change` vs `Change Hiring Status`). Confirm with Integration Experience that SYSTEM = ATS sync. |
+| 15 | Status changes in Phenom | **Built.** `RX_MBR_NS_STATUS`: synced (`SYSTEM`, minus hiring-manager changes logged as SYSTEM) vs made in Phenom = manual + bulk (same-minute ≥5) + reject + automation + hiring managers; first status of new applications ignored. Phenom x ATS Nov 2026: 16.4% made in Phenom. Confirm with Integration Experience that SYSTEM = ATS sync and that 2-way integrations do not echo Phenom changes. |
 | 16 | Pipeline coverage | Recipe 15 per stage, mapped via `RB_APPLICATIONS_DETAILS.HIRING_STATUS_VALUE`. |
 | 17–19 | Defects, SRs, feedback | Jira, `OMNI_PROD.SUPPORT.SUPPORT_CASES`, `OMNI_PROD.PRODUCT.PRODUCT_FEEDBACK`. |
 
@@ -202,13 +237,13 @@ Extra angles the data supports: AI adoption (Fit Score feedback, Discover / Redi
 
 ## 8. Gaps and checks before a number goes on a slide
 
-1. Clickstream has no candidate ID on core events. `FACT_CRM_OVERALL_ACTIONS` has it, but only for US and CA customers; elsewhere profile rate, effort and corrections are session-level approximations.
-2. The Phenom Hire flag differs by source (51 / 28 / 12).
+1. Clickstream has no candidate ID on core events. `FACT_CRM_OVERALL_ACTIONS` has it, but only for US and CA customers; the profile slides (08–11) are therefore US only.
+2. The Phenom Hire flag differs by source (51 / 28 / 12); the usage slides use the ATS field (28).
 3. `CRM_LICENSES` (OMNI) ≠ `RX-4001` quantity; agree the license definition.
 4. Persona is missing for most users; use roles.
 5. `SYSTEM` as the ATS-sync actor in `RB_RECRUITER_ACTIVITY` is inferred.
 6. Industry labels need grouping.
-7. `CID_FLASH` is the only warehouse the analytics role can use; it is shared and X-Small (9 running, 82 queued at 10:00 UTC on 2026-12-04). The client cancels after 120 s, so clickstream and `RB_RECRUITER_ACTIVITY` queries over more than a day often fail at peak. Aggregate one day at a time into a personal table (`USER$<name>` database), run monthly pulls off-peak, or ask Talent Analytics for a bigger warehouse.
+7. Warehouses: `CID_FLASH` is **adaptive** (each statement runs at X-Small speed, `query_throughput_multiplier` 2, several statements run side by side); `CID` is a plain X-Small. A bigger single query does not get faster; run several statements in parallel instead (the pipeline uses 3). The chat's Snowflake client cancels after 120 s, so loads over more than a day run from scripts with a longer statement timeout (`mbr/rx/pipeline/`). `ANALYTICS_USERS` can create tables and tasks in `CID.KPI_SCHEMA` (prefix RX MBR objects `RX_MBR_`) and owns `SNOWFLAKE_LEARNING_DB` (a shared sandbox). Personal `USER$<name>` databases take temporary tables only and cannot be shared.
 
 ## 9. Query patterns
 

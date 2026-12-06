@@ -37,7 +37,8 @@ Layout: `repos/recruiter-hub/{shell,config,candidates,jobs,dashboard,search,pipe
 | `candidates-microservice` | `candidates/` | Edit profile, merge, bulk ops _(Tier A — cloned)_ |
 | `hrm-profile-api` | `hrm/` | HRM profile edge _(moved from candidates/; + `hrm-profile-service`, jobs/accounts/gigs)_ |
 | `crm-jobs-ui` | `jobs/` | Job workspace MFE _(Tier A — cloned)_ |
-| `crm-jobs-service` | `jobs/` | Jobs backend _(Tier A — cloned; checkout **`pre-develop`**, not `main`)_ |
+| `crm-jobs-service` | `jobs/` | Jobs backend _(Tier A — cloned; checkout **`requisitions`**, not `main`/`pre-develop`)_ |
+| `jobs-api` | `jobs/` | Legacy Play jobs edge behind hub path `jobs-api` — job edit, recruiter assignment, postings, req templates, questionnaires _(Tier A — cloned 2026-12-03; checkout **`release-patch`**, not `master`)_ |
 
 | `crm-hiring-status-service` | `pipeline/` | Hiring status / pipeline _(Tier B — cloned)_ |
 | `crm-profile-search-service` | `search/` | Profile search _(Tier B — cloned)_ |
@@ -47,7 +48,7 @@ Layout: `repos/recruiter-hub/{shell,config,candidates,jobs,dashboard,search,pipe
 | `crm-lists-ui` | `candidates/` | Lists MFE _(Tier B — cloned)_ |
 | `crm-settings-service` | `config/` | CRM settings API _(Tier B — cloned)_ |
 | `notes-service` | `candidates/` | Notes API _(Tier B — cloned)_ |
-| `tags-service` | `candidates/` | Tags API _(Tier B — cloned; checkout **`master`**, not `main`)_ |
+| `tags-service` | `candidates/` | Tags API _(Tier B — cloned; checkout **`release-patch`**)_ |
 | `crm-projects-ui` | `projects/` | Projects MFE _(Tier B — cloned)_ |
 
 
@@ -57,7 +58,7 @@ Layout: `repos/recruiter-hub/{shell,config,candidates,jobs,dashboard,search,pipe
 
 | Hub path (in shell) | Bitbucket repo |
 |---------------------|----------------|
-| `jobs-api` | `crm-jobs-service` |
+| `jobs-api` | `jobs-api` (Play; corrected 2026-12-03 — `crm-jobs-service` has its own hub path `crm-jobs-service`) |
 | `microservice-api` | `candidates-microservice` |
 | `notes-api` | `notes-service` (UI: `crm-notes-ui`) |
 | `crm-search-service` | `crm-domain-search-service` |

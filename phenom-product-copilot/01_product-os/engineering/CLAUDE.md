@@ -40,7 +40,7 @@ engineering/
 6. Answer with: the feasibility assessment, what would need to change, a confidence level, and which repos/entry points you based it on.
 7. If the question spans pillars (common for automations/messaging/privacy), check every relevant domain file's "Platform dependencies" section.
 8. Always caveat: this is a code-reading assessment, not a scoping estimate. Recommend validating with the owning team for effort, edge cases, and anything not visible in code (infra, data volume, org constraints).
-9. **Confirm the branch.** Several repos have stale or empty default branches (see `scripts/repos.yaml` `branch:` pins). State which commit/branch you read when the answer will be shared outside this workspace.
+9. **Confirm the branch.** Every repo is pinned to its release branch in `scripts/repos.yaml` (`prod`, `release-patch`, `release`, the newest monthly `releaseMonYY`, or the trunk — rules in `SETUP.md`). Remote default branches are often years stale, so never switch to them. State which commit/branch you read when the answer will be shared outside this workspace. Audited files under `index/cross-cutting/` record the branch they were read on; if that differs from the current pin, re-check before relying on them.
 
 ## Keeping the index current
 

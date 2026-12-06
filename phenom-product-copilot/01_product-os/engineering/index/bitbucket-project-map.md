@@ -57,7 +57,8 @@ Credential in `engineering/.env` (git-ignored): `BITBUCKET_EMAIL` + `BITBUCKET_A
 | crm-campaigns-v2 | Candidate Engagement | Cloned locally |
 | crm-storm-transactions | Candidate Engagement | Cloned locally |
 | crm-storm-transactions-conf | Candidate Engagement | Cloned locally |
-| crm-storm-job-pull | Recruiter Hub → jobs | Cloned locally (`release_25_02`) |
+| jobs-api | Recruiter Hub → jobs | Cloned locally (`release-patch`) |
+| crm-storm-job-pull | Recruiter Hub → jobs | Cloned locally (`release-patch`) |
 | crm-storm-job-pull-conf | Recruiter Hub → jobs | Cloned locally |
 | storm-candidates | Recruiter Hub → storm | Cloned locally |
 | storm-candidates-conf | Recruiter Hub → storm | Cloned locally |

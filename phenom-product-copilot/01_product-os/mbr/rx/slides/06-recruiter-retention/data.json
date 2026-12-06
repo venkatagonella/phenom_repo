@@ -1,219 +1,363 @@
 {
  "gap": false,
  "isNew": true,
- "chartType": "line-cy-py",
- "metricLabel": "Recruiter 30-day return rate (%)",
- "goalValue": 80,
- "goalLabel": "Goal: 80%",
- "currentYear": {
-  "label": "FY26 (Feb 25 – Jan 26)",
-  "data": [
-   70,
-   71,
-   72,
-   72,
-   73,
-   74,
-   75,
-   74,
-   76,
-   77,
-   77,
-   78
+ "chartType": "weeks-months",
+ "chartUnit": "%",
+ "metricLabel": "Recruiter return rate — active again the next period (%)",
+ "periodLabel": "Complete periods through W48 / Nov · as of 2026-12-04",
+ "weekLabels": [
+  "W43",
+  "W44",
+  "W45",
+  "W46",
+  "W47",
+  "W48"
+ ],
+ "monthLabels": [
+  "Dec",
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov"
+ ],
+ "cyLabel": "This year",
+ "pyLabel": "Last year",
+ "cy": {
+  "weeks": [
+   90.7,
+   90.4,
+   90.8,
+   90.5,
+   90.5,
+   87.3
+  ],
+  "months": [
+   90.4,
+   93.4,
+   93.4,
+   93.2,
+   92.4,
+   92.0,
+   92.8,
+   93.2,
+   91.7,
+   93.3,
+   92.9,
+   91.9
   ]
  },
- "previousYear": {
-  "label": "FY25 (Feb 24 – Jan 25)",
-  "data": [
-   62,
-   63,
-   64,
-   64,
-   65,
-   66,
-   67,
-   66,
-   68,
-   69,
-   69,
-   70
+ "py": {
+  "weeks": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "months": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  },
- "tableTitle": "Recruiter retention funnel",
- "tableNote": "Full fiscal year (Feb – Jan) · Return = active recruiter in month N who was also active in month N+1",
- "tableRows": [
+ "zoomY": true,
+ "wmTables": [
   {
-   "label": "Active recruiters (month N)",
-   "highlight": false,
-   "data": [
-    7024,
-    7407,
-    7733,
-    7548,
-    7879,
-    7980,
-    8167,
-    8071,
-    8173,
-    8367,
-    8557,
-    8649
+   "title": "Recruiter return",
+   "note": "Week = last week → this week · month = last month → this month · registered recruiters at accounts with CRM bought",
+   "rows": [
+    {
+     "label": "Active recruiters (base)",
+     "weeks": [
+      13327,
+      13395,
+      13372,
+      13434,
+      13272,
+      13325
+     ],
+     "months": [
+      10106,
+      9879,
+      11045,
+      11665,
+      12159,
+      12573,
+      12720,
+      13288,
+      13801,
+      14222,
+      15033,
+      15898
+     ],
+     "info": "Registered recruiters with at least one real action in Phenom in the period before (last week for a week, last month for a month). The starting group."
+    },
+    {
+     "label": "Returned this period",
+     "weeks": [
+      12092,
+      12110,
+      12143,
+      12160,
+      12016,
+      11632
+     ],
+     "months": [
+      9136,
+      9228,
+      10314,
+      10877,
+      11233,
+      11563,
+      11808,
+      12381,
+      12662,
+      13267,
+      13973,
+      14603
+     ],
+     "info": "Of the starting group, those who did at least one real action in Phenom again in this period."
+    },
+    {
+     "label": "Did not return",
+     "weeks": [
+      1235,
+      1285,
+      1229,
+      1274,
+      1256,
+      1693
+     ],
+     "months": [
+      970,
+      651,
+      731,
+      788,
+      926,
+      1010,
+      912,
+      907,
+      1139,
+      955,
+      1060,
+      1295
+     ],
+     "info": "Of the starting group, those with no real action in this period."
+    },
+    {
+     "label": "Return rate (%)",
+     "weeks": [
+      90.7,
+      90.4,
+      90.8,
+      90.5,
+      90.5,
+      87.3
+     ],
+     "months": [
+      90.4,
+      93.4,
+      93.4,
+      93.2,
+      92.4,
+      92.0,
+      92.8,
+      93.2,
+      91.7,
+      93.3,
+      92.9,
+      91.9
+     ],
+     "fmt": "%",
+     "highlight": true,
+     "info": "Returned ÷ starting group. This is the number on the chart."
+    }
    ]
   },
   {
-   "label": "Returned next month",
-   "highlight": false,
-   "data": [
-    4917,
-    5259,
-    5568,
-    5435,
-    5752,
-    5905,
-    6125,
-    5973,
-    6212,
-    6443,
-    6589,
-    6746
+   "title": "By customer type — return rate (%)",
+   "note": "Phenom Hire = RX-2000 subscription in the month",
+   "rows": [
+    {
+     "label": "Phenom x ATS",
+     "weeks": [
+      90.3,
+      89.8,
+      90.4,
+      90.1,
+      90.1,
+      86.7
+     ],
+     "months": [
+      90.1,
+      93.3,
+      93.3,
+      93.1,
+      92.3,
+      91.7,
+      92.7,
+      93.0,
+      91.5,
+      93.1,
+      92.7,
+      91.6
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Phenom Hire",
+     "weeks": [
+      95.0,
+      96.4,
+      95.0,
+      95.1,
+      95.0,
+      93.5
+     ],
+     "months": [
+      97.2,
+      95.0,
+      95.0,
+      95.4,
+      94.6,
+      96.2,
+      94.2,
+      96.6,
+      95.9,
+      95.7,
+      95.4,
+      94.9
+     ],
+     "fmt": "%"
+    }
    ]
   },
   {
-   "label": "30-day return rate (%)",
-   "highlight": true,
-   "data": [
-    70,
-    71,
-    72,
-    72,
-    73,
-    74,
-    75,
-    74,
-    76,
-    77,
-    77,
-    78
-   ],
-   "fmt": "%"
-  },
-  {
-   "label": "Active 3 consecutive months (%)",
-   "highlight": false,
-   "data": [
-    52,
-    53,
-    54,
-    54,
-    55,
-    56,
-    57,
-    56,
-    58,
-    59,
-    59,
-    61
-   ],
-   "fmt": "%"
-  },
-  {
-   "label": "New activations this period",
-   "highlight": false,
-   "data": [
-    420,
-    398,
-    452,
-    375,
-    430,
-    410,
-    445,
-    388,
-    470,
-    455,
-    432,
-    468
-   ]
-  },
-  {
-   "label": "Churned (active → inactive)",
-   "highlight": false,
-   "data": [
-    315,
-    298,
-    270,
-    330,
-    290,
-    275,
-    250,
-    310,
-    265,
-    240,
-    255,
-    230
+   "title": "By tier — return rate (%)",
+   "note": "Tier at the end of the period before",
+   "rows": [
+    {
+     "label": "Elite",
+     "weeks": [
+      91.0,
+      90.3,
+      90.9,
+      90.3,
+      90.7,
+      88.2
+     ],
+     "months": [
+      90.7,
+      93.6,
+      93.8,
+      93.8,
+      92.8,
+      92.1,
+      93.0,
+      93.2,
+      92.0,
+      93.4,
+      93.1,
+      92.3
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Enterprise",
+     "weeks": [
+      90.6,
+      91.2,
+      91.3,
+      91.4,
+      91.0,
+      86.7
+     ],
+     "months": [
+      89.5,
+      94.1,
+      93.3,
+      93.0,
+      92.1,
+      92.1,
+      92.1,
+      93.3,
+      90.9,
+      93.3,
+      92.7,
+      91.4
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Strategic Majors",
+     "weeks": [
+      90.3,
+      90.6,
+      89.5,
+      91.9,
+      90.0,
+      83.9
+     ],
+     "months": [
+      90.7,
+      93.7,
+      92.3,
+      90.9,
+      92.0,
+      91.8,
+      92.9,
+      92.5,
+      92.0,
+      92.9,
+      92.7,
+      91.3
+     ],
+     "fmt": "%"
+    },
+    {
+     "label": "Majors",
+     "weeks": [
+      88.9,
+      88.7,
+      90.3,
+      87.5,
+      87.7,
+      85.6
+     ],
+     "months": [
+      90.5,
+      89.2,
+      91.4,
+      90.4,
+      90.9,
+      90.6,
+      93.5,
+      93.1,
+      92.5,
+      93.8,
+      93.6,
+      90.7
+     ],
+     "fmt": "%"
+    }
    ]
   }
- ],
- "secondaryTable": {
-  "title": "30-day return rate by customer integration type",
-  "note": "Same definition as chart · Full fiscal year (Feb – Jan)",
-  "tableRows": [
-   {
-    "label": "2-way hiring status integration",
-    "highlight": false,
-    "data": [
-     78,
-     79,
-     80,
-     80,
-     81,
-     82,
-     83,
-     82,
-     84,
-     85,
-     85,
-     86
-    ],
-    "fmt": "%"
-   },
-   {
-    "label": "1-way hiring status integration",
-    "highlight": false,
-    "data": [
-     60,
-     61,
-     62,
-     62,
-     63,
-     64,
-     65,
-     64,
-     66,
-     67,
-     67,
-     68
-    ],
-    "fmt": "%"
-   },
-   {
-    "label": "Phenom Hire",
-    "highlight": false,
-    "data": [
-     72,
-     73,
-     74,
-     74,
-     75,
-     76,
-     77,
-     76,
-     78,
-     79,
-     79,
-     80
-    ],
-    "fmt": "%"
-   }
-  ]
- }
+ ]
 }

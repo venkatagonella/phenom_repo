@@ -146,7 +146,7 @@ Snowflake `JIRA_REPLICA_V2.ISSUE` has **no** these custom fields. Pull via Atlas
 | Sheet column | Jira field |
 |--------------|------------|
 | `JIRA - Ticket Classification` | `customfield_18695`.value |
-| `jira_ticket_classification_child` | `customfield_18695`.child.value |
+| `JIRA - Ticket Classification (Child)` | `customfield_18695`.child.value |
 
 Keep Component (`customfield_15126`) and Sub-Component (`customfield_14807`) in
 `~/Downloads/rx-jira-component-classification.json`; the live Tickets tab has no destination columns for them.

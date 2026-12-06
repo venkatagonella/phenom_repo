@@ -1016,9 +1016,388 @@
        ]
       }
      ]
+    },
+    {
+     "title": "Service requests by feature area",
+     "cols": [
+      "Sep",
+      "Oct",
+      "Nov"
+     ],
+     "total": [
+      78,
+      62,
+      57
+     ],
+     "rows": [
+      {
+       "label": "Configuration & setup",
+       "data": [
+        15,
+        17,
+        13
+       ],
+       "children": [
+        {
+         "label": "Field configuration",
+         "data": [
+          3,
+          9,
+          7
+         ]
+        },
+        {
+         "label": "Tenant & feature setup",
+         "data": [
+          8,
+          5,
+          2
+         ]
+        },
+        {
+         "label": "Job configuration",
+         "data": [
+          4,
+          2,
+          4
+         ]
+        },
+        {
+         "label": "Access feature settings (CRM - Role & Access Management)",
+         "data": [
+          0,
+          1,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Data & records",
+       "data": [
+        8,
+        11,
+        14
+       ],
+       "children": [
+        {
+         "label": "Exports & data extracts (CRM - Automation)",
+         "data": [
+          0,
+          6,
+          7
+         ]
+        },
+        {
+         "label": "Data migration & clean-up",
+         "data": [
+          3,
+          1,
+          2
+         ]
+        },
+        {
+         "label": "Projects & talent communities",
+         "data": [
+          2,
+          0,
+          2
+         ]
+        },
+        {
+         "label": "Tags",
+         "data": [
+          0,
+          3,
+          1
+         ]
+        },
+        {
+         "label": "Notes & note issues",
+         "data": [
+          1,
+          1,
+          1
+         ]
+        },
+        {
+         "label": "GDPR deletion & candidate purge (Compliance)",
+         "data": [
+          1,
+          0,
+          1
+         ]
+        },
+        {
+         "label": "(no sub-category) (Req & Offer)",
+         "data": [
+          1,
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Workflows & automations",
+       "data": [
+        9,
+        12,
+        11
+       ],
+       "children": [
+        {
+         "label": "Job Workflow (Publish / Unpublish / Close / Approval)",
+         "data": [
+          4,
+          7,
+          8
+         ]
+        },
+        {
+         "label": "Hiring status & candidate moves",
+         "data": [
+          2,
+          4,
+          3
+         ]
+        },
+        {
+         "label": "Campaigns (email & SMS) (CRM - Messaging and Campaigns)",
+         "data": [
+          2,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Subscriptions & job alerts (CRM - Messaging and Campaigns)",
+         "data": [
+          1,
+          1,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Experience surfaces",
+       "data": [
+        12,
+        6,
+        7
+       ],
+       "children": [
+        {
+         "label": "Spotlight, search & filters",
+         "data": [
+          7,
+          1,
+          3
+         ]
+        },
+        {
+         "label": "CRM user interface",
+         "data": [
+          3,
+          2,
+          2
+         ]
+        },
+        {
+         "label": "Job list & overview",
+         "data": [
+          2,
+          2,
+          1
+         ]
+        },
+        {
+         "label": "Job & Application Fields (CRM - Profile)",
+         "data": [
+          0,
+          1,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Integrations & sync",
+       "data": [
+        14,
+        4,
+        6
+       ],
+       "children": [
+        {
+         "label": "ATS Integration Issues",
+         "data": [
+          7,
+          2,
+          4
+         ]
+        },
+        {
+         "label": "LinkedIn CRM Connect",
+         "data": [
+          5,
+          1,
+          2
+         ]
+        },
+        {
+         "label": "Profile source, traffic & UTM attribution (CRM - Profile)",
+         "data": [
+          2,
+          1,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Insights & reporting",
+       "data": [
+        8,
+        4,
+        3
+       ],
+       "children": [
+        {
+         "label": "Reports, dashboards & exports",
+         "data": [
+          8,
+          4,
+          2
+         ]
+        },
+        {
+         "label": "Campaign analytics & metrics (CRM - Messaging and Campaigns)",
+         "data": [
+          0,
+          0,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Access & permissions",
+       "data": [
+        4,
+        4,
+        2
+       ],
+       "children": [
+        {
+         "label": "User accounts & SSO (CRM - Role & Access Management)",
+         "data": [
+          1,
+          2,
+          1
+         ]
+        },
+        {
+         "label": "Scopes & departmentalization (CRM - Role & Access Management)",
+         "data": [
+          1,
+          1,
+          0
+         ]
+        },
+        {
+         "label": "Record visibility (CRM - Role & Access Management)",
+         "data": [
+          2,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Custom roles & permissions (CRM - Role & Access Management)",
+         "data": [
+          0,
+          1,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Content & localization",
+       "data": [
+        4,
+        3,
+        2
+       ],
+       "children": [
+        {
+         "label": "Localization & translations",
+         "data": [
+          2,
+          3,
+          1
+         ]
+        },
+        {
+         "label": "Job description & posting",
+         "data": [
+          2,
+          0,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Reliability & performance",
+       "data": [
+        1,
+        1,
+        0
+       ],
+       "children": [
+        {
+         "label": "Performance & stability",
+         "data": [
+          1,
+          1,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Triage quality",
+       "data": [
+        1,
+        0,
+        0
+       ],
+       "children": [
+        {
+         "label": "Triage quality / Wrongly assigned product area (Hiring Automations - Assessments)",
+         "data": [
+          1,
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Not labelled yet",
+       "data": [
+        2,
+        0,
+        0
+       ]
+      }
+     ]
     }
    ],
-   "featureSample": true
+   "featureSample": false
   },
   {
    "monthLabels": [
@@ -1959,9 +2338,500 @@
        ]
       }
      ]
+    },
+    {
+     "title": "Service requests by feature area",
+     "cols": [
+      "Sep",
+      "Oct",
+      "Nov"
+     ],
+     "total": [
+      104,
+      143,
+      96
+     ],
+     "rows": [
+      {
+       "label": "Data & records",
+       "data": [
+        46,
+        68,
+        40
+       ],
+       "children": [
+        {
+         "label": "Merge, unmerge & duplicate profiles",
+         "data": [
+          19,
+          24,
+          20
+         ]
+        },
+        {
+         "label": "Profile identity & field corrections",
+         "data": [
+          10,
+          12,
+          6
+         ]
+        },
+        {
+         "label": "Resumes, attachments & parsing",
+         "data": [
+          8,
+          8,
+          4
+         ]
+        },
+        {
+         "label": "GDPR deletion & candidate purge (Compliance)",
+         "data": [
+          2,
+          13,
+          4
+         ]
+        },
+        {
+         "label": "Candidate location & geo",
+         "data": [
+          2,
+          5,
+          2
+         ]
+        },
+        {
+         "label": "Exports & data extracts (CRM - Automation)",
+         "data": [
+          4,
+          2,
+          1
+         ]
+        },
+        {
+         "label": "Retention policy & scheduled anonymization (Compliance)",
+         "data": [
+          0,
+          2,
+          0
+         ]
+        },
+        {
+         "label": "Accidental deletion recovery & restore (Compliance)",
+         "data": [
+          0,
+          1,
+          1
+         ]
+        },
+        {
+         "label": "Privacy view, export & subject access (Compliance)",
+         "data": [
+          0,
+          1,
+          1
+         ]
+        },
+        {
+         "label": "Projects & talent communities (CRM - Core)",
+         "data": [
+          0,
+          0,
+          1
+         ]
+        },
+        {
+         "label": "Talent community & profile TC fields",
+         "data": [
+          1,
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Workflows & automations",
+       "data": [
+        15,
+        26,
+        21
+       ],
+       "children": [
+        {
+         "label": "Hiring status sync on profile",
+         "data": [
+          6,
+          19,
+          14
+         ]
+        },
+        {
+         "label": "Hiring status & candidate moves (CRM - Core)",
+         "data": [
+          7,
+          5,
+          4
+         ]
+        },
+        {
+         "label": "Status, tag & project actions (CRM - Automation)",
+         "data": [
+          0,
+          1,
+          1
+         ]
+        },
+        {
+         "label": "Trigger & execution failures (CRM - Automation)",
+         "data": [
+          1,
+          0,
+          1
+         ]
+        },
+        {
+         "label": "Automated communications (CRM - Automation)",
+         "data": [
+          1,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Subscriptions & job alerts (CRM - Messaging and Campaigns)",
+         "data": [
+          0,
+          1,
+          0
+         ]
+        },
+        {
+         "label": "Job Workflow (Publish / Unpublish / Close / Approval) (CRM - Core)",
+         "data": [
+          0,
+          0,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Integrations & sync",
+       "data": [
+        12,
+        14,
+        12
+       ],
+       "children": [
+        {
+         "label": "ATS / employee profile sync",
+         "data": [
+          11,
+          8,
+          10
+         ]
+        },
+        {
+         "label": "Profile source, traffic & UTM attribution",
+         "data": [
+          0,
+          3,
+          1
+         ]
+        },
+        {
+         "label": "ATS sync & external triggers (CRM - Automation)",
+         "data": [
+          1,
+          2,
+          0
+         ]
+        },
+        {
+         "label": "ATS / external deletion & purge sync (Compliance)",
+         "data": [
+          0,
+          1,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Configuration & setup",
+       "data": [
+        10,
+        14,
+        10
+       ],
+       "children": [
+        {
+         "label": "Profile fields, mappings & tenant setup",
+         "data": [
+          6,
+          11,
+          9
+         ]
+        },
+        {
+         "label": "Tenant privacy config & feature flags (Compliance)",
+         "data": [
+          1,
+          2,
+          0
+         ]
+        },
+        {
+         "label": "Field configuration (CRM - Core)",
+         "data": [
+          1,
+          0,
+          1
+         ]
+        },
+        {
+         "label": "Tenant & feature setup (CRM - Core)",
+         "data": [
+          2,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Channel & number setup (CRM - Messaging and Campaigns)",
+         "data": [
+          0,
+          1,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Experience surfaces",
+       "data": [
+        9,
+        11,
+        6
+       ],
+       "children": [
+        {
+         "label": "Job & Application Fields",
+         "data": [
+          3,
+          5,
+          3
+         ]
+        },
+        {
+         "label": "Profile UI, view, activity & external links",
+         "data": [
+          5,
+          3,
+          2
+         ]
+        },
+        {
+         "label": "Spotlight, search & filters (CRM - Core)",
+         "data": [
+          0,
+          2,
+          0
+         ]
+        },
+        {
+         "label": "(no sub-category) (CRM - Events and University Recruiting)",
+         "data": [
+          0,
+          0,
+          1
+         ]
+        },
+        {
+         "label": "Agency Portal (CRM - Core)",
+         "data": [
+          1,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "CRM user interface (CRM - Core)",
+         "data": [
+          0,
+          1,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Access & permissions",
+       "data": [
+        3,
+        4,
+        1
+       ],
+       "children": [
+        {
+         "label": "Record visibility (CRM - Role & Access Management)",
+         "data": [
+          1,
+          3,
+          0
+         ]
+        },
+        {
+         "label": "User accounts & SSO (CRM - Role & Access Management)",
+         "data": [
+          1,
+          1,
+          1
+         ]
+        },
+        {
+         "label": "Custom roles & permissions (CRM - Role & Access Management)",
+         "data": [
+          1,
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Insights & reporting",
+       "data": [
+        2,
+        2,
+        3
+       ],
+       "children": [
+        {
+         "label": "Profile reports, audits & exports",
+         "data": [
+          1,
+          2,
+          2
+         ]
+        },
+        {
+         "label": "Compliance reports, audits & extracts (Compliance)",
+         "data": [
+          1,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Compliance Questionnaires (Compliance)",
+         "data": [
+          0,
+          0,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Communications",
+       "data": [
+        3,
+        1,
+        2
+       ],
+       "children": [
+        {
+         "label": "Consent, opt-in/out & suppression (CRM - Messaging and Campaigns)",
+         "data": [
+          1,
+          1,
+          0
+         ]
+        },
+        {
+         "label": "Consent, opt-in & repermission (general) (Compliance)",
+         "data": [
+          0,
+          0,
+          2
+         ]
+        },
+        {
+         "label": "Profile-adjacent emails & notifications",
+         "data": [
+          1,
+          0,
+          0
+         ]
+        },
+        {
+         "label": "Forward candidate & profile share",
+         "data": [
+          1,
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Reliability & performance",
+       "data": [
+        1,
+        3,
+        1
+       ],
+       "children": [
+        {
+         "label": "Profile performance & platform errors",
+         "data": [
+          0,
+          3,
+          1
+         ]
+        },
+        {
+         "label": "Privacy request processing failures (Compliance)",
+         "data": [
+          1,
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Content & localization",
+       "data": [
+        1,
+        0,
+        0
+       ],
+       "children": [
+        {
+         "label": "Templates & placeholders (CRM - Messaging and Campaigns)",
+         "data": [
+          1,
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Not labelled yet",
+       "data": [
+        2,
+        0,
+        0
+       ]
+      }
+     ]
     }
    ],
-   "featureSample": true
+   "featureSample": false
   }
  ]
 }

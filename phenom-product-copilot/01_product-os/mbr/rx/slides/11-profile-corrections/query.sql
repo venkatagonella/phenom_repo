@@ -1,6 +1,2 @@
--- Profile Corrections
--- Owner: TBD
--- Returns the series in data.json (weeks + months, this year vs last year) and each breakdown table.
--- Definition: see slide.md → Data source panel. Fully qualify tables (DATABASE.SCHEMA.TABLE); see 01_product-os/skills/snowflake-data-context.md.
-
--- TODO
+-- Profile Corrections (slide 11): see ../../profile_corrections.sql (base, loaded into CID.KPI_SCHEMA.RX_MBR_PROFILE_EDITS)
+-- and refresh.py in this folder (the aggregation that writes data.json).

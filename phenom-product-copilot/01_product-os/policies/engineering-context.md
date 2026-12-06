@@ -22,7 +22,7 @@ Use `engineering/` in this repo to answer “can we do this?” and “where doe
 
 Read `engineering/CLAUDE.md` first. In short: `engineering/index/taxonomy.md` → `engineering/index/capability-map.md` → the relevant domain file → then a small set of clones under `engineering/repos/`. Prefer manifests under `engineering/index/repos/` before grepping.
 
-If `engineering/repos/` is missing or empty, tell the user to follow `engineering/SETUP.md` (`ssh -T git@bitbucket.org`, then `engineering/scripts/sync-repos.sh --only <pillar>`). Do not invent code that is not on disk.
+If `engineering/repos/` is missing or empty, tell the user to follow `engineering/SETUP.md` (`ssh -T git@ssh.bitbucket.org`, then `engineering/scripts/sync-repos.sh --only <pillar>`). Do not invent code that is not on disk.
 
 ## Team routing vs code location
 

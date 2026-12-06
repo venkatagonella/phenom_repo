@@ -57,20 +57,56 @@ name="" url="" path="" branch=""
 
 reset_entry() { name="" url="" path="" branch=""; }
 
-# Make sure an existing clone is on the branch repos.yaml asks for.
-ensure_branch() {
-  local target="$1" want="$2" label="$3"
-  local current
-  current="$(git -C "$target" rev-parse --abbrev-ref HEAD 2>/dev/null)"
-  if [[ "$current" == "$want" ]]; then
+# Resolve the branch to read. A plain name is used as is. "latest:<prefix>"
+# picks the newest monthly release branch on the remote, for teams that cut
+# one branch per release (e.g. latest:release -> releaseNov26; also accepts
+# releaseSept2025, releaseJuly26). Prints nothing if no branch matches.
+resolve_branch() {
+  local url="$1" want="$2"
+  if [[ "$want" != latest:* ]]; then
+    echo "$want"
     return 0
   fi
-  echo "    branch: $current -> $want"
-  if ! git -C "$target" fetch origin "$want" --quiet 2>/dev/null; then
+  local prefix="${want#latest:}"
+  git ls-remote --heads "$url" 2>/dev/null \
+    | sed 's#.*refs/heads/##' \
+    | awk -v p="$prefix" '
+        BEGIN { split("jan feb mar apr may jun jul aug sep oct nov dec", m, " ")
+                for (i = 1; i <= 12; i++) idx[m[i]] = i; best = 0 }
+        index($0, p) == 1 {
+          rest = substr($0, length(p) + 1)
+          if (rest !~ /^[A-Za-z]+[0-9][0-9]([0-9][0-9])?$/) next
+          mon = tolower(substr(rest, 1, 3)); if (!(mon in idx)) next
+          yr = rest; sub(/^[A-Za-z]+/, "", yr); if (length(yr) == 2) yr = "20" yr
+          key = yr * 100 + idx[mon]
+          if (key > best) { best = key; name = $0 }
+        }
+        END { if (name != "") print name }'
+}
+
+# Fetch only the branch we read, check it out and fast-forward it. Fetching a
+# single explicit refspec works in single-branch clones and is not tripped up
+# by remote branches whose names differ only in case (they collide on macOS
+# and make a plain `git fetch` / `git pull` fail).
+sync_branch() {
+  local target="$1" want="$2"
+  if ! git -C "$target" fetch --quiet origin "+refs/heads/$want:refs/remotes/origin/$want" 2>/dev/null; then
     echo "    ! could not fetch branch '$want'"
     return 1
   fi
-  git -C "$target" checkout -B "$want" "origin/$want" --quiet 2>/dev/null
+  local current
+  current="$(git -C "$target" rev-parse --abbrev-ref HEAD 2>/dev/null)"
+  if [[ "$current" != "$want" ]]; then
+    echo "    branch: $current -> $want"
+    if ! git -C "$target" checkout --quiet -B "$want" "origin/$want" 2>/dev/null; then
+      echo "    ! checkout failed (local changes?) — left as is"
+      return 1
+    fi
+  elif ! git -C "$target" merge --ff-only --quiet "origin/$want" 2>/dev/null; then
+    echo "    ! fast-forward failed (local changes or diverged) — left as is"
+    return 1
+  fi
+  echo "    on $want @ $(git -C "$target" log -1 --format='%h %cs')"
 }
 
 process_entry() {
@@ -98,30 +134,41 @@ process_entry() {
 
   if [[ -d "$target/.git" ]]; then
     echo "-> Updating $name ($path)"
-    if [[ -n "$branch" ]]; then
-      if ! ensure_branch "$target" "$branch" "$name"; then
-        FAILED_REPOS+=("$name (branch $branch)")
-        failed=$((failed + 1))
-        return 0
-      fi
+    # Keep origin in line with repos.yaml (e.g. the 2026 move of Bitbucket
+    # SSH from bitbucket.org to ssh.bitbucket.org).
+    if [[ "$(git -C "$target" remote get-url origin 2>/dev/null)" != "$url" ]]; then
+      git -C "$target" remote set-url origin "$url"
     fi
-    if git -C "$target" pull --ff-only --quiet 2>/dev/null; then
+    local want
+    if [[ -n "$branch" ]]; then
+      want="$(resolve_branch "$url" "$branch")"
+    else
+      want="$(git -C "$target" rev-parse --abbrev-ref HEAD 2>/dev/null)"
+    fi
+    if [[ -z "$want" ]]; then
+      echo "    ! no remote branch matches '$branch'"
+      FAILED_REPOS+=("$name (branch $branch)")
+      failed=$((failed + 1))
+      return 0
+    fi
+    if sync_branch "$target" "$want"; then
       updated=$((updated + 1))
     else
-      echo "    ! pull failed (local changes, diverged, or no access) — left as is"
-      FAILED_REPOS+=("$name (pull)")
+      FAILED_REPOS+=("$name (branch $want)")
       failed=$((failed + 1))
     fi
   else
-    echo "-> Cloning $name into $path${branch:+  [$branch]}"
+    local want=""
+    [[ -n "$branch" ]] && want="$(resolve_branch "$url" "$branch")"
+    echo "-> Cloning $name into $path${want:+  [$want]}"
     mkdir -p "$(dirname "$target")"
     local -a clone_args=(clone --quiet)
-    [[ -n "$branch" ]] && clone_args+=(--branch "$branch")
+    [[ -n "$want" ]] && clone_args+=(--branch "$want")
     if git "${clone_args[@]}" "$url" "$target" 2>/dev/null; then
       cloned=$((cloned + 1))
     else
       # Retry without --branch: the pinned branch may have been renamed.
-      if [[ -n "$branch" ]] && git clone --quiet "$url" "$target" 2>/dev/null; then
+      if [[ -n "$want" ]] && git clone --quiet "$url" "$target" 2>/dev/null; then
         echo "    ! branch '$branch' not found — cloned default branch instead"
         FAILED_REPOS+=("$name (branch '$branch' missing, on default)")
         failed=$((failed + 1))

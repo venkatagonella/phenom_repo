@@ -1,9 +1,9 @@
 {
- "gap": true,
+ "gap": false,
  "isNew": true,
  "chartType": "weeks-months",
  "chartUnit": "K",
- "metricLabel": "Active recruiters (K)",
+ "metricLabel": "Active CRM users (K)",
  "weekLabels": [
   "W43",
   "W44",
@@ -32,315 +32,376 @@
   "All": {
    "cy": {
     "weeks": [
-     9.2,
-     9.4,
-     9.2,
-     9.5,
-     9.6,
-     9.5
+     19.4,
+     19.3,
+     19.3,
+     19.2,
+     19.2,
+     18.0
     ],
     "months": [
-     12.7,
-     13,
-     13.3,
-     13.5,
-     13.7,
-     13.9,
-     14.2,
-     14.4,
-     14.7,
-     14.8,
-     15.1,
-     15.3
+     16.8,
+     18.2,
+     19.2,
+     20.0,
+     21.0,
+     21.8,
+     21.6,
+     22.3,
+     22.7,
+     24.0,
+     24.6,
+     23.9
     ]
    },
    "py": {
     "weeks": [
-     8.3,
-     8.5,
-     8.3,
-     8.6,
-     8.6,
-     8.6
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
     ],
     "months": [
-     11.4,
-     11.7,
-     12,
-     12.2,
-     12.3,
-     12.5,
-     12.8,
-     13,
-     13.2,
-     13.3,
-     13.6,
-     13.8
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
     ]
    },
    "wmTables": [
     {
-     "title": "Active recruiters by persona",
-     "note": "",
+     "title": "Active CRM users",
+     "note": "Week = that week (Mon–Sun) · month = calendar month · people are unique in the period, so a month is not the sum of its weeks · Hiring teams are today's state (the ATS keeps rewriting them, even on closed jobs), so hiring-team counts for older months are understated, more so the further back; the total does not depend on hiring teams",
      "rows": [
       {
-       "label": "Recruiter",
-       "highlight": false,
+       "label": "All active CRM users",
        "weeks": [
-        5704,
-        5828,
-        5704,
-        5890,
-        5952,
-        5890
+        19427,
+        19305,
+        19329,
+        19165,
+        19204,
+        17951
        ],
        "months": [
-        7874,
-        8060,
-        8246,
-        8370,
-        8494,
-        8618,
-        8804,
-        8928,
-        9114,
-        9176,
-        9362,
-        9486
-       ]
+        16830,
+        18233,
+        19247,
+        20017,
+        20972,
+        21776,
+        21619,
+        22319,
+        22673,
+        24004,
+        24644,
+        23878
+       ],
+       "highlight": true,
+       "info": "People with any role in the CRM section of Service Hub who did at least one real action in Phenom in the period, such as moving a candidate or sending a message: that week (Mon–Sun) for a week, the calendar month for a month. Logins, page views and ATS sync changes do not count. Accounts with CRM bought only; each person counts once per account. This is the number on the chart and is close to what Customer Success reports."
       },
       {
-       "label": "Sourcer",
-       "highlight": false,
+       "label": "↳ Active recruiters on a hiring team",
        "weeks": [
-        1288,
-        1316,
-        1288,
-        1330,
-        1344,
-        1330
+        13532,
+        13485,
+        13554,
+        13397,
+        13451,
+        12754
        ],
        "months": [
-        1778,
-        1820,
-        1862,
-        1890,
-        1918,
-        1946,
-        1988,
-        2016,
-        2058,
-        2072,
-        2114,
-        2142
-       ]
+        10040,
+        11229,
+        11870,
+        12346,
+        12767,
+        12911,
+        13473,
+        14029,
+        14461,
+        15249,
+        16073,
+        15734
+       ],
+       "info": "Of the active CRM users, those with the Recruiter or Sourcer role on the hiring team of at least one open job (5+ applications in the last 4 weeks). Older months are understated, more so the further back: Snowflake keeps only today's hiring teams, and the ATS keeps rewriting them, even on closed jobs. The latest weeks and months are reliable."
       },
       {
-       "label": "Coordinator",
-       "highlight": false,
+       "label": "↳ Other active CRM users",
        "weeks": [
-        1196,
-        1222,
-        1196,
-        1235,
-        1248,
-        1235
+        5895,
+        5820,
+        5775,
+        5768,
+        5753,
+        5197
        ],
        "months": [
-        1651,
-        1690,
-        1729,
-        1755,
-        1781,
-        1807,
-        1846,
-        1872,
-        1911,
-        1924,
-        1963,
-        1989
-       ]
-      },
-      {
-       "label": "TA leader",
-       "highlight": false,
-       "weeks": [
-        644,
-        658,
-        644,
-        665,
-        672,
-        665
+        6790,
+        7004,
+        7377,
+        7671,
+        8205,
+        8865,
+        8146,
+        8290,
+        8212,
+        8755,
+        8571,
+        8144
        ],
-       "months": [
-        889,
-        910,
-        931,
-        945,
-        959,
-        973,
-        994,
-        1008,
-        1029,
-        1036,
-        1057,
-        1071
-       ]
-      },
-      {
-       "label": "Other recruiting roles",
-       "highlight": false,
-       "weeks": [
-        368,
-        376,
-        368,
-        380,
-        384,
-        380
-       ],
-       "months": [
-        508,
-        520,
-        532,
-        540,
-        548,
-        556,
-        568,
-        576,
-        588,
-        592,
-        604,
-        612
-       ]
+       "info": "Active CRM users who are on no open job's hiring team, for example people sourcing, working pipelines or events, or leading a team. The split for older months leans to this row, more so the further back: Snowflake keeps only today's hiring teams, and the ATS keeps rewriting them, even on closed jobs. The latest weeks and months are reliable."
       }
      ]
     },
     {
-     "title": "Active recruiters by tier",
-     "note": "",
+     "title": "Hiring-team recruiters",
+     "note": "Registered = Recruiter or Sourcer on an open job's hiring team with any CRM role in Service Hub",
+     "rows": [
+      {
+       "label": "Registered recruiters",
+       "weeks": [
+        21834,
+        21857,
+        21925,
+        21879,
+        21930,
+        21823
+       ],
+       "months": [
+        15754,
+        16630,
+        16886,
+        17427,
+        18114,
+        18442,
+        18896,
+        19288,
+        19922,
+        21115,
+        21871,
+        21815
+       ],
+       "info": "People with the Recruiter or Sourcer role on the hiring team of at least one open job who have any role in the CRM section of Service Hub (matched on email). Older months are understated, more so the further back: Snowflake keeps only today's hiring teams, and the ATS keeps rewriting them, even on closed jobs. The latest weeks and months are reliable."
+      },
+      {
+       "label": "↳ Used CRM in the last 12 months",
+       "weeks": [
+        19015,
+        19068,
+        19139,
+        19125,
+        19210,
+        19117
+       ],
+       "months": [
+        12998,
+        13832,
+        14310,
+        14775,
+        15322,
+        15698,
+        16269,
+        16797,
+        17487,
+        18157,
+        19079,
+        19127
+       ],
+       "info": "Registered recruiters who did at least one real action in Phenom in the 12 months up to the end of the period. This is the base for adoption: today's roles applied to old months would count people who only got access later. Older months are understated, more so the further back: Snowflake keeps only today's hiring teams, and the ATS keeps rewriting them, even on closed jobs. The latest weeks and months are reliable."
+      },
+      {
+       "label": "Active recruiters",
+       "weeks": [
+        13532,
+        13485,
+        13554,
+        13397,
+        13451,
+        12754
+       ],
+       "months": [
+        10040,
+        11229,
+        11870,
+        12346,
+        12767,
+        12911,
+        13473,
+        14029,
+        14461,
+        15249,
+        16073,
+        15734
+       ],
+       "info": "Registered recruiters with at least one real action in Phenom in the period (same as the hiring-team row above). Older months are understated, more so the further back: Snowflake keeps only today's hiring teams, and the ATS keeps rewriting them, even on closed jobs. The latest weeks and months are reliable."
+      },
+      {
+       "label": "Active ÷ registered (%)",
+       "weeks": [
+        71.2,
+        70.7,
+        70.8,
+        70.0,
+        70.0,
+        66.7
+       ],
+       "months": [
+        77.2,
+        81.2,
+        82.9,
+        83.6,
+        83.3,
+        82.2,
+        82.8,
+        83.5,
+        82.7,
+        84.0,
+        84.2,
+        82.3
+       ],
+       "fmt": "%",
+       "highlight": true,
+       "info": "Active recruiters ÷ registered recruiters who used CRM in the last 12 months (same base as account adoption on Active Accounts)."
+      }
+     ]
+    },
+    {
+     "title": "By tier — active ÷ registered recruiters (%)",
+     "note": "Tier at the end of the period",
      "rows": [
       {
        "label": "Elite",
-       "highlight": false,
        "weeks": [
-        2484,
-        2538,
-        2484,
-        2565,
-        2592,
-        2565
+        71.7,
+        71.3,
+        71.5,
+        70.6,
+        70.6,
+        68.1
        ],
        "months": [
-        3429,
-        3510,
-        3591,
-        3645,
-        3699,
-        3753,
-        3834,
-        3888,
-        3969,
-        3996,
-        4077,
-        4131
-       ]
+        77.5,
+        81.8,
+        83.8,
+        84.8,
+        84.6,
+        83.6,
+        84.3,
+        84.6,
+        83.7,
+        84.8,
+        84.9,
+        82.9
+       ],
+       "fmt": "%"
       },
       {
        "label": "Enterprise",
-       "highlight": false,
        "weeks": [
-        3312,
-        3384,
-        3312,
-        3420,
-        3456,
-        3420
+        71.5,
+        70.9,
+        71.0,
+        70.4,
+        70.4,
+        66.1
        ],
        "months": [
-        4572,
-        4680,
-        4788,
-        4860,
-        4932,
-        5004,
-        5112,
-        5184,
-        5292,
-        5328,
-        5436,
-        5508
-       ]
+        78.7,
+        82.5,
+        83.6,
+        83.8,
+        82.6,
+        81.0,
+        80.9,
+        82.3,
+        82.5,
+        83.6,
+        83.8,
+        81.8
+       ],
+       "fmt": "%"
       },
       {
        "label": "Strategic Majors",
-       "highlight": false,
        "weeks": [
-        1104,
-        1128,
-        1104,
-        1140,
-        1152,
-        1140
+        68.0,
+        68.2,
+        66.8,
+        67.7,
+        66.5,
+        61.1
        ],
        "months": [
-        1524,
-        1560,
-        1596,
-        1620,
-        1644,
-        1668,
-        1704,
-        1728,
-        1764,
-        1776,
-        1812,
-        1836
-       ]
+        76.5,
+        80.1,
+        81.0,
+        79.5,
+        80.9,
+        78.5,
+        79.1,
+        80.0,
+        78.6,
+        80.0,
+        80.8,
+        79.3
+       ],
+       "fmt": "%"
       },
       {
        "label": "Majors",
-       "highlight": false,
        "weeks": [
-        2300,
-        2350,
-        2300,
-        2375,
-        2400,
-        2375
+        69.3,
+        68.2,
+        69.2,
+        67.2,
+        68.3,
+        65.1
        ],
        "months": [
-        3175,
-        3250,
-        3325,
-        3375,
-        3425,
-        3475,
-        3550,
-        3600,
-        3675,
-        3700,
-        3775,
-        3825
-       ]
+        75.1,
+        75.2,
+        78.0,
+        77.2,
+        78.4,
+        78.3,
+        79.3,
+        80.3,
+        79.2,
+        82.7,
+        84.5,
+        82.9
+       ],
+       "fmt": "%"
       }
      ]
     }
    ],
    "rankTables": [
     {
-     "title": "Top 5 customers — growth in active recruiters",
+     "title": "Top 5 customers — growth in active CRM users, Oct → Nov",
      "columns": [
       {
        "label": "Customer"
       },
       {
-       "label": "Industry"
+       "label": "Tier"
       },
       {
-       "label": "Active recruiters · Oct"
+       "label": "Active CRM users · Oct"
       },
       {
-       "label": "Active recruiters · Nov"
+       "label": "Active CRM users · Nov"
       },
       {
        "label": "Change",
@@ -354,60 +415,60 @@
      "rows": [
       [
        "Customer A",
-       "Tech / IT Services",
-       2140,
-       2386,
-       246,
-       11.5
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
        "Customer B",
-       "Manufacturing",
-       612,
-       744,
-       132,
-       21.6
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
        "Customer C",
-       "Utilities",
-       188,
-       251,
-       63,
-       33.5
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
        "Customer D",
-       "Finserv",
-       402,
-       458,
-       56,
-       13.9
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
        "Customer E",
-       "Retail",
-       1310,
-       1362,
-       52,
-       4
+       "-",
+       null,
+       null,
+       null,
+       null
       ]
      ]
     },
     {
-     "title": "Bottom 5 customers — decline in active recruiters",
+     "title": "Bottom 5 customers — decline in active CRM users, Oct → Nov",
      "columns": [
       {
        "label": "Customer"
       },
       {
-       "label": "Industry"
+       "label": "Tier"
       },
       {
-       "label": "Active recruiters · Oct"
+       "label": "Active CRM users · Oct"
       },
       {
-       "label": "Active recruiters · Nov"
+       "label": "Active CRM users · Nov"
       },
       {
        "label": "Change",
@@ -420,44 +481,44 @@
      ],
      "rows": [
       [
-       "Customer F",
-       "Finserv",
-       890,
-       612,
-       -278,
-       -31.2
+       "Customer A",
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
-       "Customer G",
-       "Education",
-       486,
-       301,
-       -185,
-       -38.1
+       "Customer B",
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
-       "Customer H",
-       "Logistics / Supply Chain",
-       475,
-       401,
-       -74,
-       -15.6
+       "Customer C",
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
-       "Customer I",
-       "Retail",
-       236,
-       198,
-       -38,
-       -16.1
+       "Customer D",
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
-       "Customer J",
-       "Food, Beverage & Tobacco",
-       154,
-       131,
-       -23,
-       -14.9
+       "Customer E",
+       "-",
+       null,
+       null,
+       null,
+       null
       ]
      ]
     }
@@ -466,315 +527,376 @@
   "Phenom x ATS": {
    "cy": {
     "weeks": [
-     8.1,
-     8.27,
-     8.1,
-     8.36,
-     8.45,
-     8.36
+     17.6,
+     17.5,
+     17.5,
+     17.4,
+     17.4,
+     16.2
     ],
     "months": [
-     11.18,
-     11.44,
-     11.7,
-     11.88,
-     12.06,
-     12.23,
-     12.5,
-     12.67,
-     12.94,
-     13.02,
-     13.29,
-     13.46
+     15.9,
+     17.0,
+     17.8,
+     18.6,
+     19.4,
+     20.1,
+     19.9,
+     20.6,
+     20.7,
+     21.9,
+     22.5,
+     21.7
     ]
    },
    "py": {
     "weeks": [
-     7.3,
-     7.48,
-     7.3,
-     7.57,
-     7.57,
-     7.57
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
     ],
     "months": [
-     10.03,
-     10.3,
-     10.56,
-     10.74,
-     10.82,
-     11,
-     11.26,
-     11.44,
-     11.62,
-     11.7,
-     11.97,
-     12.14
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
     ]
    },
    "wmTables": [
     {
-     "title": "Active recruiters by persona",
-     "note": "",
+     "title": "Active CRM users",
+     "note": "Week = that week (Mon–Sun) · month = calendar month · people are unique in the period, so a month is not the sum of its weeks · Hiring teams are today's state (the ATS keeps rewriting them, even on closed jobs), so hiring-team counts for older months are understated, more so the further back; the total does not depend on hiring teams",
      "rows": [
       {
-       "label": "Recruiter",
-       "highlight": false,
+       "label": "All active CRM users",
        "weeks": [
-        4939,
-        5046,
-        4939,
-        5100,
-        5153,
-        5100
+        17644,
+        17471,
+        17502,
+        17384,
+        17382,
+        16204
        ],
        "months": [
-        6817,
-        6978,
-        7139,
-        7247,
-        7354,
-        7462,
-        7623,
-        7730,
-        7891,
-        7945,
-        8106,
-        8213
-       ]
+        15854,
+        17035,
+        17831,
+        18601,
+        19435,
+        20086,
+        19928,
+        20568,
+        20738,
+        21936,
+        22518,
+        21736
+       ],
+       "highlight": true,
+       "info": "People with any role in the CRM section of Service Hub who did at least one real action in Phenom in the period, such as moving a candidate or sending a message: that week (Mon–Sun) for a week, the calendar month for a month. Logins, page views and ATS sync changes do not count. Accounts with CRM bought only; each person counts once per account. This is the number on the chart and is close to what Customer Success reports."
       },
       {
-       "label": "Sourcer",
-       "highlight": false,
+       "label": "↳ Active recruiters on a hiring team",
        "weeks": [
-        1214,
-        1241,
-        1214,
-        1254,
-        1267,
-        1254
+        12383,
+        12319,
+        12382,
+        12228,
+        12271,
+        11599
        ],
        "months": [
-        1676,
-        1716,
-        1756,
-        1782,
-        1808,
-        1835,
-        1874,
-        1901,
-        1940,
-        1954,
-        1993,
-        2020
-       ]
+        9597,
+        10674,
+        11221,
+        11677,
+        12063,
+        12153,
+        12674,
+        13202,
+        13354,
+        14049,
+        14808,
+        14452
+       ],
+       "info": "Of the active CRM users, those with the Recruiter or Sourcer role on the hiring team of at least one open job (5+ applications in the last 4 weeks). Older months are understated, more so the further back: Snowflake keeps only today's hiring teams, and the ATS keeps rewriting them, even on closed jobs. The latest weeks and months are reliable."
       },
       {
-       "label": "Coordinator",
-       "highlight": false,
+       "label": "↳ Other active CRM users",
        "weeks": [
-        1052,
-        1075,
-        1052,
-        1087,
-        1098,
-        1087
+        5261,
+        5152,
+        5120,
+        5156,
+        5111,
+        4605
        ],
        "months": [
-        1453,
-        1487,
-        1522,
-        1544,
-        1567,
-        1590,
-        1624,
-        1647,
-        1682,
-        1693,
-        1727,
-        1750
-       ]
-      },
-      {
-       "label": "TA leader",
-       "highlight": false,
-       "weeks": [
-        567,
-        579,
-        567,
-        585,
-        591,
-        585
+        6257,
+        6361,
+        6610,
+        6924,
+        7372,
+        7933,
+        7254,
+        7366,
+        7384,
+        7887,
+        7710,
+        7284
        ],
-       "months": [
-        782,
-        801,
-        819,
-        832,
-        844,
-        856,
-        875,
-        887,
-        906,
-        912,
-        930,
-        942
-       ]
-      },
-      {
-       "label": "Other recruiting roles",
-       "highlight": false,
-       "weeks": [
-        324,
-        331,
-        324,
-        334,
-        339,
-        334
-       ],
-       "months": [
-        448,
-        458,
-        468,
-        475,
-        483,
-        489,
-        500,
-        507,
-        517,
-        520,
-        532,
-        539
-       ]
+       "info": "Active CRM users who are on no open job's hiring team, for example people sourcing, working pipelines or events, or leading a team. The split for older months leans to this row, more so the further back: Snowflake keeps only today's hiring teams, and the ATS keeps rewriting them, even on closed jobs. The latest weeks and months are reliable."
       }
      ]
     },
     {
-     "title": "Active recruiters by tier",
-     "note": "",
+     "title": "Hiring-team recruiters",
+     "note": "Registered = Recruiter or Sourcer on an open job's hiring team with any CRM role in Service Hub",
+     "rows": [
+      {
+       "label": "Registered recruiters",
+       "weeks": [
+        20386,
+        20412,
+        20457,
+        20412,
+        20456,
+        20340
+       ],
+       "months": [
+        15213,
+        15842,
+        16063,
+        16572,
+        17211,
+        17487,
+        17888,
+        18272,
+        18632,
+        19738,
+        20425,
+        20335
+       ],
+       "info": "People with the Recruiter or Sourcer role on the hiring team of at least one open job who have any role in the CRM section of Service Hub (matched on email). Older months are understated, more so the further back: Snowflake keeps only today's hiring teams, and the ATS keeps rewriting them, even on closed jobs. The latest weeks and months are reliable."
+      },
+      {
+       "label": "↳ Used CRM in the last 12 months",
+       "weeks": [
+        17608,
+        17662,
+        17712,
+        17696,
+        17774,
+        17670
+       ],
+       "months": [
+        12506,
+        13185,
+        13576,
+        14009,
+        14507,
+        14826,
+        15338,
+        15855,
+        16260,
+        16824,
+        17671,
+        17683
+       ],
+       "info": "Registered recruiters who did at least one real action in Phenom in the 12 months up to the end of the period. This is the base for adoption: today's roles applied to old months would count people who only got access later. Older months are understated, more so the further back: Snowflake keeps only today's hiring teams, and the ATS keeps rewriting them, even on closed jobs. The latest weeks and months are reliable."
+      },
+      {
+       "label": "Active recruiters",
+       "weeks": [
+        12383,
+        12319,
+        12382,
+        12228,
+        12271,
+        11599
+       ],
+       "months": [
+        9597,
+        10674,
+        11221,
+        11677,
+        12063,
+        12153,
+        12674,
+        13202,
+        13354,
+        14049,
+        14808,
+        14452
+       ],
+       "info": "Registered recruiters with at least one real action in Phenom in the period (same as the hiring-team row above). Older months are understated, more so the further back: Snowflake keeps only today's hiring teams, and the ATS keeps rewriting them, even on closed jobs. The latest weeks and months are reliable."
+      },
+      {
+       "label": "Active ÷ registered (%)",
+       "weeks": [
+        70.3,
+        69.7,
+        69.9,
+        69.1,
+        69.0,
+        65.6
+       ],
+       "months": [
+        76.7,
+        81.0,
+        82.7,
+        83.4,
+        83.2,
+        82.0,
+        82.6,
+        83.3,
+        82.1,
+        83.5,
+        83.8,
+        81.7
+       ],
+       "fmt": "%",
+       "highlight": true,
+       "info": "Active recruiters ÷ registered recruiters who used CRM in the last 12 months (same base as account adoption on Active Accounts)."
+      }
+     ]
+    },
+    {
+     "title": "By tier — active ÷ registered recruiters (%)",
+     "note": "Tier at the end of the period",
      "rows": [
       {
        "label": "Elite",
-       "highlight": false,
        "weeks": [
-        2267,
-        2316,
-        2267,
-        2341,
-        2365,
-        2341
+        71.6,
+        71.2,
+        71.5,
+        70.4,
+        70.5,
+        68.0
        ],
        "months": [
-        3129,
-        3203,
-        3277,
-        3326,
-        3376,
-        3425,
-        3499,
-        3548,
-        3622,
-        3647,
-        3721,
-        3770
-       ]
+        77.5,
+        81.8,
+        83.7,
+        84.7,
+        84.6,
+        83.6,
+        84.3,
+        84.6,
+        83.6,
+        84.8,
+        84.8,
+        82.9
+       ],
+       "fmt": "%"
       },
       {
        "label": "Enterprise",
-       "highlight": false,
        "weeks": [
-        2915,
-        2978,
-        2915,
-        3010,
-        3041,
-        3010
+        70.0,
+        69.1,
+        69.3,
+        68.6,
+        68.5,
+        63.9
        ],
        "months": [
-        4023,
-        4118,
-        4213,
-        4277,
-        4340,
-        4404,
-        4499,
-        4562,
-        4657,
-        4689,
-        4784,
-        4847
-       ]
+        78.1,
+        82.2,
+        83.3,
+        83.5,
+        82.2,
+        80.3,
+        80.6,
+        82.2,
+        81.2,
+        82.8,
+        83.2,
+        80.8
+       ],
+       "fmt": "%"
       },
       {
        "label": "Strategic Majors",
-       "highlight": false,
        "weeks": [
-        972,
-        993,
-        972,
-        1003,
-        1014,
-        1003
+        63.5,
+        62.9,
+        61.5,
+        62.8,
+        61.1,
+        54.3
        ],
        "months": [
-        1341,
-        1373,
-        1404,
-        1426,
-        1447,
-        1468,
-        1500,
-        1521,
-        1552,
-        1563,
-        1595,
-        1616
-       ]
+        69.9,
+        75.4,
+        76.9,
+        75.6,
+        77.6,
+        77.0,
+        77.8,
+        77.3,
+        75.6,
+        77.2,
+        78.3,
+        76.3
+       ],
+       "fmt": "%"
       },
       {
        "label": "Majors",
-       "highlight": false,
        "weeks": [
-        1942,
-        1985,
-        1942,
-        2006,
-        2028,
-        2006
+        66.0,
+        64.6,
+        65.7,
+        64.3,
+        64.6,
+        60.7
        ],
        "months": [
-        2683,
-        2746,
-        2810,
-        2851,
-        2893,
-        2935,
-        2998,
-        3041,
-        3105,
-        3125,
-        3188,
-        3231
-       ]
+        74.9,
+        75.9,
+        78.4,
+        78.2,
+        79.8,
+        76.9,
+        77.6,
+        78.9,
+        76.6,
+        79.8,
+        82.3,
+        80.4
+       ],
+       "fmt": "%"
       }
      ]
     }
    ],
    "rankTables": [
     {
-     "title": "Top 5 customers — growth in active recruiters",
+     "title": "Top 5 customers — growth in active CRM users, Oct → Nov",
      "columns": [
       {
        "label": "Customer"
       },
       {
-       "label": "Industry"
+       "label": "Tier"
       },
       {
-       "label": "Active recruiters · Oct"
+       "label": "Active CRM users · Oct"
       },
       {
-       "label": "Active recruiters · Nov"
+       "label": "Active CRM users · Nov"
       },
       {
        "label": "Change",
@@ -788,60 +910,60 @@
      "rows": [
       [
        "Customer A",
-       "Tech / IT Services",
-       2140,
-       2386,
-       246,
-       11.5
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
        "Customer B",
-       "Manufacturing",
-       612,
-       744,
-       132,
-       21.6
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
        "Customer C",
-       "Utilities",
-       188,
-       251,
-       63,
-       33.5
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
        "Customer D",
-       "Finserv",
-       402,
-       458,
-       56,
-       13.9
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
        "Customer E",
-       "Retail",
-       1310,
-       1362,
-       52,
-       4
+       "-",
+       null,
+       null,
+       null,
+       null
       ]
      ]
     },
     {
-     "title": "Bottom 5 customers — decline in active recruiters",
+     "title": "Bottom 5 customers — decline in active CRM users, Oct → Nov",
      "columns": [
       {
        "label": "Customer"
       },
       {
-       "label": "Industry"
+       "label": "Tier"
       },
       {
-       "label": "Active recruiters · Oct"
+       "label": "Active CRM users · Oct"
       },
       {
-       "label": "Active recruiters · Nov"
+       "label": "Active CRM users · Nov"
       },
       {
        "label": "Change",
@@ -854,44 +976,44 @@
      ],
      "rows": [
       [
-       "Customer F",
-       "Finserv",
-       890,
-       612,
-       -278,
-       -31.2
+       "Customer A",
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
-       "Customer G",
-       "Education",
-       486,
-       301,
-       -185,
-       -38.1
+       "Customer B",
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
-       "Customer H",
-       "Logistics / Supply Chain",
-       475,
-       401,
-       -74,
-       -15.6
+       "Customer C",
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
-       "Customer I",
-       "Retail",
-       236,
-       198,
-       -38,
-       -16.1
+       "Customer D",
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
-       "Customer J",
-       "Food, Beverage & Tobacco",
-       154,
-       131,
-       -23,
-       -14.9
+       "Customer E",
+       "-",
+       null,
+       null,
+       null,
+       null
       ]
      ]
     }
@@ -900,315 +1022,376 @@
   "Phenom Hire": {
    "cy": {
     "weeks": [
-     1.1,
-     1.13,
-     1.1,
-     1.14,
-     1.15,
-     1.14
+     1.8,
+     1.8,
+     1.8,
+     1.8,
+     1.8,
+     1.7
     ],
     "months": [
-     1.52,
-     1.56,
-     1.6,
-     1.62,
-     1.64,
-     1.67,
+     1.0,
+     1.2,
+     1.4,
+     1.4,
+     1.5,
      1.7,
-     1.73,
-     1.76,
-     1.78,
-     1.81,
-     1.84
+     1.7,
+     1.8,
+     1.9,
+     2.1,
+     2.1,
+     2.1
     ]
    },
    "py": {
     "weeks": [
-     1,
-     1.02,
-     1,
-     1.03,
-     1.03,
-     1.03
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
     ],
     "months": [
-     1.37,
-     1.4,
-     1.44,
-     1.46,
-     1.48,
-     1.5,
-     1.54,
-     1.56,
-     1.58,
-     1.6,
-     1.63,
-     1.66
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
     ]
    },
    "wmTables": [
     {
-     "title": "Active recruiters by persona",
-     "note": "",
+     "title": "Active CRM users",
+     "note": "Week = that week (Mon–Sun) · month = calendar month · people are unique in the period, so a month is not the sum of its weeks · Hiring teams are today's state (the ATS keeps rewriting them, even on closed jobs), so hiring-team counts for older months are understated, more so the further back; the total does not depend on hiring teams",
      "rows": [
       {
-       "label": "Recruiter",
-       "highlight": false,
+       "label": "All active CRM users",
        "weeks": [
-        751,
-        767,
-        751,
-        775,
-        783,
-        775
+        1783,
+        1834,
+        1827,
+        1781,
+        1822,
+        1747
        ],
        "months": [
-        1036,
-        1061,
-        1085,
-        1102,
-        1118,
-        1134,
-        1159,
-        1175,
+        976,
+        1198,
+        1416,
+        1416,
+        1537,
+        1690,
+        1691,
+        1751,
+        1935,
+        2068,
+        2126,
+        2142
+       ],
+       "highlight": true,
+       "info": "People with any role in the CRM section of Service Hub who did at least one real action in Phenom in the period, such as moving a candidate or sending a message: that week (Mon–Sun) for a week, the calendar month for a month. Logins, page views and ATS sync changes do not count. Accounts with CRM bought only; each person counts once per account. This is the number on the chart and is close to what Customer Success reports."
+      },
+      {
+       "label": "↳ Active recruiters on a hiring team",
+       "weeks": [
+        1149,
+        1166,
+        1172,
+        1169,
+        1180,
+        1155
+       ],
+       "months": [
+        443,
+        555,
+        649,
+        669,
+        704,
+        758,
+        799,
+        827,
+        1107,
         1200,
-        1208,
-        1232,
-        1248
-       ]
+        1265,
+        1282
+       ],
+       "info": "Of the active CRM users, those with the Recruiter or Sourcer role on the hiring team of at least one open job (5+ applications in the last 4 weeks). Older months are understated, more so the further back: Snowflake keeps only today's hiring teams, and the ATS keeps rewriting them, even on closed jobs. The latest weeks and months are reliable."
       },
       {
-       "label": "Sourcer",
-       "highlight": false,
+       "label": "↳ Other active CRM users",
        "weeks": [
-        88,
-        90,
-        88,
-        91,
-        92,
-        91
+        634,
+        668,
+        655,
+        612,
+        642,
+        592
        ],
        "months": [
-        122,
-        125,
-        128,
-        130,
-        132,
-        133,
-        136,
-        138,
-        141,
-        142,
-        145,
-        147
-       ]
-      },
-      {
-       "label": "Coordinator",
-       "highlight": false,
-       "weeks": [
-        166,
-        169,
-        166,
-        171,
-        173,
-        171
+        533,
+        643,
+        767,
+        747,
+        833,
+        932,
+        892,
+        924,
+        828,
+        868,
+        861,
+        860
        ],
-       "months": [
-        229,
-        234,
-        239,
-        243,
-        247,
-        250,
-        256,
-        259,
-        265,
-        266,
-        272,
-        275
-       ]
-      },
-      {
-       "label": "TA leader",
-       "highlight": false,
-       "weeks": [
-        66,
-        68,
-        66,
-        68,
-        69,
-        68
-       ],
-       "months": [
-        91,
-        94,
-        96,
-        97,
-        99,
-        100,
-        102,
-        104,
-        106,
-        107,
-        109,
-        110
-       ]
-      },
-      {
-       "label": "Other recruiting roles",
-       "highlight": false,
-       "weeks": [
-        33,
-        34,
-        33,
-        35,
-        35,
-        35
-       ],
-       "months": [
-        46,
-        46,
-        48,
-        48,
-        48,
-        51,
-        51,
-        52,
-        52,
-        53,
-        54,
-        56
-       ]
+       "info": "Active CRM users who are on no open job's hiring team, for example people sourcing, working pipelines or events, or leading a team. The split for older months leans to this row, more so the further back: Snowflake keeps only today's hiring teams, and the ATS keeps rewriting them, even on closed jobs. The latest weeks and months are reliable."
       }
      ]
     },
     {
-     "title": "Active recruiters by tier",
-     "note": "",
+     "title": "Hiring-team recruiters",
+     "note": "Registered = Recruiter or Sourcer on an open job's hiring team with any CRM role in Service Hub",
+     "rows": [
+      {
+       "label": "Registered recruiters",
+       "weeks": [
+        1448,
+        1445,
+        1468,
+        1467,
+        1474,
+        1483
+       ],
+       "months": [
+        541,
+        788,
+        823,
+        855,
+        903,
+        955,
+        1008,
+        1016,
+        1290,
+        1377,
+        1446,
+        1480
+       ],
+       "info": "People with the Recruiter or Sourcer role on the hiring team of at least one open job who have any role in the CRM section of Service Hub (matched on email). Older months are understated, more so the further back: Snowflake keeps only today's hiring teams, and the ATS keeps rewriting them, even on closed jobs. The latest weeks and months are reliable."
+      },
+      {
+       "label": "↳ Used CRM in the last 12 months",
+       "weeks": [
+        1407,
+        1406,
+        1427,
+        1429,
+        1436,
+        1447
+       ],
+       "months": [
+        492,
+        647,
+        734,
+        766,
+        815,
+        872,
+        931,
+        942,
+        1227,
+        1333,
+        1408,
+        1444
+       ],
+       "info": "Registered recruiters who did at least one real action in Phenom in the 12 months up to the end of the period. This is the base for adoption: today's roles applied to old months would count people who only got access later. Older months are understated, more so the further back: Snowflake keeps only today's hiring teams, and the ATS keeps rewriting them, even on closed jobs. The latest weeks and months are reliable."
+      },
+      {
+       "label": "Active recruiters",
+       "weeks": [
+        1149,
+        1166,
+        1172,
+        1169,
+        1180,
+        1155
+       ],
+       "months": [
+        443,
+        555,
+        649,
+        669,
+        704,
+        758,
+        799,
+        827,
+        1107,
+        1200,
+        1265,
+        1282
+       ],
+       "info": "Registered recruiters with at least one real action in Phenom in the period (same as the hiring-team row above). Older months are understated, more so the further back: Snowflake keeps only today's hiring teams, and the ATS keeps rewriting them, even on closed jobs. The latest weeks and months are reliable."
+      },
+      {
+       "label": "Active ÷ registered (%)",
+       "weeks": [
+        81.7,
+        82.9,
+        82.1,
+        81.8,
+        82.2,
+        79.8
+       ],
+       "months": [
+        90.0,
+        85.8,
+        88.4,
+        87.3,
+        86.4,
+        86.9,
+        85.8,
+        87.8,
+        90.2,
+        90.0,
+        89.8,
+        88.8
+       ],
+       "fmt": "%",
+       "highlight": true,
+       "info": "Active recruiters ÷ registered recruiters who used CRM in the last 12 months (same base as account adoption on Active Accounts)."
+      }
+     ]
+    },
+    {
+     "title": "By tier — active ÷ registered recruiters (%)",
+     "note": "Tier at the end of the period",
      "rows": [
       {
        "label": "Elite",
-       "highlight": false,
        "weeks": [
-        199,
-        203,
-        199,
-        205,
-        207,
-        205
+        75.7,
+        75.8,
+        74.9,
+        76.2,
+        74.2,
+        69.5
        ],
        "months": [
-        274,
-        281,
-        287,
-        292,
-        296,
-        300,
-        307,
-        311,
-        318,
-        320,
-        326,
-        330
-       ]
+        0.0,
+        79.3,
+        87.1,
+        89.3,
+        86.7,
+        85.2,
+        85.5,
+        87.7,
+        87.0,
+        86.1,
+        89.0,
+        83.1
+       ],
+       "fmt": "%"
       },
       {
        "label": "Enterprise",
-       "highlight": false,
        "weeks": [
-        408,
-        417,
-        408,
-        422,
-        426,
-        422
+        82.6,
+        83.5,
+        83.2,
+        83.3,
+        83.9,
+        81.9
        ],
        "months": [
-        564,
-        577,
-        591,
-        599,
-        608,
-        617,
-        630,
-        639,
-        653,
-        657,
-        670,
-        679
-       ]
+        96.6,
+        94.3,
+        91.9,
+        90.4,
+        90.6,
+        92.3,
+        85.2,
+        83.7,
+        91.7,
+        90.0,
+        88.5,
+        89.5
+       ],
+       "fmt": "%"
       },
       {
        "label": "Strategic Majors",
-       "highlight": false,
        "weeks": [
-        99,
-        102,
-        99,
-        103,
-        104,
-        103
+        82.1,
+        85.3,
+        84.1,
+        83.7,
+        84.0,
+        82.5
        ],
        "months": [
-        137,
-        140,
-        144,
-        146,
-        148,
-        150,
-        153,
-        156,
-        159,
-        160,
-        163,
-        165
-       ]
+        95.4,
+        94.6,
+        94.5,
+        92.8,
+        92.2,
+        82.6,
+        82.6,
+        87.7,
+        87.4,
+        88.3,
+        89.1,
+        88.9
+       ],
+       "fmt": "%"
       },
       {
        "label": "Majors",
-       "highlight": false,
        "weeks": [
-        398,
-        406,
-        398,
-        410,
-        415,
-        410
+        86.8,
+        87.4,
+        86.5,
+        80.4,
+        85.2,
+        85.2
        ],
        "months": [
-        549,
-        562,
-        574,
-        583,
-        592,
-        601,
-        614,
-        622,
-        634,
-        639,
-        653,
-        662
-       ]
+        75.9,
+        71.0,
+        76.0,
+        71.6,
+        70.9,
+        93.5,
+        95.2,
+        93.1,
+        96.7,
+        98.7,
+        95.6,
+        94.2
+       ],
+       "fmt": "%"
       }
      ]
     }
    ],
    "rankTables": [
     {
-     "title": "Top 5 customers — growth in active recruiters",
+     "title": "Top 5 customers — growth in active CRM users, Oct → Nov",
      "columns": [
       {
        "label": "Customer"
       },
       {
-       "label": "Industry"
+       "label": "Tier"
       },
       {
-       "label": "Active recruiters · Oct"
+       "label": "Active CRM users · Oct"
       },
       {
-       "label": "Active recruiters · Nov"
+       "label": "Active CRM users · Nov"
       },
       {
        "label": "Change",
@@ -1221,61 +1404,61 @@
      ],
      "rows": [
       [
-       "Phenom Hire customer A",
-       "Healthcare",
-       210,
-       262,
-       52,
-       24.8
+       "Customer A",
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
-       "Phenom Hire customer B",
-       "Retail",
-       148,
-       181,
-       33,
-       22.3
+       "Customer B",
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
-       "Phenom Hire customer C",
-       "Hospitality",
-       96,
-       121,
-       25,
-       26
+       "Customer C",
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
-       "Phenom Hire customer D",
-       "Manufacturing",
-       74,
-       92,
-       18,
-       24.3
+       "Customer D",
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
-       "Phenom Hire customer E",
-       "Finserv",
-       61,
-       72,
-       11,
-       18
+       "Customer E",
+       "-",
+       null,
+       null,
+       null,
+       null
       ]
      ]
     },
     {
-     "title": "Bottom 5 customers — decline in active recruiters",
+     "title": "Bottom 5 customers — decline in active CRM users, Oct → Nov",
      "columns": [
       {
        "label": "Customer"
       },
       {
-       "label": "Industry"
+       "label": "Tier"
       },
       {
-       "label": "Active recruiters · Oct"
+       "label": "Active CRM users · Oct"
       },
       {
-       "label": "Active recruiters · Nov"
+       "label": "Active CRM users · Nov"
       },
       {
        "label": "Change",
@@ -1288,44 +1471,44 @@
      ],
      "rows": [
       [
-       "Phenom Hire customer F",
-       "Retail",
-       188,
-       151,
-       -37,
-       -19.7
+       "Customer A",
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
-       "Phenom Hire customer G",
-       "Healthcare",
-       122,
-       101,
-       -21,
-       -17.2
+       "Customer B",
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
-       "Phenom Hire customer H",
-       "Logistics / Supply Chain",
-       66,
-       52,
-       -14,
-       -21.2
+       "Customer C",
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
-       "Phenom Hire customer I",
-       "Education",
-       41,
-       33,
-       -8,
-       -19.5
+       "Customer D",
+       "-",
+       null,
+       null,
+       null,
+       null
       ],
       [
-       "Phenom Hire customer J",
-       "Commercial Services",
-       29,
-       24,
-       -5,
-       -17.2
+       "Customer E",
+       "-",
+       null,
+       null,
+       null,
+       null
       ]
      ]
     }
@@ -1334,315 +1517,376 @@
  },
  "cy": {
   "weeks": [
-   9.2,
-   9.4,
-   9.2,
-   9.5,
-   9.6,
-   9.5
+   19.4,
+   19.3,
+   19.3,
+   19.2,
+   19.2,
+   18.0
   ],
   "months": [
-   12.7,
-   13,
-   13.3,
-   13.5,
-   13.7,
-   13.9,
-   14.2,
-   14.4,
-   14.7,
-   14.8,
-   15.1,
-   15.3
+   16.8,
+   18.2,
+   19.2,
+   20.0,
+   21.0,
+   21.8,
+   21.6,
+   22.3,
+   22.7,
+   24.0,
+   24.6,
+   23.9
   ]
  },
  "py": {
   "weeks": [
-   8.3,
-   8.5,
-   8.3,
-   8.6,
-   8.6,
-   8.6
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ],
   "months": [
-   11.4,
-   11.7,
-   12,
-   12.2,
-   12.3,
-   12.5,
-   12.8,
-   13,
-   13.2,
-   13.3,
-   13.6,
-   13.8
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  },
  "wmTables": [
   {
-   "title": "Active recruiters by persona",
-   "note": "",
+   "title": "Active CRM users",
+   "note": "Week = that week (Mon–Sun) · month = calendar month · people are unique in the period, so a month is not the sum of its weeks · Hiring teams are today's state (the ATS keeps rewriting them, even on closed jobs), so hiring-team counts for older months are understated, more so the further back; the total does not depend on hiring teams",
    "rows": [
     {
-     "label": "Recruiter",
-     "highlight": false,
+     "label": "All active CRM users",
      "weeks": [
-      5704,
-      5828,
-      5704,
-      5890,
-      5952,
-      5890
+      19427,
+      19305,
+      19329,
+      19165,
+      19204,
+      17951
      ],
      "months": [
-      7874,
-      8060,
-      8246,
-      8370,
-      8494,
-      8618,
-      8804,
-      8928,
-      9114,
-      9176,
-      9362,
-      9486
-     ]
+      16830,
+      18233,
+      19247,
+      20017,
+      20972,
+      21776,
+      21619,
+      22319,
+      22673,
+      24004,
+      24644,
+      23878
+     ],
+     "highlight": true,
+     "info": "People with any role in the CRM section of Service Hub who did at least one real action in Phenom in the period, such as moving a candidate or sending a message: that week (Mon–Sun) for a week, the calendar month for a month. Logins, page views and ATS sync changes do not count. Accounts with CRM bought only; each person counts once per account. This is the number on the chart and is close to what Customer Success reports."
     },
     {
-     "label": "Sourcer",
-     "highlight": false,
+     "label": "↳ Active recruiters on a hiring team",
      "weeks": [
-      1288,
-      1316,
-      1288,
-      1330,
-      1344,
-      1330
+      13532,
+      13485,
+      13554,
+      13397,
+      13451,
+      12754
      ],
      "months": [
-      1778,
-      1820,
-      1862,
-      1890,
-      1918,
-      1946,
-      1988,
-      2016,
-      2058,
-      2072,
-      2114,
-      2142
-     ]
+      10040,
+      11229,
+      11870,
+      12346,
+      12767,
+      12911,
+      13473,
+      14029,
+      14461,
+      15249,
+      16073,
+      15734
+     ],
+     "info": "Of the active CRM users, those with the Recruiter or Sourcer role on the hiring team of at least one open job (5+ applications in the last 4 weeks). Older months are understated, more so the further back: Snowflake keeps only today's hiring teams, and the ATS keeps rewriting them, even on closed jobs. The latest weeks and months are reliable."
     },
     {
-     "label": "Coordinator",
-     "highlight": false,
+     "label": "↳ Other active CRM users",
      "weeks": [
-      1196,
-      1222,
-      1196,
-      1235,
-      1248,
-      1235
+      5895,
+      5820,
+      5775,
+      5768,
+      5753,
+      5197
      ],
      "months": [
-      1651,
-      1690,
-      1729,
-      1755,
-      1781,
-      1807,
-      1846,
-      1872,
-      1911,
-      1924,
-      1963,
-      1989
-     ]
-    },
-    {
-     "label": "TA leader",
-     "highlight": false,
-     "weeks": [
-      644,
-      658,
-      644,
-      665,
-      672,
-      665
+      6790,
+      7004,
+      7377,
+      7671,
+      8205,
+      8865,
+      8146,
+      8290,
+      8212,
+      8755,
+      8571,
+      8144
      ],
-     "months": [
-      889,
-      910,
-      931,
-      945,
-      959,
-      973,
-      994,
-      1008,
-      1029,
-      1036,
-      1057,
-      1071
-     ]
-    },
-    {
-     "label": "Other recruiting roles",
-     "highlight": false,
-     "weeks": [
-      368,
-      376,
-      368,
-      380,
-      384,
-      380
-     ],
-     "months": [
-      508,
-      520,
-      532,
-      540,
-      548,
-      556,
-      568,
-      576,
-      588,
-      592,
-      604,
-      612
-     ]
+     "info": "Active CRM users who are on no open job's hiring team, for example people sourcing, working pipelines or events, or leading a team. The split for older months leans to this row, more so the further back: Snowflake keeps only today's hiring teams, and the ATS keeps rewriting them, even on closed jobs. The latest weeks and months are reliable."
     }
    ]
   },
   {
-   "title": "Active recruiters by tier",
-   "note": "",
+   "title": "Hiring-team recruiters",
+   "note": "Registered = Recruiter or Sourcer on an open job's hiring team with any CRM role in Service Hub",
+   "rows": [
+    {
+     "label": "Registered recruiters",
+     "weeks": [
+      21834,
+      21857,
+      21925,
+      21879,
+      21930,
+      21823
+     ],
+     "months": [
+      15754,
+      16630,
+      16886,
+      17427,
+      18114,
+      18442,
+      18896,
+      19288,
+      19922,
+      21115,
+      21871,
+      21815
+     ],
+     "info": "People with the Recruiter or Sourcer role on the hiring team of at least one open job who have any role in the CRM section of Service Hub (matched on email). Older months are understated, more so the further back: Snowflake keeps only today's hiring teams, and the ATS keeps rewriting them, even on closed jobs. The latest weeks and months are reliable."
+    },
+    {
+     "label": "↳ Used CRM in the last 12 months",
+     "weeks": [
+      19015,
+      19068,
+      19139,
+      19125,
+      19210,
+      19117
+     ],
+     "months": [
+      12998,
+      13832,
+      14310,
+      14775,
+      15322,
+      15698,
+      16269,
+      16797,
+      17487,
+      18157,
+      19079,
+      19127
+     ],
+     "info": "Registered recruiters who did at least one real action in Phenom in the 12 months up to the end of the period. This is the base for adoption: today's roles applied to old months would count people who only got access later. Older months are understated, more so the further back: Snowflake keeps only today's hiring teams, and the ATS keeps rewriting them, even on closed jobs. The latest weeks and months are reliable."
+    },
+    {
+     "label": "Active recruiters",
+     "weeks": [
+      13532,
+      13485,
+      13554,
+      13397,
+      13451,
+      12754
+     ],
+     "months": [
+      10040,
+      11229,
+      11870,
+      12346,
+      12767,
+      12911,
+      13473,
+      14029,
+      14461,
+      15249,
+      16073,
+      15734
+     ],
+     "info": "Registered recruiters with at least one real action in Phenom in the period (same as the hiring-team row above). Older months are understated, more so the further back: Snowflake keeps only today's hiring teams, and the ATS keeps rewriting them, even on closed jobs. The latest weeks and months are reliable."
+    },
+    {
+     "label": "Active ÷ registered (%)",
+     "weeks": [
+      71.2,
+      70.7,
+      70.8,
+      70.0,
+      70.0,
+      66.7
+     ],
+     "months": [
+      77.2,
+      81.2,
+      82.9,
+      83.6,
+      83.3,
+      82.2,
+      82.8,
+      83.5,
+      82.7,
+      84.0,
+      84.2,
+      82.3
+     ],
+     "fmt": "%",
+     "highlight": true,
+     "info": "Active recruiters ÷ registered recruiters who used CRM in the last 12 months (same base as account adoption on Active Accounts)."
+    }
+   ]
+  },
+  {
+   "title": "By tier — active ÷ registered recruiters (%)",
+   "note": "Tier at the end of the period",
    "rows": [
     {
      "label": "Elite",
-     "highlight": false,
      "weeks": [
-      2484,
-      2538,
-      2484,
-      2565,
-      2592,
-      2565
+      71.7,
+      71.3,
+      71.5,
+      70.6,
+      70.6,
+      68.1
      ],
      "months": [
-      3429,
-      3510,
-      3591,
-      3645,
-      3699,
-      3753,
-      3834,
-      3888,
-      3969,
-      3996,
-      4077,
-      4131
-     ]
+      77.5,
+      81.8,
+      83.8,
+      84.8,
+      84.6,
+      83.6,
+      84.3,
+      84.6,
+      83.7,
+      84.8,
+      84.9,
+      82.9
+     ],
+     "fmt": "%"
     },
     {
      "label": "Enterprise",
-     "highlight": false,
      "weeks": [
-      3312,
-      3384,
-      3312,
-      3420,
-      3456,
-      3420
+      71.5,
+      70.9,
+      71.0,
+      70.4,
+      70.4,
+      66.1
      ],
      "months": [
-      4572,
-      4680,
-      4788,
-      4860,
-      4932,
-      5004,
-      5112,
-      5184,
-      5292,
-      5328,
-      5436,
-      5508
-     ]
+      78.7,
+      82.5,
+      83.6,
+      83.8,
+      82.6,
+      81.0,
+      80.9,
+      82.3,
+      82.5,
+      83.6,
+      83.8,
+      81.8
+     ],
+     "fmt": "%"
     },
     {
      "label": "Strategic Majors",
-     "highlight": false,
      "weeks": [
-      1104,
-      1128,
-      1104,
-      1140,
-      1152,
-      1140
+      68.0,
+      68.2,
+      66.8,
+      67.7,
+      66.5,
+      61.1
      ],
      "months": [
-      1524,
-      1560,
-      1596,
-      1620,
-      1644,
-      1668,
-      1704,
-      1728,
-      1764,
-      1776,
-      1812,
-      1836
-     ]
+      76.5,
+      80.1,
+      81.0,
+      79.5,
+      80.9,
+      78.5,
+      79.1,
+      80.0,
+      78.6,
+      80.0,
+      80.8,
+      79.3
+     ],
+     "fmt": "%"
     },
     {
      "label": "Majors",
-     "highlight": false,
      "weeks": [
-      2300,
-      2350,
-      2300,
-      2375,
-      2400,
-      2375
+      69.3,
+      68.2,
+      69.2,
+      67.2,
+      68.3,
+      65.1
      ],
      "months": [
-      3175,
-      3250,
-      3325,
-      3375,
-      3425,
-      3475,
-      3550,
-      3600,
-      3675,
-      3700,
-      3775,
-      3825
-     ]
+      75.1,
+      75.2,
+      78.0,
+      77.2,
+      78.4,
+      78.3,
+      79.3,
+      80.3,
+      79.2,
+      82.7,
+      84.5,
+      82.9
+     ],
+     "fmt": "%"
     }
    ]
   }
  ],
  "rankTables": [
   {
-   "title": "Top 5 customers — growth in active recruiters",
+   "title": "Top 5 customers — growth in active CRM users, Oct → Nov",
    "columns": [
     {
      "label": "Customer"
     },
     {
-     "label": "Industry"
+     "label": "Tier"
     },
     {
-     "label": "Active recruiters · Oct"
+     "label": "Active CRM users · Oct"
     },
     {
-     "label": "Active recruiters · Nov"
+     "label": "Active CRM users · Nov"
     },
     {
      "label": "Change",
@@ -1656,60 +1900,60 @@
    "rows": [
     [
      "Customer A",
-     "Tech / IT Services",
-     2140,
-     2386,
-     246,
-     11.5
+     "-",
+     null,
+     null,
+     null,
+     null
     ],
     [
      "Customer B",
-     "Manufacturing",
-     612,
-     744,
-     132,
-     21.6
+     "-",
+     null,
+     null,
+     null,
+     null
     ],
     [
      "Customer C",
-     "Utilities",
-     188,
-     251,
-     63,
-     33.5
+     "-",
+     null,
+     null,
+     null,
+     null
     ],
     [
      "Customer D",
-     "Finserv",
-     402,
-     458,
-     56,
-     13.9
+     "-",
+     null,
+     null,
+     null,
+     null
     ],
     [
      "Customer E",
-     "Retail",
-     1310,
-     1362,
-     52,
-     4
+     "-",
+     null,
+     null,
+     null,
+     null
     ]
    ]
   },
   {
-   "title": "Bottom 5 customers — decline in active recruiters",
+   "title": "Bottom 5 customers — decline in active CRM users, Oct → Nov",
    "columns": [
     {
      "label": "Customer"
     },
     {
-     "label": "Industry"
+     "label": "Tier"
     },
     {
-     "label": "Active recruiters · Oct"
+     "label": "Active CRM users · Oct"
     },
     {
-     "label": "Active recruiters · Nov"
+     "label": "Active CRM users · Nov"
     },
     {
      "label": "Change",
@@ -1722,46 +1966,47 @@
    ],
    "rows": [
     [
-     "Customer F",
-     "Finserv",
-     890,
-     612,
-     -278,
-     -31.2
+     "Customer A",
+     "-",
+     null,
+     null,
+     null,
+     null
     ],
     [
-     "Customer G",
-     "Education",
-     486,
-     301,
-     -185,
-     -38.1
+     "Customer B",
+     "-",
+     null,
+     null,
+     null,
+     null
     ],
     [
-     "Customer H",
-     "Logistics / Supply Chain",
-     475,
-     401,
-     -74,
-     -15.6
+     "Customer C",
+     "-",
+     null,
+     null,
+     null,
+     null
     ],
     [
-     "Customer I",
-     "Retail",
-     236,
-     198,
-     -38,
-     -16.1
+     "Customer D",
+     "-",
+     null,
+     null,
+     null,
+     null
     ],
     [
-     "Customer J",
-     "Food, Beverage & Tobacco",
-     154,
-     131,
-     -23,
-     -14.9
+     "Customer E",
+     "-",
+     null,
+     null,
+     null,
+     null
     ]
    ]
   }
- ]
+ ],
+ "periodLabel": "Complete periods through W48 / Nov · as of 2026-12-05"
 }

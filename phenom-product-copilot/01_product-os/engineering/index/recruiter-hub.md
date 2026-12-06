@@ -29,7 +29,7 @@ This is usually the **first place to check** for "where does the recruiter see/c
 | **`shell/`** | `cp_ui_app_2.0` | RX host — MFE federation |
 | **`config/`** | `crm-config-service`, `crm-settings-service` | Feature flags, tenant config, CRM settings API |
 | **`candidates/`** | `crm-candidates-ui`, `candidates-api`, `candidates-microservice`, `crm-candidate-lists`, `crm-lists-ui`, `notes-service`, `tags-service` | Profile, lists, notes, tags |
-| **`jobs/`** | `crm-jobs-ui`, `crm-jobs-service`, `crm-storm-job-pull` (+ conf) | Job workspace + IX job ingest |
+| **`jobs/`** | `crm-jobs-ui`, `crm-jobs-service`, `jobs-api`, `crm-storm-job-pull` (+ conf) | Job workspace + IX job ingest |
 | **`hrm/`** | `hrm-jobs-api`, `hrm-jobs-service`, `hrm-profile-api`, `hrm-profile-service`, `hrm-accounts-api`, `hrm-gigs-api` | Hiring Manager experience; HM email orchestration |
 | **`dashboard/`** | `crm-recruiter-dashboard` | Landing MFE |
 | **`search/`** | `crm-profile-search-service`, `crm-domain-search-service`, `crm-filters-ui`, `cp-facet-2.0` | Profile/domain search, filters MFE, legacy `facets2` search monolith |
@@ -51,8 +51,9 @@ See `index/repo-catalog.md` for full stack/status/"also used by" detail.
 | `crm-candidates-ui` | Candidate profile MFE | `src/app/modules/candidates/profile/` |
 | `candidates-api` | Candidate CRUD API | `CandidateController.java`, `CandidateOperationsController.java` |
 | `candidates-microservice` | Merge, bulk ops | `CandidateOperationsController.java` |
-| `crm-jobs-ui` / `crm-jobs-service` | Job workspace UI + backend | `jobs-routing.module.ts` / `ReqCreationController.java` on **`pre-develop`** |
-| `crm-storm-job-pull` | **IX → CRM job ingest** + hiring-team sync | `JobPullTopology.java` on **`release_25_02`** |
+| `crm-jobs-ui` / `crm-jobs-service` | Job workspace UI + backend | `jobs-routing.module.ts` on **`release-patch`** / `ReqCreationController.java` on **`requisitions`** (pre-release) |
+| `jobs-api` | **Legacy jobs edge (Play) behind hub path `jobs-api`** — the jobs UI still calls it for job edit, recruiter assignment, postings/job URLs, req templates, questionnaires, notes/attachments | `conf/routes`, `JobController.java`, `JobsAdminController.java` on **`release-patch`** |
+| `crm-storm-job-pull` | **IX → CRM job ingest** + hiring-team sync | `JobPullTopology.java` on **`release-patch`** |
 | `hrm-jobs-api` / `hrm-jobs-service` | HRM jobs (Play edge + Spring) — **emails to HMs** live primarily in jobs-api / profile-* | `SendEmailServices.java` / `PostUpdateActionsService.java` |
 | `hrm-profile-api` / `hrm-profile-service` | HRM forward-to-HM + profile orchestration (edge → service when new pipeline) | `ForwardProfileService.java` / `ForwardCandidatesService.java` |
 | `hrm-accounts-api` | HRM identity / auto-provision | `AutoProvisionController.java` |

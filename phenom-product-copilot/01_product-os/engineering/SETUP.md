@@ -14,10 +14,10 @@ It lives **inside Phenom - Product Copilot** as `engineering/`. Two pieces:
 **You need Bitbucket read access to `phenompeople/*` over SSH.** Check it now:
 
 ```bash
-ssh -T git@bitbucket.org
+ssh -T git@ssh.bitbucket.org
 ```
 
-You want to see `logged in as <you>`. If you get a permission error, or a clone later fails with an access error, raise a DevOps ticket: a Jira POS ticket of type "Bitbukcet-Access-Request" with read access ([how it works](https://phenompeople.atlassian.net/wiki/spaces/DEVOPS/pages/57496830045)). `./scripts/access-request.sh` prints the fields to paste, including the repositories you still miss.
+You want to see `authenticated via ssh key`. Bitbucket moved SSH to `ssh.bitbucket.org` in late 2026; the old host `bitbucket.org` now refuses git over SSH. If you get `Host key verification failed`, run `ssh-keyscan -t ed25519 ssh.bitbucket.org >> ~/.ssh/known_hosts` and check the fingerprint is `SHA256:ybgmFkzwOSotHTHLJgHO0QN8L0xErw6vd0VhFA9m3SM`. Existing clones are switched to the new host automatically by `sync-repos.sh`. If you get a permission error, or a clone later fails with an access error, raise a DevOps ticket: a Jira POS ticket of type "Bitbukcet-Access-Request" with read access ([how it works](https://phenompeople.atlassian.net/wiki/spaces/DEVOPS/pages/57496830045)). `./scripts/access-request.sh` prints the fields to paste, including the repositories you still miss.
 
 You'll also want **~6 GB of free disk** for a full sync, and git plus Cursor installed.
 
@@ -62,32 +62,43 @@ The script is safe to re-run. It clones what's missing, fast-forwards what's alr
 # something real should exist on disk
 ls "../repos/recruiter-hub/candidates/candidates-api"
 
-# branch pinning worked (this must say pre-develop, not main)
-git -C "../repos/recruiter-hub/jobs/crm-jobs-service" rev-parse --abbrev-ref HEAD
+# branch pinning worked (this must say release-patch, not master)
+git -C "../repos/recruiter-hub/shell/cp_ui_app_2.0" rev-parse --abbrev-ref HEAD
 ```
 
 Then ask your agent something that requires the index, for example: *"Using engineering/, where is departmentalization / job visibility enforced?"* A good answer names `crm-commons` and `DepartmentalizationManagerV2.java`. If instead it starts grepping all of `repos/` blindly, the engineering context rule isn't loading.
 
 ---
 
-## Branch pinning — why several repos need it
+## Branch pinning — every repo reads its release branch
 
-For a number of Phenom repos, the **default branch is a stub or years stale**. Clone the default and you'll read an empty repo and conclude a capability doesn't exist.
+Phenom teams use different branching models, and many are mid-migration to a new one. The **remote default branch is often years stale** (an old `master`), so clone the default and you'll read old code and draw wrong conclusions. `scripts/repos.yaml` therefore pins a branch on **every** entry, and `sync-repos.sh` fetches only that branch, checks it out and fast-forwards it.
 
-`scripts/repos.yaml` pins the correct branch, and `sync-repos.sh` checks it out for you:
+The four models we see (audit of all 80 repos, 2026-12-03):
 
-| Repo | Pinned branch | Default branch is |
+| Model | Release branch we read | Repos (examples) |
 |---|---|---|
-| `crm-jobs-service` | `pre-develop` | `main` / `development` are stubs |
-| `crm-commons` | `release` | matches the published artifact |
-| `crm-projects-workflows-api` | `release` | `master` stale since 2025-10; `main` only has FedRAMP/CVE fixes |
-| `crm-automation-commons` | `release_7.1.5` | `master` stale since 2024-06; one `release_<version>` branch per SDK version, so read the one the consumer pins |
-| `crm-storm-job-pull` | `release_25_02` | `master` is README only |
-| `cp-facet-2.0` | `release-patch` | `master` stale since 2023 |
-| `tags-service` | `master` | `main` is stub only |
-| `crm-storm-job-pull-conf`, `storm-*-conf`, `crm-storm-transactions-conf` | `DEV` | `master` has no real config |
+| **New: `main` → `preview` → `prod`** | `prod` (what customers run) | Screening (`video-*`, `odva-*`), `campaign-execution-service`, all `hrm-*`, AE `automation-ui-2` / `automation-service-2`, II (`interview-management-service`, `evaluation-service`, `meeting-bot-orchestrator`, `ii-phone-recordings-service`), `crm-filters-ui`, `crm-gdpr` |
+| **Legacy: `release` + `release-patch`** | `release-patch` (production hotfix line); `release` where `release-patch` is only a stale subset | `cp_ui_app_2.0`, `crm-candidates-ui`, `crm-jobs-ui`, `candidates-api`, `jobs-api`, `cp-facet-2.0`, `crm-storm-job-pull`, CRM Automations backends; `release` for `crm-lists-ui`, `crm-projects-ui`, `crm-recruiter-dashboard`, `storm-candidates`, `crm-settings-service` |
+| **Monthly release branches** (`releaseNov26`) | `latest:release` (newest month, resolved on each sync) | Scheduling: `scheduling-main-app`, `phenom-internal-calendar`, `scheduling-orchestration`, `scheduling-rule-parser`, `scheduling-messaging-service` |
+| **Trunk only** (`main` or `master`) | the active trunk | Messaging (`crm-messaging-platform`, `candidates-*`), `crm-config-service`, `crm-candidate-lists`, `candidates-microservice`, `crm-hiring-status-service`, `crm-campaigns-v2` |
 
-If the script reports `branch 'X' not found — cloned default branch instead`, the branch was renamed upstream. Confirm the current one with the owning team and update `branch:` in `repos.yaml`.
+Exceptions worth knowing:
+
+| Repo | Pinned branch | Why |
+|---|---|---|
+| `crm-jobs-service` | `requisitions` | No release branch is active; `main` / `pre-develop` stopped in June 2026. `requisitions` contains them and is where PRs merge now. Treat it as pre-release code. |
+| `automation-engine-mfes` | `develop` | `main` / `release` stale since Feb 2026; `develop` is the only active line |
+| `ae_statesmith` | `main` | `prod` stale since May 2026; `main` is active |
+| `action-centre` | `action-center-final` | `main` / `dev` / `prod` are one-file stubs; the code lives on this integration branch |
+| `crm-domain-search-service` | `main` | `prod` / `preview` are one-file stubs |
+| `crm-profile-search-service` | `release_26_01` | All lines quiet since early 2026; newest release cut |
+| `crm-commons` | `release` | matches the published artifact |
+| `crm-automation-commons` | `release_7.1.5` | one `release_<version>` branch per SDK version, so read the one the consumer pins |
+| `assessment-*` | `release_2.2` / `release_1.0` | `master` stale since 2023 |
+| `crm-storm-job-pull-conf`, `storm-*-conf`, `crm-storm-transactions-conf` | `DEV` | config repos have one branch per environment, no release branch |
+
+Re-audit when a team announces a branching change: if a pinned branch stops getting commits while `main` / `prod` move, update `branch:` in `repos.yaml`. If the script reports `could not fetch branch`, the branch was renamed upstream. Confirm the current one with the owning team.
 
 ---
 
@@ -119,7 +130,7 @@ Steps 3 and 4 are what keep this useful for everyone else. A cloned repo nobody 
 
 ## Troubleshooting
 
-**Every clone fails.** Bitbucket access. Re-run `ssh -T git@bitbucket.org`.
+**Every clone fails.** Bitbucket access or the old SSH host. Re-run `ssh -T git@ssh.bitbucket.org` (see "Before you start").
 
 **Some clones fail, most work.** Per-repo access. The run finishes and lists them at the end; request access, then `./sync-repos.sh --only <name>`.
 

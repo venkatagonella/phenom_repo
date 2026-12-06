@@ -1,9 +1,9 @@
 {
- "gap": true,
+ "gap": false,
  "isNew": true,
  "chartType": "weeks-months",
  "chartUnit": "%",
- "metricLabel": "Hiring-team recruiters with an active Phenom account (%)",
+ "metricLabel": "License coverage — hiring-team recruiters with a CRM seat (%)",
  "weekLabels": [
   "W43",
   "W44",
@@ -30,362 +30,664 @@
  "pyLabel": "Last year",
  "cy": {
   "weeks": [
-   81.3,
-   81.5,
-   81.6,
-   81.8,
-   81.9,
-   81.9
+   37.5,
+   37.7,
+   37.4,
+   37.5,
+   37.7,
+   38.0
   ],
   "months": [
-   74.1,
-   74.6,
-   75,
-   75.8,
-   76.3,
-   77,
-   77.9,
-   78.6,
-   79.4,
-   80.3,
-   81.2,
-   81.9
+   39.3,
+   40.8,
+   40.9,
+   40.2,
+   38.1,
+   37.6,
+   37.8,
+   37.8,
+   37.5,
+   37.4,
+   37.7,
+   38.1
   ]
  },
  "py": {
   "weeks": [
-   73,
-   73.2,
-   73.3,
-   73.5,
-   73.7,
-   73.9
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ],
   "months": [
-   68,
-   68.4,
-   68.9,
-   69.3,
-   69.8,
-   70.4,
-   71,
-   71.6,
-   72.1,
-   72.8,
-   73.4,
-   73.9
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  },
  "wmTables": [
   {
    "title": "License coverage",
-   "note": "",
+   "note": "Accounts with CRM bought · open job = 5+ applications in 4 weeks · registered = any CRM role in Service Hub · Hiring teams are today's state (the ATS keeps rewriting them, even on closed jobs), so hiring-team counts for older months are understated, more so the further back",
    "rows": [
     {
-     "label": "Hiring-team recruiters on open jobs (K)",
-     "highlight": false,
+     "label": "Hiring-team recruiters",
      "weeks": [
-      21.2,
-      21.3,
-      21.3,
-      21.4,
-      21.4,
-      21.4
+      58203,
+      58047,
+      58555,
+      58322,
+      58198,
+      57365
      ],
      "months": [
-      19.8,
-      19.9,
-      20,
-      20.1,
-      20.2,
-      20.4,
-      20.5,
-      20.7,
-      20.8,
-      21,
-      21.2,
-      21.4
-     ]
+      40097,
+      40712,
+      41246,
+      43401,
+      47585,
+      49079,
+      49980,
+      51010,
+      53144,
+      56404,
+      58069,
+      57312
+     ],
+     "info": "People with the Recruiter or Sourcer role on the hiring team of at least one open job (5+ applications in the last 4 weeks), whether synced from the ATS or set in Phenom. Accounts with CRM bought only; hiring managers and Phenom staff are left out; each person counts once per account. Older months are understated, more so the further back: Snowflake keeps only today's hiring teams, and the ATS keeps rewriting them, even on closed jobs. The latest weeks and months are reliable."
     },
     {
-     "label": "With an active account (K)",
-     "highlight": false,
+     "label": "Registered recruiters",
      "weeks": [
-      17.2,
-      17.4,
-      17.4,
-      17.5,
-      17.5,
-      17.5
+      21834,
+      21857,
+      21925,
+      21879,
+      21930,
+      21823
      ],
      "months": [
-      14.7,
-      14.8,
-      15,
-      15.2,
-      15.4,
-      15.7,
-      16,
-      16.3,
-      16.5,
-      16.9,
-      17.2,
-      17.5
-     ]
+      15754,
+      16630,
+      16886,
+      17427,
+      18114,
+      18442,
+      18896,
+      19288,
+      19922,
+      21115,
+      21871,
+      21815
+     ],
+     "info": "Hiring-team recruiters who are enabled Service Hub users with any role in the CRM section (matched on email). These are the people who can work their jobs in Phenom. Older months are understated, more so the further back: Snowflake keeps only today's hiring teams, and the ATS keeps rewriting them, even on closed jobs. The latest weeks and months are reliable."
+    },
+    {
+     "label": "Not registered (gap)",
+     "weeks": [
+      36369,
+      36190,
+      36630,
+      36443,
+      36268,
+      35542
+     ],
+     "months": [
+      24343,
+      24082,
+      24360,
+      25974,
+      29471,
+      30637,
+      31084,
+      31722,
+      33222,
+      35289,
+      36198,
+      35497
+     ],
+     "info": "Hiring-team recruiters without any CRM role in Service Hub. Their jobs are worked outside Phenom. Older months are understated, more so the further back: Snowflake keeps only today's hiring teams, and the ATS keeps rewriting them, even on closed jobs. The latest weeks and months are reliable."
     },
     {
      "label": "License coverage (%)",
+     "weeks": [
+      37.5,
+      37.7,
+      37.4,
+      37.5,
+      37.7,
+      38.0
+     ],
+     "months": [
+      39.3,
+      40.8,
+      40.9,
+      40.2,
+      38.1,
+      37.6,
+      37.8,
+      37.8,
+      37.5,
+      37.4,
+      37.7,
+      38.1
+     ],
+     "fmt": "%",
      "highlight": true,
-     "weeks": [
-      81.3,
-      81.5,
-      81.6,
-      81.8,
-      81.9,
-      81.9
-     ],
-     "months": [
-      74.1,
-      74.6,
-      75,
-      75.8,
-      76.3,
-      77,
-      77.9,
-      78.6,
-      79.4,
-      80.3,
-      81.2,
-      81.9
-     ],
-     "fmt": "%"
-    },
-    {
-     "label": "— no account in Service Hub (K)",
-     "highlight": false,
-     "weeks": [
-      2.8,
-      2.7,
-      2.7,
-      2.7,
-      2.7,
-      2.7
-     ],
-     "months": [
-      3.6,
-      3.6,
-      3.5,
-      3.4,
-      3.4,
-      3.3,
-      3.1,
-      3.1,
-      3,
-      2.9,
-      2.8,
-      2.7
-     ]
-    },
-    {
-     "label": "— account, never logged in (K)",
-     "highlight": false,
-     "weeks": [
-      1.2,
-      1.2,
-      1.2,
-      1.2,
-      1.2,
-      1.2
-     ],
-     "months": [
-      1.5,
-      1.5,
-      1.5,
-      1.5,
-      1.4,
-      1.4,
-      1.4,
-      1.3,
-      1.3,
-      1.2,
-      1.2,
-      1.2
-     ]
+     "info": "Registered recruiters ÷ hiring-team recruiters. This is the number on the chart."
     }
    ]
   },
   {
-   "title": "By customer type",
-   "note": "",
+   "title": "Accounts by coverage",
+   "note": "Each account counted once",
+   "rows": [
+    {
+     "label": "Accounts with open jobs",
+     "weeks": [
+      445,
+      447,
+      449,
+      448,
+      448,
+      447
+     ],
+     "months": [
+      389,
+      395,
+      396,
+      401,
+      410,
+      418,
+      424,
+      428,
+      434,
+      440,
+      447,
+      447
+     ],
+     "info": "Accounts with CRM bought that have at least one hiring-team recruiter on an open job in the period."
+    },
+    {
+     "label": "75%+ covered",
+     "weeks": [
+      296,
+      303,
+      304,
+      305,
+      306,
+      306
+     ],
+     "months": [
+      237,
+      231,
+      245,
+      251,
+      260,
+      267,
+      273,
+      285,
+      295,
+      296,
+      304,
+      306
+     ],
+     "info": "Accounts where at least 3 in 4 hiring-team recruiters are registered."
+    },
+    {
+     "label": "50–75% covered",
+     "weeks": [
+      70,
+      67,
+      64,
+      62,
+      59,
+      59
+     ],
+     "months": [
+      75,
+      81,
+      70,
+      68,
+      72,
+      74,
+      74,
+      68,
+      64,
+      67,
+      66,
+      60
+     ],
+     "info": "Accounts where half to three quarters of hiring-team recruiters are registered."
+    },
+    {
+     "label": "25–50% covered",
+     "weeks": [
+      33,
+      32,
+      34,
+      33,
+      34,
+      36
+     ],
+     "months": [
+      30,
+      33,
+      35,
+      36,
+      30,
+      32,
+      34,
+      32,
+      31,
+      32,
+      32,
+      35
+     ],
+     "info": "Accounts where a quarter to half of hiring-team recruiters are registered."
+    },
+    {
+     "label": "Under 25% covered",
+     "weeks": [
+      46,
+      45,
+      47,
+      48,
+      49,
+      46
+     ],
+     "months": [
+      47,
+      50,
+      46,
+      46,
+      48,
+      45,
+      43,
+      43,
+      44,
+      45,
+      45,
+      46
+     ],
+     "info": "Accounts where fewer than 1 in 4 hiring-team recruiters are registered. Usually CRM was bought for one team while the ATS sync brings in every recruiter."
+    },
+    {
+     "label": "Accounts 75%+ covered (%)",
+     "weeks": [
+      66.5,
+      67.8,
+      67.7,
+      68.1,
+      68.3,
+      68.5
+     ],
+     "months": [
+      60.9,
+      58.5,
+      61.9,
+      62.6,
+      63.4,
+      63.9,
+      64.4,
+      66.6,
+      68.0,
+      67.3,
+      68.0,
+      68.5
+     ],
+     "fmt": "%",
+     "highlight": true,
+     "info": "Accounts 75%+ covered ÷ accounts with open jobs. Counts every account once, however large."
+    }
+   ]
+  },
+  {
+   "title": "By customer type — license coverage (%)",
+   "note": "Phenom Hire = RX-2000 subscription in the month",
    "rows": [
     {
      "label": "Phenom x ATS",
-     "highlight": false,
      "weeks": [
-      80.3,
-      80.5,
-      80.6,
-      80.8,
-      80.9,
-      80.9
+      36.3,
+      36.4,
+      36.3,
+      36.3,
+      36.5,
+      36.8
      ],
      "months": [
-      73.1,
-      73.6,
-      74,
-      74.8,
-      75.3,
-      76,
-      76.9,
-      77.6,
-      78.4,
-      79.3,
-      80.2,
-      80.9
+      38.7,
+      40.1,
+      40.1,
+      39.3,
+      37.2,
+      36.7,
+      36.9,
+      36.9,
+      36.3,
+      36.2,
+      36.4,
+      36.8
      ],
      "fmt": "%"
     },
     {
      "label": "Phenom Hire",
-     "highlight": false,
      "weeks": [
-      97.3,
-      97.5,
-      97.6,
-      97.8,
-      97.9,
-      97.9
+      73.6,
+      73.8,
+      68.8,
+      69.2,
+      70.1,
+      71.8
      ],
      "months": [
-      90.1,
-      90.6,
-      91,
-      91.8,
-      92.3,
-      93,
-      93.9,
-      94.6,
-      95.4,
-      96.3,
-      97.2,
-      97.9
+      72.5,
+      68.0,
+      69.3,
+      67.7,
+      69.8,
+      68.9,
+      70.0,
+      69.2,
+      72.2,
+      72.6,
+      73.8,
+      71.9
      ],
      "fmt": "%"
     }
    ]
   },
   {
-   "title": "By tier",
-   "note": "",
+   "title": "By tier — license coverage (%)",
+   "note": "Tier at the measurement date",
    "rows": [
     {
      "label": "Elite",
-     "highlight": false,
      "weeks": [
-      87.5,
-      87.7,
-      87.8,
-      88,
-      88.1,
-      88.1
+      40.4,
+      40.6,
+      40.5,
+      40.6,
+      40.8,
+      41.1
      ],
      "months": [
-      80.3,
-      80.8,
-      81.2,
-      82,
-      82.5,
-      83.2,
-      84.1,
-      84.8,
-      85.6,
-      86.5,
-      87.4,
-      88.1
+      44.0,
+      46.1,
+      45.3,
+      43.8,
+      44.1,
+      43.0,
+      43.6,
+      42.3,
+      40.6,
+      40.2,
+      40.6,
+      41.1
      ],
      "fmt": "%"
     },
     {
      "label": "Enterprise",
-     "highlight": false,
      "weeks": [
-      83.4,
-      83.6,
-      83.7,
-      83.9,
-      84,
-      84
+      28.8,
+      28.8,
+      28.3,
+      28.3,
+      28.4,
+      28.8
      ],
      "months": [
-      76.2,
-      76.7,
-      77.1,
-      77.9,
-      78.4,
-      79.1,
-      80,
-      80.7,
-      81.5,
-      82.4,
-      83.3,
-      84
+      29.6,
+      29.8,
+      30.5,
+      30.1,
+      30.0,
+      30.5,
+      31.7,
+      33.1,
+      35.2,
+      28.5,
+      28.8,
+      28.9
      ],
      "fmt": "%"
     },
     {
      "label": "Strategic Majors",
-     "highlight": false,
      "weeks": [
-      85.3,
-      85.5,
-      85.6,
-      85.8,
-      85.9,
-      85.9
+      40.4,
+      40.9,
+      41.2,
+      41.4,
+      41.3,
+      41.3
      ],
      "months": [
-      78.1,
-      78.6,
-      79,
-      79.8,
-      80.3,
-      81,
-      81.9,
-      82.6,
-      83.4,
-      84.3,
-      85.2,
-      85.9
+      27.3,
+      32.3,
+      34.8,
+      34.6,
+      19.6,
+      25.0,
+      22.2,
+      23.7,
+      23.0,
+      41.8,
+      40.9,
+      41.3
      ],
      "fmt": "%"
     },
     {
      "label": "Majors",
-     "highlight": false,
      "weeks": [
-      74.5,
-      74.7,
-      74.8,
-      75,
-      75.1,
-      75.1
+      48.7,
+      48.9,
+      49.3,
+      49.5,
+      50.0,
+      50.3
      ],
      "months": [
-      67.3,
-      67.8,
-      68.2,
-      69,
-      69.5,
-      70.2,
-      71.1,
-      71.8,
-      72.6,
-      73.5,
-      74.4,
-      75.1
+      47.6,
+      47.2,
+      48.6,
+      50.7,
+      51.7,
+      46.0,
+      45.7,
+      46.6,
+      48.5,
+      48.8,
+      48.6,
+      50.3
      ],
      "fmt": "%"
     }
+   ]
+  }
+ ],
+ "yMin": 25,
+ "yMax": 50,
+ "periodLabel": "Complete periods through W48 / Nov · as of 2026-12-05",
+ "rankTables": [
+  {
+   "title": "Top 5 customers — highest license coverage · Nov (accounts with 100+ hiring-team recruiters)",
+   "columns": [
+    {
+     "label": "Customer"
+    },
+    {
+     "label": "Tier"
+    },
+    {
+     "label": "Customer type"
+    },
+    {
+     "label": "Hiring-team recruiters"
+    },
+    {
+     "label": "Registered"
+    },
+    {
+     "label": "Coverage",
+     "fmt": "pct"
+    },
+    {
+     "label": "Active recruiters"
+    },
+    {
+     "label": "CRM seats bought"
+    }
+   ],
+   "rows": [
+    [
+     "Customer A",
+     "-",
+     "-",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
+     "Customer B",
+     "-",
+     "-",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
+     "Customer C",
+     "-",
+     "-",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
+     "Customer D",
+     "-",
+     "-",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
+     "Customer E",
+     "-",
+     "-",
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "title": "Bottom 5 customers — lowest license coverage · Nov (accounts with 100+ hiring-team recruiters)",
+   "columns": [
+    {
+     "label": "Customer"
+    },
+    {
+     "label": "Tier"
+    },
+    {
+     "label": "Customer type"
+    },
+    {
+     "label": "Hiring-team recruiters"
+    },
+    {
+     "label": "Registered"
+    },
+    {
+     "label": "Coverage",
+     "fmt": "pct"
+    },
+    {
+     "label": "Active recruiters"
+    },
+    {
+     "label": "CRM seats bought"
+    }
+   ],
+   "rows": [
+    [
+     "Customer A",
+     "-",
+     "-",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
+     "Customer B",
+     "-",
+     "-",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
+     "Customer C",
+     "-",
+     "-",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
+     "Customer D",
+     "-",
+     "-",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
+     "Customer E",
+     "-",
+     "-",
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
    ]
   }
  ]

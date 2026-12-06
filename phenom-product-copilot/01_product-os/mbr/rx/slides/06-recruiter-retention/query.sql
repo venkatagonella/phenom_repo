@@ -1,6 +1,2 @@
--- Recruiter Retention
--- Owner: TBD
--- Returns the series in data.json (weeks + months, this year vs last year) and each breakdown table.
--- Definition: see slide.md → Data source panel. Fully qualify tables (DATABASE.SCHEMA.TABLE); see 01_product-os/skills/snowflake-data-context.md.
-
--- TODO
+-- Recruiter Retention: the SQL lives in refresh.py (this folder), built on the slide 04 steps in ../04-active-accounts/query.sql.
+-- Run: python3 refresh.py   (definitions: ../../definitions.md)

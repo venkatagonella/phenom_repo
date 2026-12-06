@@ -26,10 +26,10 @@ One object per ticket. Column names are the sheet headers; the writer finds them
 | `product_experience` | Recommendation Product Experience | any experience in `jira-constants.md` |
 | `product` | Recommendation Product Area | a product under that experience in `jira-constants.md` |
 | `jira_classification` | Recommendation JIRA - Ticket Classification | `Code Issues` · `User Experience Issues` · `Product & Knowledge Issues` · `Configuration Issues` · `External Dependency Issues` · `Ops Issues` |
-| `l1` | Recommendation L1 - Category | one of the 10 L1 categories |
-| `l2` | Recommendation L1 - Sub-Category | an `active` or `proposed` L2 of that product + L1 on the Product Taxonomy tab |
+| `l1` | Recommendation Category (L1) | one of the 10 L1 categories |
+| `l2` | Recommendation Sub-category (L2) | an `active` or `proposed` L2 of that product + L1 on the Product Taxonomy tab |
 | `reasoning` | Recommendation Reasoning | 1–2 sentences (see §8) |
-| `confidence` | Recommendation Conficence Level | `high` · `medium` · `low` |
+| `confidence` | Recommendation Confidence Level | `high` · `medium` · `low` |
 | `pm_review` | Recommendation PM Review Required | `TRUE` · `FALSE` |
 | — | Recommendation Status | always `proposed` (only a PM sets `reviewed`) |
 | — | Recommendation Analysed By / On | `SR Triage Agent` / run date |

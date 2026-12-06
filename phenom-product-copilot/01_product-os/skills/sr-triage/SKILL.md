@@ -27,6 +27,14 @@ Prevention tool shows lives in `knowledge/service-request-analysis/scope.json`.
 | Context (allowed values) | `python3 skills/sr-triage/sr_triage.py context <sheet.xlsx> <work>/context.json` |
 | Batches | `python3 skills/sr-triage/sr_triage.py batches <sheet.xlsx> <work>/batches [--all]` — default picks rows without a current-version recommendation and never rows with Status = reviewed |
 
+## Ticket Kind (column C)
+
+The Tickets tab holds service requests and defects (later product feedback) in one list. Column C, `Ticket Kind`, says
+which one a row is: `Service Request` (ServiceNow service requests, and Jira SUP service requests), `Defect` (Jira SUP
+Bug-Customer) or `Product Feedback`. Every batch row carries it as `ticket_kind`. Classify defects with the same rulebook:
+the type decision (§3) still applies, so a "Defect" row can come back as Service Request and the other way round; the
+level 1 / level 2 are chosen from the same Product Taxonomy rows. Tools find columns by header name, never by position.
+
 ## Classify (per batch, ~40 tickets)
 
 For each ticket in a batch, follow rulebook §2 in order and produce one JSON line:

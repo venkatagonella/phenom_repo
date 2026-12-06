@@ -1,4 +1,5 @@
 {
+ "customerType": "sku",
  "gap": false,
  "isNew": true,
  "chartType": "weeks-months",
@@ -789,7 +790,7 @@
    "title": "Related revenue — not in RX total",
    "rows": [
     {
-     "label": "Messaging volumes ACV (email, SMS, WhatsApp)",
+     "label": "Messaging volumes ACV (email, SMS, short code, WhatsApp)",
      "highlight": false,
      "weeks": [],
      "months": [
